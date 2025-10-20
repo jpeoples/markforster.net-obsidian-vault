@@ -1,0 +1,44 @@
+---
+id: forumpost2414425
+title: "Precrastination"
+date: 2014-09-30 12:40
+author: MartyH
+url: http://markforster.squarespace.com/forum/post/2414425
+---
+
+# Precrastination
+
+**Author:** MartyH
+**Created:** 2014-09-30 12:40
+**Last Activity:** 2014-10-1 6:06
+
+---
+
+## Original Post
+
+*2014-09-30 12:40*
+
+I just read an article about Precrastination.  It seemed to relate to the little and often approach.  Basically the study concluded that we are likely to get any task or sub-task done or started quickly just to push it out of working memory faster.  While the article implies that it can have a negative outcome by making things harder in the long run, it fails to give credit for getting anything done at all.  
+[http://www.govexec.com/excellence/promising-practices/2014/09/precrastination-worse-procrastination/95036/](http://www.govexec.com/excellence/promising-practices/2014/09/precrastination-worse-procrastination/95036/)
+
+---
+
+## Reply by Mike Brown
+
+*2014-09-30 21:15*
+
+Oliver Burkeman wrote about this in his column: [http://www.theguardian.com/lifeandstyle/2014/jul/05/this-column-will-change-your-life-precrastination](http://www.theguardian.com/lifeandstyle/2014/jul/05/this-column-will-change-your-life-precrastination)  
+  
+Burkeman's punchline: "The best solution I've discovered is to stick to a simple rule: don't clear the decks first, clear them second. If your job permits it, schedule a daily deck-clearing hour – but at 4.30pm, not 9am. Switch your weekends around so that chores get done last (but assign a specific time, otherwise they won't get done at all). And whenever you catch yourself thinking, "Let me just get these little things out of the way first", consider the possibility that you'd be better off not bothering. Some don't need doing at all, while others can wait. "  
+  
+Burkeman's solution depends on you being mindful in the moment, which may be problematic if you're tired, hungry, distracted, etc.
+
+---
+
+## Reply by Seraphim
+
+*2014-10-1 6:06*
+
+Mike - I've been following something like that for the last several months and it's been great.   The little stuff, required maintenance, inbox clearing, etc. still gets done, but I get a lot more of the important focus work done.   I also find that 90+% of the little stuff that seems so important in the moment is already stale by the time I get around to dealing with it at the end of the day - which means it never really needed my attention anyway.
+
+---

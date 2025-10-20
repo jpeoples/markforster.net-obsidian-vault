@@ -1,0 +1,14192 @@
+# General Forum Archive
+
+Total topics: 3547
+
+- [[General Forum/ChatGPT on Themes from blog posts, 2006-2007|ChatGPT on Themes from blog posts, 2006-2007]]
+  - Created: *2025-10-18 17:26* by Mark H.
+  - Last Activity: *2025-10-20 3:41*
+  - Replies: 2
+- [[General Forum/Mark Forster newsletters (2006-2016)|Mark Forster newsletters (2006-2016)]]
+  - Created: *2025-10-20 20:13* by Mike Brown
+  - Last Activity: *2025-10-20 20:13*
+  - Replies: 0
+- [[General Forum/Mark Forster timeline|Mark Forster timeline]]
+  - Created: *2025-10-18 5:08* by Mark H.
+  - Last Activity: *2025-10-20 19:07*
+  - Replies: 5
+- [[General Forum/Rules for all Systems in one place|Rules for all Systems in one place]]
+  - Created: *2025-01-19 22:33* by Ben Vallack
+  - Last Activity: *2025-10-20 12:04*
+  - Replies: 7
+- [[General Forum/What I Learned from Mark Forster|What I Learned from Mark Forster]]
+  - Created: *2025-10-18 16:49* by Mike Brown
+  - Last Activity: *2025-10-19 17:58*
+  - Replies: 3
+- [[General Forum/Mark Forster 1943-2025|Mark Forster 1943-2025]]
+  - Created: *2025-10-13 22:50* by Seraphim
+  - Last Activity: *2025-10-18 1:11*
+  - Replies: 16
+- [[General Forum/ChatGPT's answer to why Mark Forster called his method Autofocus|ChatGPT's answer to why Mark Forster called his method Autofocus?]]
+  - Created: *2025-10-17 21:07* by Mark H.
+  - Last Activity: *2025-10-17 21:33*
+  - Replies: 3
+- [[General Forum/Wayback Machine backup|Wayback Machine backup]]
+  - Created: *2025-10-15 17:29* by Mark H.
+  - Last Activity: *2025-10-16 8:07*
+  - Replies: 7
+- [[General Forum/Site backup and fallback discord server|Site backup and fallback discord server]]
+  - Created: *2025-03-8 13:33* by Andreas Maurer
+  - Last Activity: *2025-10-15 17:21*
+  - Replies: 18
+- [[General Forum/Do you use an interval timer|Do you use an interval timer?]]
+  - Created: *2025-10-13 21:20* by Mark H.
+  - Last Activity: *2025-10-13 21:20*
+  - Replies: 0
+- [[General Forum/Nueroscience and Music Practicing|Nueroscience and Music Practicing]]
+  - Created: *2025-10-12 19:40* by Mark H.
+  - Last Activity: *2025-10-13 1:56*
+  - Replies: 4
+- [[General Forum/The Oppugnant Force To Writing Task Lists|The Oppugnant Force To Writing Task Lists]]
+  - Created: *2025-10-10 16:02* by Christopher
+  - Last Activity: *2025-10-10 16:02*
+  - Replies: 0
+- [[General Forum/Re-inventing DIT|Re-inventing DIT]]
+  - Created: *2025-10-10 12:23* by Christopher
+  - Last Activity: *2025-10-10 12:23*
+  - Replies: 0
+- [[General Forum/Need Your Take on Time Surfing—What’s New and What Works Best, Eh|Need Your Take on Time Surfing—What’s New and What Works Best, Eh?]]
+  - Created: *2024-08-22 0:58* by Mathious
+  - Last Activity: *2025-10-6 0:10*
+  - Replies: 25
+- [[General Forum/live better through doing|live better through doing]]
+  - Created: *2025-10-3 13:44* by michael
+  - Last Activity: *2025-10-3 13:44*
+  - Replies: 0
+- [[General Forum/My Personal System|My Personal System]]
+  - Created: *2025-09-21 4:26* by Beau
+  - Last Activity: *2025-09-22 21:22*
+  - Replies: 1
+- [[General Forum/Why No-List Must Never Be Pre-Populated|Why No-List Must Never Be Pre-Populated]]
+  - Created: *2025-09-11 3:09* by Seraphim
+  - Last Activity: *2025-09-21 6:11*
+  - Replies: 12
+- [[General Forum/I Built a Tiny FV To‑Do App (Local‑First, No Accounts)|I Built a Tiny FV To‑Do App (Local‑First, No Accounts)]]
+  - Created: *2025-09-6 6:50* by Robin Stewart
+  - Last Activity: *2025-09-17 12:44*
+  - Replies: 2
+- [[General Forum/Reminder Zeigarnik effect|Reminder: Zeigarnik effect]]
+  - Created: *2025-09-12 10:48* by michael
+  - Last Activity: *2025-09-12 10:48*
+  - Replies: 0
+- [[General Forum/Personality Drawn to Mark Forster’s Systems, according to ChatGPT|Personality Drawn to Mark Forster’s Systems, according to ChatGPT]]
+  - Created: *2025-08-30 0:00* by Mark H.
+  - Last Activity: *2025-08-30 3:24*
+  - Replies: 4
+- [[General Forum/A short history and summary of Mark Forster's TMS research|A short history and summary of Mark Forster's TMS research]]
+  - Created: *2024-01-30 2:40* by Aaron Hsu
+  - Last Activity: *2025-08-30 13:56*
+  - Replies: 30
+- [[General Forum/How is Mark|How is Mark?]]
+  - Created: *2025-05-24 17:24* by Chino
+  - Last Activity: *2025-08-25 23:40*
+  - Replies: 15
+- [[General Forum/Attenuation and Dismissal|Attenuation and Dismissal]]
+  - Created: *2025-08-21 4:51* by Aaron Hsu
+  - Last Activity: *2025-08-22 1:01*
+  - Replies: 2
+- [[General Forum/Hi, I’m Jamie… and I’m a Procrastinator|Hi, I’m Jamie… and I’m a Procrastinator]]
+  - Created: *2025-08-13 10:43* by Jamie x
+  - Last Activity: *2025-08-14 10:03*
+  - Replies: 1
+- [[General Forum/Narratives not Lists|Narratives not Lists]]
+  - Created: *2025-08-3 6:07* by Brent
+  - Last Activity: *2025-08-7 18:35*
+  - Replies: 4
+- [[General Forum/Giving ReZero a good try|Giving Re:Zero a good try]]
+  - Created: *2025-07-22 4:35* by Aaron Hsu
+  - Last Activity: *2025-08-6 20:04*
+  - Replies: 15
+- [[General Forum/Mark Forster reviews his systems|Mark Forster reviews his systems]]
+  - Created: *2025-07-31 21:55* by Mark H.
+  - Last Activity: *2025-08-6 19:54*
+  - Replies: 4
+- [[General Forum/CHatGPT's summary of the Dreams book|CHatGPT's summary of the Dreams book]]
+  - Created: *2025-08-6 18:01* by Mark H.
+  - Last Activity: *2025-08-6 18:04*
+  - Replies: 1
+- [[General Forum/Mark Forster's tips on overcommitment on a catch-all list|Mark Forster's tips on overcommitment on a catch-all list]]
+  - Created: *2025-07-31 22:58* by Mark H.
+  - Last Activity: *2025-08-4 4:49*
+  - Replies: 2
+- [[General Forum/Obsidian for FVP|Obsidian for FVP?]]
+  - Created: *2021-05-2 19:57* by Ged
+  - Last Activity: *2025-08-3 5:38*
+  - Replies: 32
+- [[General Forum/How to Handle Projects|How to Handle Projects]]
+  - Created: *2025-07-30 22:56* by Mark H.
+  - Last Activity: *2025-08-1 11:05*
+  - Replies: 15
+- [[General Forum/Mark Forster's tips on overcommitment on a catch-all list|Mark Forster's tips on overcommitment on a catch-all list]]
+  - Created: *2025-07-31 22:57* by Mark H.
+  - Last Activity: *2025-07-31 22:57*
+  - Replies: 0
+- [[General Forum/August challenge|August challenge]]
+  - Created: *2025-07-31 9:28* by Mr Done
+  - Last Activity: *2025-07-31 20:24*
+  - Replies: 2
+- [[General Forum/Fast, weighted random selection|Fast, weighted random selection]]
+  - Created: *2025-07-30 15:27* by Kate
+  - Last Activity: *2025-07-31 18:20*
+  - Replies: 2
+- [[General Forum/How to STOP yourself working on one thing!|How to STOP yourself working on one thing!]]
+  - Created: *2025-07-2 14:40* by Ben Vallack
+  - Last Activity: *2025-07-15 15:29*
+  - Replies: 7
+- [[General Forum/Telos framework for self-improvement  journal analysis|Telos framework for self-improvement / journal analysis]]
+  - Created: *2025-06-26 13:09* by Chris
+  - Last Activity: *2025-06-26 13:09*
+  - Replies: 0
+- [[General Forum/two time management numbers based on specific paper formats|two time management numbers based on specific paper formats]]
+  - Created: *2025-05-16 20:42* by Christopher
+  - Last Activity: *2025-06-13 18:37*
+  - Replies: 3
+- [[General Forum/DWM - half-baked integration with Google Calendar|DWM - half-baked integration with Google Calendar]]
+  - Created: *2010-03-6 23:01* by Robert Persson
+  - Last Activity: *2025-05-30 3:32*
+  - Replies: 8
+- [[General Forum/Eld.gg Elden Ring Items Banished Knight Set|Eld.gg Elden Ring Items: Banished Knight Set]]
+  - Created: *2025-05-17 7:32* by kk
+  - Last Activity: *2025-05-17 7:32*
+  - Replies: 0
+- [[General Forum/The Best Productivity Books|The Best Productivity Books]]
+  - Created: *2023-12-9 22:34* by avrum
+  - Last Activity: *2025-05-9 8:36*
+  - Replies: 45
+- [[General Forum/Add spam block function to my userscript|Add spam block function to my userscript]]
+  - Created: *2025-05-9 7:21* by Andreas Maurer
+  - Last Activity: *2025-05-9 7:21*
+  - Replies: 0
+- [[General Forum/Results That Matter (RTM) - how is it working out for you|Results That Matter (RTM) - how is it working out for you?]]
+  - Created: *2023-11-8 23:48* by Seraphim
+  - Last Activity: *2025-05-7 2:12*
+  - Replies: 20
+- [[General Forum/Tracking success in avoiding bad habits|Tracking success in avoiding bad habits]]
+  - Created: *2025-05-7 0:26* by John W
+  - Last Activity: *2025-05-7 18:32*
+  - Replies: 2
+- [[General Forum/Blade & Soul NEO The Most Popular Professional Equipment Among Players Right Now|Blade & Soul NEO: The Most Popular Professional Equipment Among Players Right Now]]
+  - Created: *2025-05-5 8:12* by Sheldon bergers
+  - Last Activity: *2025-05-5 8:12*
+  - Replies: 0
+- [[General Forum/Path of Exile 2 Endgame Lich and Huntress Unveiled|Path of Exile 2: Endgame Lich and Huntress Unveiled]]
+  - Created: *2025-05-5 8:11* by Sheldon bergers
+  - Last Activity: *2025-05-5 8:11*
+  - Replies: 0
+- [[General Forum/A Next-Level Rewards Journey|A Next-Level Rewards Journey]]
+  - Created: *2025-05-5 8:07* by Sheldon bergers
+  - Last Activity: *2025-05-5 8:07*
+  - Replies: 0
+- [[General Forum/Routines, Rhythms and Depth of Meaning|Routines, Rhythms and Depth of Meaning]]
+  - Created: *2025-02-10 17:49* by michael
+  - Last Activity: *2025-04-30 12:42*
+  - Replies: 9
+- [[General Forum/RSOrder Build Your Ship, Sail the Seas A Deep Dive into OSRS’s Newest Skill|RSOrder Build Your Ship, Sail the Seas: A Deep Dive into OSRS’s Newest Skill]]
+  - Created: *2025-04-28 7:01* by Lilidala Lilidala
+  - Last Activity: *2025-04-28 7:01*
+  - Replies: 0
+- [[General Forum/ELD.gg Aeternum Awaits Conquer Weapon Affinities Using Whetblades in Elden Ring|ELD.gg Aeternum Awaits: Conquer Weapon Affinities Using Whetblades in Elden Ring]]
+  - Created: *2025-04-28 7:00* by Lilidala Lilidala
+  - Last Activity: *2025-04-28 7:00*
+  - Replies: 0
+- [[General Forum/ELD.gg Path of Exile 2 Summon. Command. Win Witch Guide|ELD.gg Path of Exile 2: Summon. Command. Win: Witch Guide]]
+  - Created: *2025-04-28 6:59* by Lilidala Lilidala
+  - Last Activity: *2025-04-28 6:59*
+  - Replies: 0
+- [[General Forum/Lenten Challenge is over -- how'd you do|Lenten Challenge is over -- how'd you do?]]
+  - Created: *2025-04-18 16:34* by Mike Brown
+  - Last Activity: *2025-04-24 1:56*
+  - Replies: 4
+- [[General Forum/Mark update Site is slow|Mark update? Site is slow?]]
+  - Created: *2025-02-19 18:26* by avrum
+  - Last Activity: *2025-04-19 16:17*
+  - Replies: 21
+- [[General Forum/DIT|DIT]]
+  - Created: *2025-04-3 10:58* by Samantha
+  - Last Activity: *2025-04-12 7:47*
+  - Replies: 3
+- [[General Forum/What is the best MF system do you still use after years|What is the best MF system do you still use after years ?]]
+  - Created: *2025-03-26 14:39* by FocusGuy.
+  - Last Activity: *2025-04-7 8:49*
+  - Replies: 15
+- [[General Forum/The problem with goals|The problem with goals]]
+  - Created: *2025-03-30 17:48* by michael
+  - Last Activity: *2025-04-3 22:32*
+  - Replies: 2
+- [[General Forum/Task List Economics When Lists Help and When They Hinder|Task List Economics: When Lists Help and When They Hinder]]
+  - Created: *2025-03-31 9:04* by Nico_Sydney
+  - Last Activity: *2025-04-3 22:22*
+  - Replies: 6
+- [[General Forum/Lenten Challenge 2025|Lenten Challenge 2025]]
+  - Created: *2025-03-5 14:05* by Cricket
+  - Last Activity: *2025-03-24 22:08*
+  - Replies: 26
+- [[General Forum/Fun notepad to randomize tasks|Fun notepad to randomize tasks]]
+  - Created: *2025-02-26 14:13* by Mike Brown
+  - Last Activity: *2025-03-24 22:01*
+  - Replies: 5
+- [[General Forum/Integration with cutting-edge Meta in u4gm|Integration with cutting-edge Meta in u4gm]]
+  - Created: *2025-03-10 7:47* by lalo233
+  - Last Activity: *2025-03-10 7:47*
+  - Replies: 0
+- [[General Forum/Farming for the brand new components in u4gm|Farming for the brand new components in u4gm]]
+  - Created: *2025-03-10 7:41* by lalo233
+  - Last Activity: *2025-03-10 7:41*
+  - Replies: 0
+- [[General Forum/In awe of the power of timed bursts|In awe of the power of timed bursts]]
+  - Created: *2010-03-31 15:30* by vegheadjones
+  - Last Activity: *2025-02-5 5:44*
+  - Replies: 28
+- [[General Forum/A fundamental conflict|A fundamental conflict]]
+  - Created: *2017-04-30 2:08* by Seraphim
+  - Last Activity: *2025-01-21 7:47*
+  - Replies: 35
+- [[General Forum/Combining Get Everything Done Bursts with Autofocus|Combining Get Everything Done Bursts with Autofocus]]
+  - Created: *2025-01-12 21:22* by Melanie Wilson
+  - Last Activity: *2025-01-17 2:27*
+  - Replies: 6
+- [[General Forum/Transitioning to a New Year|Transitioning to a New Year]]
+  - Created: *2025-01-3 21:06* by Mark H.
+  - Last Activity: *2025-01-11 9:56*
+  - Replies: 4
+- [[General Forum/Mark, have you broken Simple Scanning yet|Mark, have you broken Simple Scanning yet?]]
+  - Created: *2022-01-17 6:47* by Aaron Hsu
+  - Last Activity: *2025-01-2 5:46*
+  - Replies: 60
+- [[General Forum/RTM update|RTM update]]
+  - Created: *2024-12-20 21:25* by Seraphim
+  - Last Activity: *2024-12-30 20:53*
+  - Replies: 4
+- [[General Forum/Results That Matter (RTM)|Results That Matter (RTM)]]
+  - Created: *2023-10-7 8:08* by Seraphim
+  - Last Activity: *2024-12-20 21:26*
+  - Replies: 53
+- [[General Forum/Time Surfing (An Update)|Time Surfing (An Update)]]
+  - Created: *2024-10-27 12:48* by avrum
+  - Last Activity: *2024-11-13 21:25*
+  - Replies: 25
+- [[General Forum/I feel a disconnect between my tasks and my projects|I feel a disconnect between my tasks and my projects]]
+  - Created: *2024-10-2 21:05* by Manuel Gurrola
+  - Last Activity: *2024-11-5 13:47*
+  - Replies: 6
+- [[General Forum/Hello Again! from Cricket|Hello Again! from Cricket]]
+  - Created: *2024-10-8 20:46* by Cricket
+  - Last Activity: *2024-11-4 4:26*
+  - Replies: 14
+- [[General Forum/Just do something|Just do something]]
+  - Created: *2024-10-25 10:49* by Aaron Hsu
+  - Last Activity: *2024-10-27 12:55*
+  - Replies: 4
+- [[General Forum/Don't-do's and Leisure in lists|Don't-do's and Leisure in lists?]]
+  - Created: *2024-10-15 15:57* by Manuel Gurrola
+  - Last Activity: *2024-10-19 3:33*
+  - Replies: 3
+- [[General Forum/Looking for feedback for a randomized system|Looking for feedback for a randomized system]]
+  - Created: *2024-10-15 4:06* by Jesse
+  - Last Activity: *2024-10-16 2:30*
+  - Replies: 5
+- [[General Forum/GED & Halving Method & Deep Foundations|GED & Halving Method & Deep Foundations]]
+  - Created: *2024-08-31 11:35* by Lorenzo
+  - Last Activity: *2024-09-20 19:54*
+  - Replies: 19
+- [[General Forum/Evernote disaster|Evernote disaster]]
+  - Created: *2020-11-13 2:23* by Seraphim
+  - Last Activity: *2024-09-4 15:05*
+  - Replies: 38
+- [[General Forum/Request for Mark Review of the systems|Request for Mark: Review of the systems]]
+  - Created: *2024-08-20 22:16* by Manuel Gurrola
+  - Last Activity: *2024-08-28 21:49*
+  - Replies: 4
+- [[General Forum/Paul Bloom's extreme version of little and often|Paul Bloom's extreme version of "little and often"]]
+  - Created: *2024-08-13 19:44* by Jake
+  - Last Activity: *2024-08-26 20:11*
+  - Replies: 3
+- [[General Forum/A dedicated app for DIT|A dedicated app for DIT]]
+  - Created: *2024-08-11 4:44* by JY Li
+  - Last Activity: *2024-08-22 23:07*
+  - Replies: 5
+- [[General Forum/Advice for Overwhelming Amount of Project Ideas|Advice for Overwhelming Amount of Project Ideas?]]
+  - Created: *2024-08-6 1:37* by Nathan
+  - Last Activity: *2024-08-21 14:27*
+  - Replies: 14
+- [[General Forum/Elon Musk's engineering mantra|Elon Musk's engineering mantra]]
+  - Created: *2024-08-3 18:04* by Chris
+  - Last Activity: *2024-08-3 18:04*
+  - Replies: 0
+- [[General Forum/Tip of the hat to Mark|Tip of the hat to Mark]]
+  - Created: *2024-07-10 13:29* by avrum
+  - Last Activity: *2024-07-31 19:15*
+  - Replies: 6
+- [[General Forum/Tools|Tools]]
+  - Created: *2009-02-21 20:13* by Mike
+  - Last Activity: *2024-07-30 20:42*
+  - Replies: 9
+- [[General Forum/Pokemon-inspired co-focusing app that works well with FVFVP!|Pokemon-inspired co-focusing app that works well with FV/FVP!]]
+  - Created: *2024-07-12 23:40* by Milton
+  - Last Activity: *2024-07-20 7:43*
+  - Replies: 5
+- [[General Forum/Zoho SalesIQ and TMetric Integration|Zoho SalesIQ and TMetric Integration]]
+  - Created: *2024-07-8 9:18* by Kate Gondarovskaya
+  - Last Activity: *2024-07-8 9:18*
+  - Replies: 0
+- [[General Forum/Uses for ChatGPT and Productivity|Uses for ChatGPT and Productivity]]
+  - Created: *2024-06-17 1:25* by avrum
+  - Last Activity: *2024-06-27 16:30*
+  - Replies: 19
+- [[General Forum/Writing or Journaling as a Productivity Tool|Writing or Journaling as a Productivity Tool?]]
+  - Created: *2024-05-29 18:29* by Brent
+  - Last Activity: *2024-06-15 5:34*
+  - Replies: 14
+- [[General Forum/Love Vashikaran Specialist|Love Vashikaran Specialist]]
+  - Created: *2024-06-3 9:06* by Astrologer RKSharma
+  - Last Activity: *2024-06-3 9:06*
+  - Replies: 0
+- [[General Forum/Contexts and Long Lists|Contexts and Long Lists]]
+  - Created: *2024-06-3 12:22* by Citrated
+  - Last Activity: *2024-06-3 15:41*
+  - Replies: 1
+- [[General Forum/Lists for language|Lists for language]]
+  - Created: *2024-06-2 14:42* by Danno Sullivan
+  - Last Activity: *2024-06-2 14:42*
+  - Replies: 0
+- [[General Forum/Lenten Accountability|Lenten Accountability]]
+  - Created: *2024-02-14 17:14* by Voluntas
+  - Last Activity: *2024-05-15 4:06*
+  - Replies: 39
+- [[General Forum/Recovering from Survival Mode|Recovering from Survival Mode]]
+  - Created: *2024-04-22 19:51* by LauraH
+  - Last Activity: *2024-05-6 15:42*
+  - Replies: 14
+- [[General Forum/Checkvist web based outliner  task management|Checkvist web based outliner / task management]]
+  - Created: *2011-05-18 6:36* by sabre23t
+  - Last Activity: *2024-05-2 12:45*
+  - Replies: 26
+- [[General Forum/Podcast Interview Time Surfing|Podcast Interview: Time Surfing]]
+  - Created: *2024-04-2 3:38* by avrum
+  - Last Activity: *2024-04-13 13:52*
+  - Replies: 2
+- [[General Forum/Domain not claimed error on TM systems page|"Domain not claimed" error on TM systems page]]
+  - Created: *2024-04-2 12:31* by michael
+  - Last Activity: *2024-04-7 12:51*
+  - Replies: 2
+- [[General Forum/Write everything and eventually overwhelm, or trust intuition and eventually overlook|Write everything and eventually overwhelm, or trust intuition and eventually overlook?]]
+  - Created: *2024-03-16 14:45* by Scott Moehring
+  - Last Activity: *2024-04-1 23:07*
+  - Replies: 18
+- [[General Forum/No, I don’t want to build better reading habits|No, I don’t want to build better reading habits]]
+  - Created: *2023-11-29 16:07* by Chris Cooper
+  - Last Activity: *2024-03-9 13:44*
+  - Replies: 6
+- [[General Forum/Index Card Game|Index Card Game]]
+  - Created: *2024-02-23 23:22* by Brent
+  - Last Activity: *2024-03-7 20:57*
+  - Replies: 24
+- [[General Forum/Index Cards, Spinning Plates and Tickler Files|Index Cards, Spinning Plates and Tickler Files]]
+  - Created: *2020-07-10 18:29* by Brent
+  - Last Activity: *2024-03-6 4:11*
+  - Replies: 17
+- [[General Forum/System 1 vs System 2 in time management|System 1 vs System 2 in time management]]
+  - Created: *2024-02-13 22:06* by Seraphim
+  - Last Activity: *2024-03-3 23:43*
+  - Replies: 37
+- [[General Forum/What's Better|What's Better?]]
+  - Created: *2024-03-3 18:02* by Mark H.
+  - Last Activity: *2024-03-3 23:36*
+  - Replies: 4
+- [[General Forum/Survey your time management context|Survey: your time management context]]
+  - Created: *2024-03-1 16:37* by Seraphim
+  - Last Activity: *2024-03-3 23:30*
+  - Replies: 3
+- [[General Forum/Mark's influences|Mark's influences]]
+  - Created: *2023-06-28 15:43* by avrum
+  - Last Activity: *2024-02-28 3:28*
+  - Replies: 15
+- [[General Forum/Structured Procrastination, Task Triage, and long lists|Structured Procrastination, Task Triage, and long lists]]
+  - Created: *2024-02-21 17:11* by Mark H.
+  - Last Activity: *2024-02-27 23:49*
+  - Replies: 17
+- [[General Forum/The Real Purpose of To-Do Lists|The Real Purpose of To-Do Lists]]
+  - Created: *2024-02-14 18:54* by Seraphim
+  - Last Activity: *2024-02-18 15:08*
+  - Replies: 10
+- [[General Forum/Lenten Challenge Advice and Suggestions|Lenten Challenge Advice and Suggestions]]
+  - Created: *2024-02-4 15:34* by avrum
+  - Last Activity: *2024-02-16 0:16*
+  - Replies: 9
+- [[General Forum/An interesting advantage of simple scanning|An interesting advantage of simple scanning]]
+  - Created: *2024-01-30 2:50* by Aaron Hsu
+  - Last Activity: *2024-01-31 5:44*
+  - Replies: 1
+- [[General Forum/Gut feelings, notebooks and the mystical last page|Gut feelings, notebooks and the mystical last page]]
+  - Created: *2009-01-22 17:45* by Natalia
+  - Last Activity: *2024-01-31 4:09*
+  - Replies: 5
+- [[General Forum/How to Navigate Globe Map Time Zones for Effective Teamwork|How to Navigate Globe Map Time Zones for Effective Teamwork]]
+  - Created: *2024-01-30 8:53* by Kate Gondarovskaya
+  - Last Activity: *2024-01-30 8:53*
+  - Replies: 0
+- [[General Forum/Is Simple Scanning on the list of TM Systems|Is Simple Scanning on the list of TM Systems?]]
+  - Created: *2023-12-21 2:38* by Mark H.
+  - Last Activity: *2024-01-26 22:52*
+  - Replies: 3
+- [[General Forum/Hyper-scheduling vs Intuition|Hyper-scheduling vs Intuition]]
+  - Created: *2024-01-14 16:19* by avrum
+  - Last Activity: *2024-01-17 15:46*
+  - Replies: 11
+- [[General Forum/Simple Scanning Skills|Simple Scanning Skills]]
+  - Created: *2024-01-11 21:36* by Cameron
+  - Last Activity: *2024-01-11 23:03*
+  - Replies: 2
+- [[General Forum/Variability, Flow, and Little and Often|Variability, Flow, and "Little and Often"]]
+  - Created: *2023-12-26 5:25* by Seraphim
+  - Last Activity: *2024-01-5 17:23*
+  - Replies: 8
+- [[General Forum/Cybernetic transposition - efficacious or self-help snake oil|Cybernetic transposition - efficacious or self-help snake oil?]]
+  - Created: *2021-05-25 18:20* by IanS
+  - Last Activity: *2023-12-29 16:34*
+  - Replies: 4
+- [[General Forum/How to Overcome Challenges in Remote Consulting Jobs|How to Overcome Challenges in Remote Consulting Jobs]]
+  - Created: *2023-12-27 11:24* by Kate Gondarovskaya
+  - Last Activity: *2023-12-27 11:24*
+  - Replies: 0
+- [[General Forum/The Path to Awesomeness|The Path to Awesomeness]]
+  - Created: *2023-12-21 2:40* by Mark H.
+  - Last Activity: *2023-12-21 12:24*
+  - Replies: 3
+- [[General Forum/Happy 80th Birthday to Mark Forster!|Happy 80th Birthday to Mark Forster!]]
+  - Created: *2023-11-25 0:33* by Seraphim
+  - Last Activity: *2023-12-17 12:21*
+  - Replies: 15
+- [[General Forum/The Best 10 AI Product Description Generators|The Best 10 AI Product Description Generators]]
+  - Created: *2023-12-11 14:04* by Kate Gondarovskaya
+  - Last Activity: *2023-12-11 14:04*
+  - Replies: 0
+- [[General Forum/Dreaming, Pull and losing focus|Dreaming, Pull and losing focus]]
+  - Created: *2011-06-19 18:05* by avrum
+  - Last Activity: *2023-12-8 7:25*
+  - Replies: 30
+- [[General Forum/Article on turning tasks into questions|Article on turning tasks into questions]]
+  - Created: *2023-12-5 23:03* by IanS
+  - Last Activity: *2023-12-7 17:58*
+  - Replies: 4
+- [[General Forum/How To Build High-Performing Teams|How To Build High-Performing Teams]]
+  - Created: *2023-11-24 10:33* by Kate Gondarovskaya
+  - Last Activity: *2023-11-24 10:33*
+  - Replies: 0
+- [[General Forum/Revisiting AF4R|Revisiting AF4R]]
+  - Created: *2022-01-20 7:09* by Seraphim
+  - Last Activity: *2023-11-16 21:43*
+  - Replies: 37
+- [[General Forum/Looking for an app that works well for Autofocus|Looking for an app that works well for Autofocus]]
+  - Created: *2022-09-2 7:29* by stann
+  - Last Activity: *2023-11-10 4:35*
+  - Replies: 18
+- [[General Forum/System for very little personal time|System for very little personal time]]
+  - Created: *2023-10-31 19:29* by Cameron
+  - Last Activity: *2023-11-1 14:51*
+  - Replies: 3
+- [[General Forum/'How to Make Your Dreams Come True' applied to Stoicism|'How to Make Your Dreams Come True' applied to Stoicism]]
+  - Created: *2013-06-10 5:26* by Ryan Freckleton
+  - Last Activity: *2023-11-1 0:17*
+  - Replies: 12
+- [[General Forum/Relationships and Community|Relationships and Community]]
+  - Created: *2023-10-26 12:44* by avrum
+  - Last Activity: *2023-10-31 4:42*
+  - Replies: 7
+- [[General Forum/Which is your most effective system Which moved you fastest towards your Big Goals|Which is your most *effective* system? Which moved you fastest towards your Big Goals?]]
+  - Created: *2023-05-29 18:20* by Sbubs
+  - Last Activity: *2023-10-30 22:15*
+  - Replies: 50
+- [[General Forum/Brain performance and to-do lists|Brain performance and to-do lists]]
+  - Created: *2023-10-23 19:06* by Chris
+  - Last Activity: *2023-10-25 4:44*
+  - Replies: 6
+- [[General Forum/Shakespeare, Dante, and other fun books|Shakespeare, Dante, and other fun books]]
+  - Created: *2023-09-6 17:43* by Mark H.
+  - Last Activity: *2023-10-25 20:13*
+  - Replies: 8
+- [[General Forum/Video Review of Do It Tomorrow|Video Review of Do It Tomorrow]]
+  - Created: *2023-10-2 17:40* by Seraphim
+  - Last Activity: *2023-10-9 3:48*
+  - Replies: 8
+- [[General Forum/Difference 52 and 5T|Difference "5/2" and "5T"?]]
+  - Created: *2023-10-5 17:28* by alexw
+  - Last Activity: *2023-10-6 3:44*
+  - Replies: 2
+- [[General Forum/How long have you been here|How long have you been here?]]
+  - Created: *2023-09-12 22:04* by Seraphim
+  - Last Activity: *2023-10-6 22:13*
+  - Replies: 44
+- [[General Forum/Dreams - Taking it forward|Dreams - Taking it forward]]
+  - Created: *2020-02-26 16:32* by Sathya
+  - Last Activity: *2023-10-4 3:28*
+  - Replies: 9
+- [[General Forum/AF4RS Regulating commitments and WIP|AF4RS: Regulating commitments and WIP]]
+  - Created: *2023-09-27 0:57* by Seraphim
+  - Last Activity: *2023-09-27 0:57*
+  - Replies: 0
+- [[General Forum/What are your Two Things about productivitytime management|What are your "Two Things" about productivity/time management?]]
+  - Created: *2021-08-9 17:29* by Mike Brown
+  - Last Activity: *2023-09-24 7:13*
+  - Replies: 26
+- [[General Forum/Project management tools|Project management tools]]
+  - Created: *2015-05-15 1:33* by Simon
+  - Last Activity: *2023-09-21 22:34*
+  - Replies: 49
+- [[General Forum/Forster MacApple Fans|Forster Mac/Apple Fans]]
+  - Created: *2023-09-21 13:39* by avrum
+  - Last Activity: *2023-09-21 21:45*
+  - Replies: 4
+- [[General Forum/Looking for old post about a purchase decision technique|Looking for old post about a purchase decision technique]]
+  - Created: *2023-09-20 14:58* by Scott Moehring
+  - Last Activity: *2023-09-20 20:45*
+  - Replies: 4
+- [[General Forum/Has anyone tried reverse AF1|Has anyone tried reverse AF1?]]
+  - Created: *2023-09-14 2:44* by Paul MacNeil
+  - Last Activity: *2023-09-14 15:54*
+  - Replies: 3
+- [[General Forum/The best system is no system|The best system is "no system"]]
+  - Created: *2023-09-6 1:45* by Aaron Hsu
+  - Last Activity: *2023-09-13 14:18*
+  - Replies: 11
+- [[General Forum/Recent discussion on Open and Closed Lists|Recent discussion on Open and Closed Lists]]
+  - Created: *2023-09-3 14:08* by avrum
+  - Last Activity: *2023-09-6 3:55*
+  - Replies: 4
+- [[General Forum/Revisiting The Scatter Map (Part 2.. 3)|Revisiting The Scatter Map (Part 2.. 3?)]]
+  - Created: *2023-09-6 14:24* by avrum
+  - Last Activity: *2023-09-6 17:23*
+  - Replies: 1
+- [[General Forum/Suggestions for a Done List idea|Suggestions for a "Done List" idea]]
+  - Created: *2023-08-31 17:05* by avrum
+  - Last Activity: *2023-09-6 17:21*
+  - Replies: 29
+- [[General Forum/DWM - mix 730 day items with date-specific items|DWM - mix 7/30 day items with date-specific items?]]
+  - Created: *2023-08-26 23:27* by Mark H.
+  - Last Activity: *2023-08-31 21:53*
+  - Replies: 16
+- [[General Forum/DWM 7 days tasks|DWM 7 days tasks]]
+  - Created: *2023-08-29 7:59* by Fabien Kieffer
+  - Last Activity: *2023-08-29 20:28*
+  - Replies: 2
+- [[General Forum/Help - links broken|Help - links broken]]
+  - Created: *2023-08-27 16:13* by avrum
+  - Last Activity: *2023-08-28 11:51*
+  - Replies: 6
+- [[General Forum/A Different Random Method|A Different Random Method]]
+  - Created: *2023-08-23 15:09* by Daniel M
+  - Last Activity: *2023-08-24 18:24*
+  - Replies: 2
+- [[General Forum/Kindle Scribe for AF|Kindle Scribe for AF]]
+  - Created: *2023-08-22 10:56* by DavidK007
+  - Last Activity: *2023-08-22 10:56*
+  - Replies: 0
+- [[General Forum/Independent Confirmation of Easiest First|Independent Confirmation of "Easiest First"?]]
+  - Created: *2023-08-9 23:32* by Aaron Hsu
+  - Last Activity: *2023-08-10 13:04*
+  - Replies: 1
+- [[General Forum/Oscillating Lists|Oscillating Lists]]
+  - Created: *2023-08-3 21:50* by Brent
+  - Last Activity: *2023-08-4 18:11*
+  - Replies: 2
+- [[General Forum/Website Issues|Website Issues]]
+  - Created: *2022-11-14 14:25* by Cafe655
+  - Last Activity: *2023-07-30 12:42*
+  - Replies: 5
+- [[General Forum/Discussing Do It Tomorrow during a webinar at 8pm central tonight|Discussing "Do It Tomorrow" during a webinar at 8pm central tonight]]
+  - Created: *2023-07-5 15:19* by Cafe655
+  - Last Activity: *2023-07-27 20:40*
+  - Replies: 6
+- [[General Forum/Appointments  Calendar|Appointments / Calendar]]
+  - Created: *2013-06-24 2:18* by Marco
+  - Last Activity: *2023-07-27 20:34*
+  - Replies: 11
+- [[General Forum/Dopamine Mining|Dopamine Mining]]
+  - Created: *2023-07-17 14:27* by James Louis
+  - Last Activity: *2023-07-17 14:36*
+  - Replies: 1
+- [[General Forum/New System Three Strikes|New System: Three Strikes]]
+  - Created: *2023-05-28 16:48* by avrum
+  - Last Activity: *2023-07-2 21:13*
+  - Replies: 15
+- [[General Forum/Doing the emotional work|Doing the emotional work]]
+  - Created: *2023-05-20 0:58* by Aaron Hsu
+  - Last Activity: *2023-06-16 7:00*
+  - Replies: 11
+- [[General Forum/Elastic AF…Or Rather Enhanced AF4!|Elastic AF…Or Rather Enhanced AF4!]]
+  - Created: *2023-04-20 4:32* by Ed Z
+  - Last Activity: *2023-06-10 21:48*
+  - Replies: 13
+- [[General Forum/Attempt easy Tasks as if they were difficult, and difficult as if they were easy|"Attempt easy Tasks as if they were difficult, and difficult as if they were easy"]]
+  - Created: *2023-06-8 10:37* by Ed Z
+  - Last Activity: *2023-06-9 6:55*
+  - Replies: 1
+- [[General Forum/Autofocus 4 modified.|Autofocus 4 modified.]]
+  - Created: *2023-06-9 15:43* by Cameron
+  - Last Activity: *2023-06-9 19:09*
+  - Replies: 1
+- [[General Forum/Low-Level Systems|Low-Level Systems]]
+  - Created: *2023-05-23 22:20* by Mark H.
+  - Last Activity: *2023-05-24 12:04*
+  - Replies: 2
+- [[General Forum/Specific reason for keeping a single list|Specific reason for keeping a single list?]]
+  - Created: *2023-05-2 17:36* by Voluntas
+  - Last Activity: *2023-05-22 23:15*
+  - Replies: 19
+- [[General Forum/Questioning in a long list|Questioning in a long list]]
+  - Created: *2023-04-5 21:42* by Mark H.
+  - Last Activity: *2023-05-11 5:24*
+  - Replies: 6
+- [[General Forum/New system for May 23|New system for May 23]]
+  - Created: *2023-04-25 21:26* by Anon
+  - Last Activity: *2023-04-26 21:54*
+  - Replies: 2
+- [[General Forum/Nibble that frog!|Nibble that frog!]]
+  - Created: *2023-04-14 20:26* by Vegheadjones
+  - Last Activity: *2023-04-26 19:34*
+  - Replies: 16
+- [[General Forum/DIT plus Randomizer|DIT plus Randomizer]]
+  - Created: *2023-03-18 3:48* by Seraphim
+  - Last Activity: *2023-04-24 18:30*
+  - Replies: 17
+- [[General Forum/Does anyone have any advice for overcoming serious procrastination|Does anyone have any advice for overcoming serious procrastination?]]
+  - Created: *2010-05-18 15:25* by Simon H
+  - Last Activity: *2023-04-20 9:59*
+  - Replies: 84
+- [[General Forum/Atomic Habits|Atomic Habits]]
+  - Created: *2019-04-18 14:27* by Alan Baljeu
+  - Last Activity: *2023-04-11 10:26*
+  - Replies: 38
+- [[General Forum/How's everyone doing in the Lenten challenge|How's everyone doing in the Lenten challenge?]]
+  - Created: *2023-02-28 6:52* by Aaron Hsu
+  - Last Activity: *2023-04-9 10:35*
+  - Replies: 18
+- [[General Forum/LAPS the Life Area Planning System|LAPS: the Life Area Planning System]]
+  - Created: *2023-02-21 3:23* by Alan Baljeu
+  - Last Activity: *2023-04-6 19:59*
+  - Replies: 13
+- [[General Forum/Andrew Huberman discovers structured procrastination|Andrew Huberman discovers structured procrastination]]
+  - Created: *2023-03-30 13:20* by Jacqueline
+  - Last Activity: *2023-03-31 1:57*
+  - Replies: 2
+- [[General Forum/Done lists|Done lists]]
+  - Created: *2023-03-9 10:31* by David C
+  - Last Activity: *2023-03-13 10:45*
+  - Replies: 3
+- [[General Forum/Ultra flexible focusing technique. Applying board game mechanics to small closed lists in Workflowy|Ultra flexible focusing technique. Applying board game mechanics to small closed lists in Workflowy]]
+  - Created: *2023-03-1 13:49* by Cafe655
+  - Last Activity: *2023-03-4 4:33*
+  - Replies: 4
+- [[General Forum/Assessing ReZero, AF2-SD, and NQ-FVP|Assessing Re:Zero, AF2-SD, and NQ-FVP]]
+  - Created: *2023-01-20 21:56* by Aaron Hsu
+  - Last Activity: *2023-01-25 20:57*
+  - Replies: 3
+- [[General Forum/My latest experiment with my own systems|My latest experiment with my own systems]]
+  - Created: *2023-01-7 6:41* by Aaron Hsu
+  - Last Activity: *2023-01-25 19:33*
+  - Replies: 5
+- [[General Forum/Using a SIMPLE database for Final Version or similar time management systems|Using a SIMPLE database for Final Version or similar time management systems]]
+  - Created: *2023-01-15 17:28* by Mark Dunn
+  - Last Activity: *2023-01-24 1:52*
+  - Replies: 11
+- [[General Forum/From 2007 Mark's Top 7 New Year's Resolutions|From 2007: Mark's Top 7 New Year's Resolutions]]
+  - Created: *2023-01-6 1:54* by Mike Brown
+  - Last Activity: *2023-01-9 17:21*
+  - Replies: 5
+- [[General Forum/Happy 2023!|Happy 2023!]]
+  - Created: *2023-01-1 22:27* by Alan Baljeu
+  - Last Activity: *2023-01-3 16:11*
+  - Replies: 2
+- [[General Forum/a Christmas card for Mark Forster|a Christmas card for Mark Forster]]
+  - Created: *2022-12-23 22:59* by Seraphim
+  - Last Activity: *2022-12-24 15:14*
+  - Replies: 3
+- [[General Forum/AF and ADD  ADHD|AF and ADD / ADHD]]
+  - Created: *2009-02-21 14:22* by Mark
+  - Last Activity: *2022-12-21 16:46*
+  - Replies: 19
+- [[General Forum/Bookmarklet to fix this site's layout|Bookmarklet to fix this site's layout]]
+  - Created: *2022-10-13 5:43* by UmbrellaWeather
+  - Last Activity: *2022-12-17 16:34*
+  - Replies: 28
+- [[General Forum/Mark, what systems do you use today, and why|Mark, what systems do you use today, and why?]]
+  - Created: *2022-12-15 22:53* by Aaron Hsu
+  - Last Activity: *2022-12-16 19:01*
+  - Replies: 5
+- [[General Forum/Mark Forster equivalent of David Allen's Horizons of Focus|Mark Forster equivalent of David Allen's Horizons of Focus ?]]
+  - Created: *2022-12-11 4:09* by Mark H.
+  - Last Activity: *2022-12-12 4:45*
+  - Replies: 6
+- [[General Forum/Convergences around Deep Work|Convergences around Deep Work]]
+  - Created: *2022-12-10 9:15* by Aaron Hsu
+  - Last Activity: *2022-12-10 9:15*
+  - Replies: 0
+- [[General Forum/Old NotebookNew Notebook|Old Notebook/New Notebook]]
+  - Created: *2022-11-4 15:46* by Mark H
+  - Last Activity: *2022-12-10 4:08*
+  - Replies: 28
+- [[General Forum/Designing a task management system with ChatGPT just for fun|Designing a task management system with ChatGPT just for fun]]
+  - Created: *2022-12-4 15:40* by Don R
+  - Last Activity: *2022-12-4 18:19*
+  - Replies: 3
+- [[General Forum/What's Next|What's Next?]]
+  - Created: *2020-06-20 14:17* by Alan Baljeu
+  - Last Activity: *2022-11-22 16:00*
+  - Replies: 9
+- [[General Forum/What's the name of the system that...|What's the name of the system that...]]
+  - Created: *2022-11-7 14:44* by Manuel Gurrola
+  - Last Activity: *2022-11-14 2:56*
+  - Replies: 6
+- [[General Forum/On Grazing vs. Hunting|On Grazing vs. Hunting]]
+  - Created: *2022-10-25 23:16* by Aaron Hsu
+  - Last Activity: *2022-10-28 7:51*
+  - Replies: 4
+- [[General Forum/Splitting long list into active and archive lists|Splitting "long list" into "active" and "archive" lists?]]
+  - Created: *2022-10-25 16:36* by Brian
+  - Last Activity: *2022-10-27 2:36*
+  - Replies: 4
+- [[General Forum/I think Autofocus is Mark's GTD (in the good sense)|I think Autofocus is Mark's GTD (in the good sense)]]
+  - Created: *2022-09-28 3:06* by Aaron Hsu
+  - Last Activity: *2022-10-25 22:36*
+  - Replies: 45
+- [[General Forum/DWM instructions and question|DWM instructions and question]]
+  - Created: *2022-10-6 13:44* by avrum
+  - Last Activity: *2022-10-22 14:41*
+  - Replies: 16
+- [[General Forum/Synopsis for the evolution and interrelation of Mark's various systems|Synopsis for the evolution and interrelation of Mark's various systems?]]
+  - Created: *2022-10-17 0:43* by Brian
+  - Last Activity: *2022-10-20 15:45*
+  - Replies: 11
+- [[General Forum/Question re Mark's Book|Question re: Mark's Book]]
+  - Created: *2022-10-14 13:23* by avrum
+  - Last Activity: *2022-10-14 16:13*
+  - Replies: 2
+- [[General Forum/Article about Autofocus on The Art of Manliness|Article about Autofocus on "The Art of Manliness"]]
+  - Created: *2022-09-22 15:30* by Chris G.
+  - Last Activity: *2022-10-1 23:09*
+  - Replies: 12
+- [[General Forum/Restarting Serial-No List with some minor changes|Restarting Serial-No List with some minor changes]]
+  - Created: *2022-09-30 21:12* by Seraphim
+  - Last Activity: *2022-10-1 22:01*
+  - Replies: 6
+- [[General Forum/STRATEGIC TOPOGRAPHY CHANGE|STRATEGIC "TOPOGRAPHY" CHANGE]]
+  - Created: *2022-09-19 14:07* by Cafe655
+  - Last Activity: *2022-09-30 22:51*
+  - Replies: 4
+- [[General Forum/Serial No-List -- Master Thread|Serial No-List -- Master Thread]]
+  - Created: *2019-02-13 6:41* by Seraphim
+  - Last Activity: *2022-09-30 21:12*
+  - Replies: 15
+- [[General Forum/The long list book|The long list book]]
+  - Created: *2022-09-11 20:04* by Aaron Hsu
+  - Last Activity: *2022-09-29 20:58*
+  - Replies: 4
+- [[General Forum/Work Breakdown Structures|Work Breakdown Structures]]
+  - Created: *2022-09-26 20:48* by Conor Cook
+  - Last Activity: *2022-09-27 21:15*
+  - Replies: 4
+- [[General Forum/Definition of Done For Now|Definition of Done For Now]]
+  - Created: *2022-09-9 21:14* by Ryan Freckleton
+  - Last Activity: *2022-09-17 23:55*
+  - Replies: 2
+- [[General Forum/Do it Tomorrow audiobook|Do it Tomorrow audiobook]]
+  - Created: *2022-09-9 23:14* by Don R
+  - Last Activity: *2022-09-11 13:15*
+  - Replies: 2
+- [[General Forum/My PKM system|My PKM system]]
+  - Created: *2022-08-24 21:25* by Cafe655
+  - Last Activity: *2022-09-3 15:29*
+  - Replies: 2
+- [[General Forum/Sooner or Later - Everything Will Get Done|Sooner or Later - Everything Will Get Done]]
+  - Created: *2022-05-15 15:28* by Alan Baljeu
+  - Last Activity: *2022-08-24 1:32*
+  - Replies: 9
+- [[General Forum/Question on DIT|Question on DIT]]
+  - Created: *2022-08-17 16:12* by Fabien Kieffer
+  - Last Activity: *2022-08-18 7:28*
+  - Replies: 2
+- [[General Forum/Tactics and Strategies for Pruning Long Lists|Tactics and Strategies for Pruning Long Lists]]
+  - Created: *2022-07-30 6:38* by Aaron Hsu
+  - Last Activity: *2022-08-16 3:40*
+  - Replies: 35
+- [[General Forum/Which system managed commitment and attention the best|Which system managed commitment and attention the best?]]
+  - Created: *2022-08-12 20:03* by Aaron Hsu
+  - Last Activity: *2022-08-14 14:42*
+  - Replies: 4
+- [[General Forum/Resistance Zero Report|Resistance Zero Report]]
+  - Created: *2022-07-26 1:40* by Ryan Freckleton
+  - Last Activity: *2022-08-12 18:19*
+  - Replies: 8
+- [[General Forum/Book, WHY GREATNESS CANNOT BE PLANNED – THE MYTH OF THE OBJECTIVE|Book, "WHY GREATNESS CANNOT BE PLANNED – THE MYTH OF THE OBJECTIVE"]]
+  - Created: *2022-07-2 14:48* by Cafe655
+  - Last Activity: *2022-08-9 20:07*
+  - Replies: 37
+- [[General Forum/5-2 time management method list of reminders turns into a to-do list !|5-2 time management method: list of reminders turns into a to-do list !]]
+  - Created: *2022-08-7 14:43* by sokolgeo
+  - Last Activity: *2022-08-8 15:59*
+  - Replies: 4
+- [[General Forum/Do it now or write it down|"Do it now" or "write it down"]]
+  - Created: *2022-05-8 23:50* by Cameron
+  - Last Activity: *2022-07-22 2:25*
+  - Replies: 17
+- [[General Forum/Big sequential tasks in long-list systems|Big sequential tasks in long-list systems]]
+  - Created: *2022-06-12 17:22* by Belacqua
+  - Last Activity: *2022-07-21 20:46*
+  - Replies: 13
+- [[General Forum/How do I learn things not very slower|How do I learn things not very slower?]]
+  - Created: *2022-06-2 4:07* by shivajikobardan
+  - Last Activity: *2022-07-18 16:46*
+  - Replies: 5
+- [[General Forum/Fogg Behavior Model|Fogg Behavior Model]]
+  - Created: *2022-06-15 7:42* by Charles
+  - Last Activity: *2022-07-16 1:11*
+  - Replies: 1
+- [[General Forum/How important is the order of tasks for Resistance Zero|How important is the order of tasks for Resistance: Zero?]]
+  - Created: *2022-07-13 15:17* by vegheadjones
+  - Last Activity: *2022-07-13 16:08*
+  - Replies: 3
+- [[General Forum/Resistance Zero Questions and Answers|Resistance Zero: Questions and Answers]]
+  - Created: *2022-06-16 14:03* by avrum
+  - Last Activity: *2022-07-13 0:20*
+  - Replies: 24
+- [[General Forum/30, 60, and 90 minutes|30, 60, and 90 minutes]]
+  - Created: *2022-07-3 15:45* by Mike Brown
+  - Last Activity: *2022-07-4 17:12*
+  - Replies: 1
+- [[General Forum/Types of Resistance|Types of Resistance]]
+  - Created: *2022-06-30 2:12* by Belacqua
+  - Last Activity: *2022-07-4 0:24*
+  - Replies: 10
+- [[General Forum/Salience Zero|Salience Zero]]
+  - Created: *2022-06-30 13:33* by Alan Baljeu
+  - Last Activity: *2022-07-3 13:54*
+  - Replies: 2
+- [[General Forum/Combining timers with list systems|Combining timers with list systems]]
+  - Created: *2022-06-15 2:21* by Belacqua
+  - Last Activity: *2022-06-27 20:23*
+  - Replies: 4
+- [[General Forum/Sharing the system that works for me|Sharing the system that works for me]]
+  - Created: *2022-06-8 3:00* by Borgendorf
+  - Last Activity: *2022-06-27 19:27*
+  - Replies: 5
+- [[General Forum/AI Experiment in Minecraft - What Can We Learn|AI Experiment in Minecraft - What Can We Learn?]]
+  - Created: *2022-06-26 11:33* by Charles
+  - Last Activity: *2022-06-26 20:37*
+  - Replies: 1
+- [[General Forum/Resistance Zero Experience Report|Resistance Zero Experience Report]]
+  - Created: *2022-06-18 0:30* by Aaron Hsu
+  - Last Activity: *2022-06-24 21:11*
+  - Replies: 13
+- [[General Forum/Dalton's Resistance Zero Log|Dalton's Resistance Zero Log]]
+  - Created: *2022-06-16 21:39* by Dalton
+  - Last Activity: *2022-06-16 21:39*
+  - Replies: 0
+- [[General Forum/Dalton's Simple Scanning Log|Dalton's Simple Scanning Log]]
+  - Created: *2022-05-7 0:32* by Dalton
+  - Last Activity: *2022-06-16 21:34*
+  - Replies: 2
+- [[General Forum/Sticking to the list... short or long.|Sticking to the list... short or long.]]
+  - Created: *2018-12-9 16:49* by avrum
+  - Last Activity: *2022-06-10 9:17*
+  - Replies: 33
+- [[General Forum/Confession|Confession]]
+  - Created: *2022-06-8 2:05* by Alan Baljeu
+  - Last Activity: *2022-06-10 18:22*
+  - Replies: 4
+- [[General Forum/My bedtime crash routine|My bedtime crash routine]]
+  - Created: *2022-06-6 13:46* by Chris Cooper
+  - Last Activity: *2022-06-8 5:49*
+  - Replies: 3
+- [[General Forum/Best System for Small Business Owner|Best System for Small Business Owner]]
+  - Created: *2022-05-19 17:48* by Sbubs
+  - Last Activity: *2022-06-6 17:36*
+  - Replies: 19
+- [[General Forum/Mini Habits|Mini Habits]]
+  - Created: *2022-05-28 8:00* by Charles
+  - Last Activity: *2022-06-3 5:32*
+  - Replies: 3
+- [[General Forum/Life management system from Stephen Guise|Life management system from Stephen Guise]]
+  - Created: *2022-05-28 7:51* by Charles
+  - Last Activity: *2022-05-29 12:01*
+  - Replies: 2
+- [[General Forum/A universal solution to unnecessary complexity|A universal solution to unnecessary complexity?]]
+  - Created: *2022-05-26 22:52* by Alan Baljeu
+  - Last Activity: *2022-05-27 23:57*
+  - Replies: 3
+- [[General Forum/Countdown timers with silent alarms|Countdown timers with silent alarms]]
+  - Created: *2022-05-21 17:42* by Belacqua
+  - Last Activity: *2022-05-25 15:53*
+  - Replies: 4
+- [[General Forum/Best of both worlds (Analog and Digital)|Best of both worlds (Analog and Digital)]]
+  - Created: *2022-03-7 17:15* by avrum
+  - Last Activity: *2022-05-19 17:30*
+  - Replies: 15
+- [[General Forum/How I learnt to love procrastination|How I learnt to love procrastination]]
+  - Created: *2012-09-6 20:52* by michael
+  - Last Activity: *2022-05-19 13:17*
+  - Replies: 7
+- [[General Forum/The System I Actually Can Stick To|The System I Actually Can Stick To]]
+  - Created: *2022-05-10 2:51* by Alan Baljeu
+  - Last Activity: *2022-05-15 14:15*
+  - Replies: 7
+- [[General Forum/Min-Max How I handle high resistance as well as time waster tasks|Min-Max: How I handle high resistance as well as "time waster" tasks]]
+  - Created: *2022-04-24 23:19* by Ed Z
+  - Last Activity: *2022-05-12 13:32*
+  - Replies: 10
+- [[General Forum/Silly Decluttering Technique|Silly Decluttering Technique]]
+  - Created: *2022-05-11 13:11* by Alan Baljeu
+  - Last Activity: *2022-05-11 22:04*
+  - Replies: 1
+- [[General Forum/Productivity Problem Out of sight, Out of mind|Productivity Problem: Out of sight, Out of mind]]
+  - Created: *2022-05-10 13:36* by avrum
+  - Last Activity: *2022-05-11 0:59*
+  - Replies: 2
+- [[General Forum/Ethereum Price|Ethereum Price]]
+  - Created: *2022-05-9 7:09* by Wavex
+  - Last Activity: *2022-05-9 7:09*
+  - Replies: 0
+- [[General Forum/Doing tasks v Desking tasks|Doing tasks v Desking tasks]]
+  - Created: *2022-05-2 9:50* by Mrs Move Forward
+  - Last Activity: *2022-05-8 11:01*
+  - Replies: 5
+- [[General Forum/What high-performers did before they reached the top|What high-performers did before they reached the top]]
+  - Created: *2022-05-4 5:29* by Aaron Hsu
+  - Last Activity: *2022-05-5 20:41*
+  - Replies: 7
+- [[General Forum/the search for the perfect system|the search for the perfect system]]
+  - Created: *2022-05-2 16:58* by Seraphim
+  - Last Activity: *2022-05-5 10:56*
+  - Replies: 9
+- [[General Forum/Habits as Rituals|Habits as Rituals]]
+  - Created: *2022-04-25 15:15* by Alan Baljeu
+  - Last Activity: *2022-05-1 21:45*
+  - Replies: 14
+- [[General Forum/SS Scan + AF1 Dismiss|SS Scan + AF1 Dismiss]]
+  - Created: *2022-04-29 6:17* by Charles
+  - Last Activity: *2022-04-29 12:34*
+  - Replies: 1
+- [[General Forum/How do you ponder in a no list system|How do you "ponder" in a no list system?]]
+  - Created: *2022-04-15 10:49* by Aaron Hsu
+  - Last Activity: *2022-04-17 23:14*
+  - Replies: 10
+- [[General Forum/How would you judge between systems|How would *you* judge between systems?]]
+  - Created: *2022-04-15 10:17* by Aaron Hsu
+  - Last Activity: *2022-04-17 19:25*
+  - Replies: 11
+- [[General Forum/Flexible Autofocus|Flexible Autofocus]]
+  - Created: *2022-04-14 3:32* by Mike Brown
+  - Last Activity: *2022-04-16 8:40*
+  - Replies: 2
+- [[General Forum/System rules impact on life patterns over time.|System "rules" impact on life patterns over time.]]
+  - Created: *2022-04-2 16:56* by Cafe655
+  - Last Activity: *2022-04-8 15:39*
+  - Replies: 13
+- [[General Forum/Autofocus 1 and weekly dismissal|Autofocus 1 and weekly dismissal]]
+  - Created: *2022-04-4 18:07* by Christopher
+  - Last Activity: *2022-04-7 9:36*
+  - Replies: 5
+- [[General Forum/OCIN system v2|OCIN system v2]]
+  - Created: *2022-04-3 8:11* by Nico
+  - Last Activity: *2022-04-7 19:03*
+  - Replies: 1
+- [[General Forum/Mind-wandering can be good for you|Mind-wandering can be good for you]]
+  - Created: *2022-03-28 5:13* by Mark H.
+  - Last Activity: *2022-04-1 15:38*
+  - Replies: 8
+- [[General Forum/My Lenten Challenge Post-mortem|My Lenten Challenge Post-mortem]]
+  - Created: *2022-03-23 1:38* by Aaron Hsu
+  - Last Activity: *2022-03-28 19:08*
+  - Replies: 3
+- [[General Forum/Book that advocates a no-list method|Book that advocates a no-list method]]
+  - Created: *2022-03-26 2:36* by Mark H.
+  - Last Activity: *2022-03-28 18:26*
+  - Replies: 6
+- [[General Forum/A blog that joined the heavenly choir|A blog that joined the heavenly choir?]]
+  - Created: *2022-03-25 10:03* by Chris Cooper
+  - Last Activity: *2022-03-25 19:08*
+  - Replies: 2
+- [[General Forum/Themes, not goals|Themes, not goals]]
+  - Created: *2022-03-21 11:04* by michael
+  - Last Activity: *2022-03-23 1:28*
+  - Replies: 7
+- [[General Forum/Dream's what's better list alongside Autofocus (AF1)|Dream's "what's better" list alongside Autofocus (AF1)]]
+  - Created: *2022-03-7 15:43* by Christopher
+  - Last Activity: *2022-03-13 2:50*
+  - Replies: 3
+- [[General Forum/Lenten Challenge has disappeared|Lenten Challenge has disappeared]]
+  - Created: *2022-03-1 18:07* by Alan Baljeu
+  - Last Activity: *2022-03-1 19:44*
+  - Replies: 1
+- [[General Forum/Notes apps are where ideas go to die. And that’s good.|"Notes apps are where ideas go to die. And that’s good."]]
+  - Created: *2022-02-28 15:51* by Mike Brown
+  - Last Activity: *2022-03-1 14:22*
+  - Replies: 3
+- [[General Forum/Randorama|Randorama]]
+  - Created: *2022-02-22 22:47* by vegheadjones
+  - Last Activity: *2022-02-28 18:13*
+  - Replies: 2
+- [[General Forum/High Speed Time Management|High Speed Time Management]]
+  - Created: *2022-02-6 20:07* by Belacqua
+  - Last Activity: *2022-02-25 23:53*
+  - Replies: 37
+- [[General Forum/Making life a video game|Making life a video game]]
+  - Created: *2022-02-21 20:50* by Charles
+  - Last Activity: *2022-02-25 23:18*
+  - Replies: 1
+- [[General Forum/Simplemind has addicted me to the iPad|Simplemind has addicted me to the iPad]]
+  - Created: *2013-09-17 20:23* by Alan Baljeu
+  - Last Activity: *2022-02-22 19:06*
+  - Replies: 15
+- [[General Forum/Common Sense vs Chaos|Common Sense vs Chaos]]
+  - Created: *2011-03-2 2:27* by Seraphim
+  - Last Activity: *2022-02-21 6:07*
+  - Replies: 124
+- [[General Forum/Archives of DIT yahoo group|Archives of DIT yahoo group]]
+  - Created: *2022-02-21 21:53* by Fabien Kieffer
+  - Last Activity: *2022-02-21 21:53*
+  - Replies: 0
+- [[General Forum/Union of FV with random|Union of FV with random]]
+  - Created: *2022-02-17 23:34* by FLWfan
+  - Last Activity: *2022-02-19 21:07*
+  - Replies: 5
+- [[General Forum/Responsiveness, George Marshall, Cal Newport|Responsiveness, George Marshall, Cal Newport]]
+  - Created: *2022-02-17 22:32* by Aaron Hsu
+  - Last Activity: *2022-02-17 22:32*
+  - Replies: 0
+- [[General Forum/What system have you stuck with the longest|What system have you stuck with the longest?]]
+  - Created: *2022-02-2 3:27* by Charles
+  - Last Activity: *2022-02-15 9:39*
+  - Replies: 8
+- [[General Forum/Weighting Randomizer methods|Weighting Randomizer methods?]]
+  - Created: *2022-02-4 2:40* by Aaron Hsu
+  - Last Activity: *2022-02-15 3:58*
+  - Replies: 18
+- [[General Forum/Time Surfing by Paul Loomans|Time Surfing by Paul Loomans]]
+  - Created: *2022-02-6 12:56* by Aaron Hsu
+  - Last Activity: *2022-02-10 1:54*
+  - Replies: 19
+- [[General Forum/Hello - Looking for my old Time Management Ebooks|Hello - Looking for my old Time Management Ebooks]]
+  - Created: *2022-02-7 17:32* by Gerry
+  - Last Activity: *2022-02-9 16:56*
+  - Replies: 9
+- [[General Forum/Throwing tasks into the future|Throwing tasks into the future]]
+  - Created: *2022-02-5 6:25* by Charles
+  - Last Activity: *2022-02-8 14:02*
+  - Replies: 9
+- [[General Forum/Is it time to reconsider AF4|Is it time to reconsider AF4?]]
+  - Created: *2022-02-6 2:00* by Belacqua
+  - Last Activity: *2022-02-7 5:16*
+  - Replies: 4
+- [[General Forum/Scanning whichever part of the list you feel like|Scanning whichever part of the list you feel like]]
+  - Created: *2022-02-4 7:23* by Charles
+  - Last Activity: *2022-02-4 19:54*
+  - Replies: 3
+- [[General Forum/New addition to the random method|New addition to the random method]]
+  - Created: *2021-07-31 16:32* by Paul MacNeil
+  - Last Activity: *2022-02-3 3:07*
+  - Replies: 17
+- [[General Forum/High Resistance|High Resistance]]
+  - Created: *2018-12-7 13:26* by Jane
+  - Last Activity: *2022-02-3 19:20*
+  - Replies: 24
+- [[General Forum/How to do you stop from switching systems and tools!|How to do you stop from switching systems and tools?!]]
+  - Created: *2021-05-24 23:23* by Mike
+  - Last Activity: *2022-02-3 16:00*
+  - Replies: 59
+- [[General Forum/Interesting article on to-do lists|Interesting article on to-do lists]]
+  - Created: *2022-01-28 8:40* by Charles
+  - Last Activity: *2022-01-31 3:35*
+  - Replies: 7
+- [[General Forum/DIT - Current Initiative, Projects|DIT - Current Initiative, Projects]]
+  - Created: *2022-01-25 18:01* by Mark H.
+  - Last Activity: *2022-01-29 15:14*
+  - Replies: 2
+- [[General Forum/Alternative Approach to Resistance Do Nothing, Be Bored|Alternative Approach to Resistance: Do Nothing, Be Bored]]
+  - Created: *2022-01-22 0:08* by Aaron Hsu
+  - Last Activity: *2022-01-25 23:41*
+  - Replies: 16
+- [[General Forum/Children and Productivity Systems|Children and Productivity Systems]]
+  - Created: *2022-01-20 16:23* by avrum
+  - Last Activity: *2022-01-23 20:02*
+  - Replies: 14
+- [[General Forum/Insights from computer science on how to manage your time more effectively|Insights from computer science on how to manage your time more effectively]]
+  - Created: *2022-01-15 3:47* by Charles
+  - Last Activity: *2022-01-17 6:44*
+  - Replies: 8
+- [[General Forum/What is my next move|What is my next move?]]
+  - Created: *2022-01-17 21:36* by Eric Larson
+  - Last Activity: *2022-01-17 21:52*
+  - Replies: 1
+- [[General Forum/Wait, I'm using GTD And Long List And Ivy Lee (Daily Todo) HUH|Wait, I'm using GTD? And Long List? And Ivy Lee (Daily Todo)? HUH?]]
+  - Created: *2022-01-14 5:48* by Aaron Hsu
+  - Last Activity: *2022-01-16 9:52*
+  - Replies: 7
+- [[General Forum/Using TM systems to act according to one's values|Using TM systems to act according to one's values]]
+  - Created: *2022-01-3 2:44* by Belacqua
+  - Last Activity: *2022-01-11 18:03*
+  - Replies: 15
+- [[General Forum/Great article and flowchart on Autofocus|Great article and flowchart on Autofocus]]
+  - Created: *2021-12-30 16:46* by Sathya
+  - Last Activity: *2021-12-30 20:43*
+  - Replies: 1
+- [[General Forum/Established routine tasks in long list|Established routine tasks in long list]]
+  - Created: *2021-12-14 14:52* by Belacqua
+  - Last Activity: *2021-12-27 21:11*
+  - Replies: 11
+- [[General Forum/Recognizing change as standing out|Recognizing change as standing out]]
+  - Created: *2021-12-10 1:08* by Aaron Hsu
+  - Last Activity: *2021-12-22 15:49*
+  - Replies: 3
+- [[General Forum/Intuition-based productivity|Intuition-based productivity]]
+  - Created: *2021-12-20 13:36* by Sathya
+  - Last Activity: *2021-12-20 13:36*
+  - Replies: 0
+- [[General Forum/Any tricks to choose a system|Any tricks to choose a system?]]
+  - Created: *2021-11-30 11:13* by Aaron Hsu
+  - Last Activity: *2021-12-12 18:40*
+  - Replies: 12
+- [[General Forum/Reverse Long List|Reverse Long List]]
+  - Created: *2021-12-7 8:37* by Charles
+  - Last Activity: *2021-12-8 10:56*
+  - Replies: 3
+- [[General Forum/BJ Fogg -- More than Tiny Habits|BJ Fogg -- More than Tiny Habits]]
+  - Created: *2018-03-31 22:25* by Cricket
+  - Last Activity: *2021-12-3 9:09*
+  - Replies: 13
+- [[General Forum/Retrospective on Thoughts on the Long List|Retrospective on "Thoughts on the Long List"?]]
+  - Created: *2021-12-3 0:46* by Aaron Hsu
+  - Last Activity: *2021-12-3 19:30*
+  - Replies: 3
+- [[General Forum/Deep Work vs Long List Systems|Deep Work vs Long List Systems]]
+  - Created: *2021-11-29 18:54* by avrum
+  - Last Activity: *2021-12-1 5:13*
+  - Replies: 7
+- [[General Forum/The Dreams method really highlights Fear, Perfectionism, and FOMO|The Dreams method really highlights Fear, Perfectionism, and FOMO]]
+  - Created: *2021-11-22 22:54* by Aaron Hsu
+  - Last Activity: *2021-11-29 0:14*
+  - Replies: 6
+- [[General Forum/The Art of Rest|The Art of Rest]]
+  - Created: *2021-11-28 22:44* by Mark H.
+  - Last Activity: *2021-11-28 22:44*
+  - Replies: 0
+- [[General Forum/How to make decisions intuitively - from the 'Decison book'|How to make decisions intuitively - from the 'Decison book']]
+  - Created: *2021-11-21 16:51* by Sathya
+  - Last Activity: *2021-11-22 16:22*
+  - Replies: 4
+- [[General Forum/Saw this on Zapier, refers to several of Mark's systems|Saw this on Zapier, refers to several of Mark's systems]]
+  - Created: *2021-11-21 14:36* by Paul MacNeil
+  - Last Activity: *2021-11-21 21:52*
+  - Replies: 1
+- [[General Forum/Newbie tries Simple Scanning!|Newbie tries Simple Scanning!]]
+  - Created: *2018-12-1 16:47* by Toby Ellis
+  - Last Activity: *2021-11-19 17:38*
+  - Replies: 10
+- [[General Forum/ARROW daily questioning|ARROW daily questioning]]
+  - Created: *2021-10-4 18:57* by JohnD
+  - Last Activity: *2021-11-16 19:22*
+  - Replies: 8
+- [[General Forum/Task management in Dreams|Task management in "Dreams"]]
+  - Created: *2021-11-14 16:50* by Belacqua
+  - Last Activity: *2021-11-15 19:15*
+  - Replies: 8
+- [[General Forum/Dreams method and long term goals|"Dreams" method and long term goals]]
+  - Created: *2021-11-5 2:35* by Aaron Hsu
+  - Last Activity: *2021-11-13 19:25*
+  - Replies: 18
+- [[General Forum/Systems that minimize time spent deciding|Systems that minimize time spent deciding]]
+  - Created: *2021-11-8 4:15* by Aaron Hsu
+  - Last Activity: *2021-11-12 5:44*
+  - Replies: 19
+- [[General Forum/Long-range goals|Long-range goals]]
+  - Created: *2021-10-31 19:14* by Mark H.
+  - Last Activity: *2021-11-9 19:55*
+  - Replies: 15
+- [[General Forum/Tribute to Mark|Tribute to Mark]]
+  - Created: *2021-11-5 4:19* by Tim Hopps
+  - Last Activity: *2021-11-5 16:48*
+  - Replies: 2
+- [[General Forum/Say no to urgency|Say no to urgency]]
+  - Created: *2021-10-22 15:59* by Mr Done
+  - Last Activity: *2021-10-28 12:33*
+  - Replies: 4
+- [[General Forum/Ocin system|Ocin system]]
+  - Created: *2021-10-19 2:35* by Nico
+  - Last Activity: *2021-10-22 3:14*
+  - Replies: 7
+- [[General Forum/Deceleration|Deceleration]]
+  - Created: *2021-10-18 22:53* by michael
+  - Last Activity: *2021-10-20 10:03*
+  - Replies: 4
+- [[General Forum/Is it helpful to set limits on the length of long lists|Is it helpful to set limits on the length of long lists?]]
+  - Created: *2021-10-12 22:52* by Mark H.
+  - Last Activity: *2021-10-18 19:33*
+  - Replies: 7
+- [[General Forum/Tips on Managing one's personal library|Tips on Managing one's personal library]]
+  - Created: *2021-10-10 20:00* by Mark H.
+  - Last Activity: *2021-10-18 17:39*
+  - Replies: 7
+- [[General Forum/To switch systems, or not to switch systems|To switch systems, or not to switch systems?]]
+  - Created: *2021-10-16 1:26* by EletricallySeeking
+  - Last Activity: *2021-10-17 17:54*
+  - Replies: 3
+- [[General Forum/Dreams, AF, and Intuition|Dreams, AF, and Intuition]]
+  - Created: *2021-10-5 16:07* by Aaron Hsu
+  - Last Activity: *2021-10-15 18:50*
+  - Replies: 15
+- [[General Forum/Dealing with the negative in Dreams|Dealing with the negative in Dreams]]
+  - Created: *2021-10-13 2:21* by Aaron Hsu
+  - Last Activity: *2021-10-13 9:51*
+  - Replies: 1
+- [[General Forum/Don't swim in the rapids!|Don't swim in the rapids!]]
+  - Created: *2021-10-10 15:31* by Alan Baljeu
+  - Last Activity: *2021-10-13 0:25*
+  - Replies: 1
+- [[General Forum/Level of task and processing speed|Level of task and processing speed]]
+  - Created: *2021-10-2 15:27* by Belacqua
+  - Last Activity: *2021-10-11 19:38*
+  - Replies: 27
+- [[General Forum/Undated planners and long lists|Undated planners and long lists?]]
+  - Created: *2021-10-3 9:47* by Aaron Hsu
+  - Last Activity: *2021-10-7 4:22*
+  - Replies: 4
+- [[General Forum/What Is A Hybrid Workplace And How To Successfully Manage It In Marketing|What Is A Hybrid Workplace And How To Successfully Manage It In Marketing]]
+  - Created: *2021-10-6 10:25* by Kate
+  - Last Activity: *2021-10-6 10:25*
+  - Replies: 0
+- [[General Forum/Which system to use for October|Which system to use for October?]]
+  - Created: *2021-10-1 4:03* by Cameron
+  - Last Activity: *2021-10-4 3:16*
+  - Replies: 10
+- [[General Forum/Systems for working with no list at all|Systems for working with no list at all]]
+  - Created: *2021-10-2 16:17* by Belacqua
+  - Last Activity: *2021-10-4 14:25*
+  - Replies: 6
+- [[General Forum/Understanding a nuance of no list vs long list|Understanding a nuance of no list vs long list]]
+  - Created: *2021-09-21 1:40* by Aaron Hsu
+  - Last Activity: *2021-10-3 2:22*
+  - Replies: 5
+- [[General Forum/Suggestions for Autofocus 1 Support material|Suggestions for Autofocus 1: Support material]]
+  - Created: *2021-10-3 21:37* by avrum
+  - Last Activity: *2021-10-3 21:37*
+  - Replies: 0
+- [[General Forum/Post on Todoist blog re GED|Post on Todoist blog re GED]]
+  - Created: *2021-10-1 15:40* by IanS
+  - Last Activity: *2021-10-2 5:53*
+  - Replies: 1
+- [[General Forum/Zettelkasten|Zettelkasten]]
+  - Created: *2021-08-31 15:15* by michael
+  - Last Activity: *2021-10-2 16:47*
+  - Replies: 42
+- [[General Forum/AF - best practice one item per line|AF - best practice one item per line?]]
+  - Created: *2021-09-28 21:59* by Mark H.
+  - Last Activity: *2021-09-30 3:40*
+  - Replies: 5
+- [[General Forum/Successful day with AF|Successful day with AF]]
+  - Created: *2021-09-20 23:42* by Aaron Hsu
+  - Last Activity: *2021-09-26 9:23*
+  - Replies: 12
+- [[General Forum/What were your experiences with 52 vs NL-FVP|What were your experiences with 5/2 vs NL-FVP?]]
+  - Created: *2021-09-20 0:21* by Aaron Hsu
+  - Last Activity: *2021-09-20 13:24*
+  - Replies: 3
+- [[General Forum/agendas, calendars, reminders|agendas, calendars, reminders]]
+  - Created: *2021-09-10 0:58* by Belacqua
+  - Last Activity: *2021-09-20 11:45*
+  - Replies: 17
+- [[General Forum/Resistance and different types of procrastination and the validity of intuitionstanding out|Resistance and different types of procrastination and the validity of intuition/standing out]]
+  - Created: *2021-09-15 8:15* by Aaron Hsu
+  - Last Activity: *2021-09-20 11:22*
+  - Replies: 10
+- [[General Forum/Working too slowly|Working too slowly]]
+  - Created: *2021-09-17 17:06* by Belacqua
+  - Last Activity: *2021-09-19 20:59*
+  - Replies: 4
+- [[General Forum/Essence of each system|"Essence" of each system?]]
+  - Created: *2021-09-19 19:19* by Aaron Hsu
+  - Last Activity: *2021-09-19 20:38*
+  - Replies: 1
+- [[General Forum/Rereading Get Everything Done|Rereading "Get Everything Done"]]
+  - Created: *2021-09-17 16:37* by avrum
+  - Last Activity: *2021-09-18 11:16*
+  - Replies: 1
+- [[General Forum/Do Nothing Meditation|Do Nothing Meditation]]
+  - Created: *2021-09-1 15:40* by michael
+  - Last Activity: *2021-09-8 9:50*
+  - Replies: 7
+- [[General Forum/Work HardPlay Hard a.k.a Eat your veggies first|Work Hard/Play Hard a.k.a Eat your veggies first]]
+  - Created: *2021-08-24 18:35* by avrum
+  - Last Activity: *2021-09-8 15:51*
+  - Replies: 18
+- [[General Forum/The problem (and benefit) of a closed backlog|The problem (and benefit) of a closed backlog]]
+  - Created: *2021-09-6 16:52* by Cafe655
+  - Last Activity: *2021-09-6 16:52*
+  - Replies: 0
+- [[General Forum/Tweet The best decision I've made recently is to add delays to everything|Tweet: The best decision I've made recently is to add delays to everything]]
+  - Created: *2021-08-24 11:31* by David C
+  - Last Activity: *2021-09-6 16:46*
+  - Replies: 6
+- [[General Forum/Time Management for Mortals - Burkeman|Time Management for Mortals - Burkeman]]
+  - Created: *2021-08-8 14:27* by avrum
+  - Last Activity: *2021-09-2 1:53*
+  - Replies: 20
+- [[General Forum/optimum list size and Reinertsen's Principles of Flow|optimum list size and Reinertsen's Principles of Flow]]
+  - Created: *2021-08-1 8:24* by Seraphim
+  - Last Activity: *2021-08-3 3:11*
+  - Replies: 26
+- [[General Forum/How I've been working KeepFocus|How I've been working: KeepFocus]]
+  - Created: *2021-04-15 6:33* by Voluntas
+  - Last Activity: *2021-08-2 16:47*
+  - Replies: 25
+- [[General Forum/A blog post on the WorkFlowy blog about MF closed list concept|A blog post on the WorkFlowy blog about MF closed list concept]]
+  - Created: *2021-07-22 2:57* by Cafe655
+  - Last Activity: *2021-07-31 18:12*
+  - Replies: 4
+- [[General Forum/Recommendations for getting started with TM systems|Recommendations for getting started with TM systems?]]
+  - Created: *2021-07-22 19:24* by Gorman Fletcher
+  - Last Activity: *2021-07-29 20:07*
+  - Replies: 2
+- [[General Forum/Is there a Do Everything method|Is there a "Do Everything" method?]]
+  - Created: *2021-07-12 18:33* by Arturo M
+  - Last Activity: *2021-07-19 2:00*
+  - Replies: 21
+- [[General Forum/Tampermonkey scripts Highlight topics with new posts|Tampermonkey scripts: Highlight topics with new posts]]
+  - Created: *2021-05-26 15:37* by Mike Brown
+  - Last Activity: *2021-07-19 15:38*
+  - Replies: 5
+- [[General Forum/What Motivates Getting Things Done|What Motivates Getting Things Done]]
+  - Created: *2021-06-22 12:40* by avrum
+  - Last Activity: *2021-07-16 15:27*
+  - Replies: 8
+- [[General Forum/12 Must See Time Management YouTube Channels|12 Must See Time Management YouTube Channels]]
+  - Created: *2021-07-7 9:00* by Kate
+  - Last Activity: *2021-07-14 8:19*
+  - Replies: 2
+- [[General Forum/How do you organize yourself during your free time|How do you organize yourself during your free time?]]
+  - Created: *2021-06-27 18:48* by Charles
+  - Last Activity: *2021-07-5 23:53*
+  - Replies: 4
+- [[General Forum/A tiny tweak to AF1 the actionable next move|A tiny tweak to AF1: the actionable next move]]
+  - Created: *2021-07-5 14:09* by michael
+  - Last Activity: *2021-07-5 23:45*
+  - Replies: 1
+- [[General Forum/Mark is highlighted in this blog post on prioritization|Mark is highlighted in this blog post on prioritization]]
+  - Created: *2021-06-22 15:29* by Cafe655
+  - Last Activity: *2021-06-22 15:29*
+  - Replies: 0
+- [[General Forum/The Benefits of being Messy|The Benefits of being Messy]]
+  - Created: *2021-06-10 3:39* by Mark H.
+  - Last Activity: *2021-06-19 17:52*
+  - Replies: 13
+- [[General Forum/Big Projects with Parallel Actions|Big Projects with Parallel Actions]]
+  - Created: *2021-06-12 17:30* by DT
+  - Last Activity: *2021-06-19 16:45*
+  - Replies: 6
+- [[General Forum/Why Benefits Of Employee Time Tracking Are Big|Why Benefits Of Employee Time Tracking Are Big]]
+  - Created: *2021-06-16 10:51* by Kate
+  - Last Activity: *2021-06-16 17:22*
+  - Replies: 1
+- [[General Forum/Mark Forster (standing out) vs Cal Newport (Time Blocking) vs James Clear (Ivy Lee)|Mark Forster (standing out) vs Cal Newport (Time Blocking) vs James Clear (Ivy Lee)]]
+  - Created: *2021-05-28 12:54* by Aaron Hsu
+  - Last Activity: *2021-06-11 22:51*
+  - Replies: 46
+- [[General Forum/Serial Next Hour, anyone|Serial Next Hour, anyone?]]
+  - Created: *2021-06-10 14:18* by vegheadjones
+  - Last Activity: *2021-06-10 14:50*
+  - Replies: 3
+- [[General Forum/25 Simple Rules For Maximum Productivity|25 Simple Rules For Maximum Productivity]]
+  - Created: *2021-06-10 10:44* by Kate
+  - Last Activity: *2021-06-10 10:44*
+  - Replies: 0
+- [[General Forum/Autofocus 1 run|Autofocus 1 run]]
+  - Created: *2021-06-7 17:49* by Christopher
+  - Last Activity: *2021-06-7 22:43*
+  - Replies: 1
+- [[General Forum/Official Bullet Journal website highlighting someone from this comunity|Official Bullet Journal website highlighting someone from this comunity]]
+  - Created: *2021-06-3 18:10* by Jonathan
+  - Last Activity: *2021-06-7 13:07*
+  - Replies: 11
+- [[General Forum/The AutoFocus 2 Algorithm is winning for me|The AutoFocus 2 Algorithm is winning for me]]
+  - Created: *2021-05-28 20:28* by Brent
+  - Last Activity: *2021-06-2 18:36*
+  - Replies: 5
+- [[General Forum/Progress on my Goal Achievement Process|Progress on my Goal Achievement Process]]
+  - Created: *2021-04-9 18:25* by Alan Baljeu
+  - Last Activity: *2021-06-1 2:10*
+  - Replies: 12
+- [[General Forum/I googled “more to life than GTD”|I googled “more to life than GTD”]]
+  - Created: *2021-05-28 16:39* by IanS
+  - Last Activity: *2021-05-29 7:57*
+  - Replies: 3
+- [[General Forum/7 Crucial Tactics for Time Tracking|7 Crucial Tactics for Time Tracking]]
+  - Created: *2021-05-20 15:20* by Kate Gondarovskaya
+  - Last Activity: *2021-05-26 21:21*
+  - Replies: 4
+- [[General Forum/What system if you don't need flexibility|What system if you don't need flexibility?]]
+  - Created: *2021-05-23 19:05* by Aaron Hsu
+  - Last Activity: *2021-05-24 16:38*
+  - Replies: 10
+- [[General Forum/Anyone else using WorkFlowy to manage things|Anyone else using WorkFlowy to manage things?]]
+  - Created: *2021-05-11 22:43* by David Clark
+  - Last Activity: *2021-05-23 14:35*
+  - Replies: 20
+- [[General Forum/Addictive vs. Resistant Tasks in Standing Out systems|Addictive vs. Resistant Tasks in Standing Out systems]]
+  - Created: *2021-05-22 1:50* by Aaron Hsu
+  - Last Activity: *2021-05-22 9:16*
+  - Replies: 2
+- [[General Forum/Autofocus 1 premature dismissal|Autofocus 1 premature dismissal]]
+  - Created: *2021-05-20 20:57* by Christopher
+  - Last Activity: *2021-05-22 21:32*
+  - Replies: 4
+- [[General Forum/Where do I start…|Where do I start…]]
+  - Created: *2021-05-19 18:31* by New guy
+  - Last Activity: *2021-05-22 14:18*
+  - Replies: 8
+- [[General Forum/Easing my way into DIT|Easing my way into DIT]]
+  - Created: *2021-05-15 18:58* by David Clark
+  - Last Activity: *2021-05-15 18:58*
+  - Replies: 0
+- [[General Forum/An underrated system|An underrated system?]]
+  - Created: *2021-05-11 17:15* by Belacqua
+  - Last Activity: *2021-05-15 15:33*
+  - Replies: 2
+- [[General Forum/Wow!|Wow!]]
+  - Created: *2021-05-11 15:58* by Cafe655
+  - Last Activity: *2021-05-12 23:38*
+  - Replies: 5
+- [[General Forum/Scatter Maps... again|Scatter Maps... again]]
+  - Created: *2021-05-11 19:46* by avrum
+  - Last Activity: *2021-05-11 22:07*
+  - Replies: 2
+- [[General Forum/Daily Email System|Daily Email System]]
+  - Created: *2020-11-22 10:12* by Christopher
+  - Last Activity: *2021-05-11 1:01*
+  - Replies: 10
+- [[General Forum/New Starter|New Starter]]
+  - Created: *2021-05-11 15:17* by Colin
+  - Last Activity: *2021-05-11 19:01*
+  - Replies: 4
+- [[General Forum/Which system is this|Which system is this]]
+  - Created: *2021-05-4 19:14* by vegheadjones
+  - Last Activity: *2021-05-4 20:44*
+  - Replies: 2
+- [[General Forum/Path to Awesomeness|Path to Awesomeness]]
+  - Created: *2021-05-2 19:49* by Ged
+  - Last Activity: *2021-05-2 19:49*
+  - Replies: 0
+- [[General Forum/Role of Structure in Intuitive Systems|Role of Structure in Intuitive Systems]]
+  - Created: *2021-03-14 1:24* by Aaron Hsu
+  - Last Activity: *2021-04-22 14:32*
+  - Replies: 4
+- [[General Forum/You all have so many tasks!|You all have so many tasks!]]
+  - Created: *2021-04-13 2:41* by Aaron Hsu
+  - Last Activity: *2021-04-15 3:46*
+  - Replies: 6
+- [[General Forum/Ryan's Simple Scanning|Ryan's Simple Scanning]]
+  - Created: *2021-04-6 22:28* by Ryan Freckleton
+  - Last Activity: *2021-04-14 18:01*
+  - Replies: 4
+- [[General Forum/The Perfect To-Do System|"The Perfect To-Do System"]]
+  - Created: *2021-04-7 4:32* by Mike Brown
+  - Last Activity: *2021-04-12 9:33*
+  - Replies: 26
+- [[General Forum/On Willpower|On Willpower]]
+  - Created: *2016-03-19 21:53* by Alan Baljeu
+  - Last Activity: *2021-04-4 2:15*
+  - Replies: 15
+- [[General Forum/Balancing Routines and Discretionary Time|Balancing Routines and Discretionary Time]]
+  - Created: *2021-03-27 22:43* by Aaron Hsu
+  - Last Activity: *2021-03-31 12:41*
+  - Replies: 6
+- [[General Forum/Do you favor starting or finishing|Do you favor starting or finishing?]]
+  - Created: *2021-03-19 18:01* by Cameron
+  - Last Activity: *2021-03-30 19:05*
+  - Replies: 17
+- [[General Forum/Lenten Challenge Feeling some resistance to GIRKIR|Lenten Challenge: Feeling some resistance to GIRKIR]]
+  - Created: *2021-03-15 4:40* by Aaron Hsu
+  - Last Activity: *2021-03-27 11:40*
+  - Replies: 14
+- [[General Forum/Book Recommendations|Book Recommendations]]
+  - Created: *2021-01-28 19:42* by Seraphim
+  - Last Activity: *2021-03-24 11:47*
+  - Replies: 8
+- [[General Forum/Lenten Challenge Reports|Lenten Challenge Reports]]
+  - Created: *2021-02-27 14:17* by Alan Baljeu
+  - Last Activity: *2021-03-23 21:31*
+  - Replies: 17
+- [[General Forum/Micro Timeboxing - Forcing little and Often|Micro Timeboxing - Forcing little and Often]]
+  - Created: *2020-12-10 23:23* by Brent
+  - Last Activity: *2021-03-23 20:11*
+  - Replies: 17
+- [[General Forum/How do you define discretionary time|How do you define discretionary time?]]
+  - Created: *2021-03-22 21:47* by Margaret1
+  - Last Activity: *2021-03-22 22:19*
+  - Replies: 1
+- [[General Forum/How intuitive is GIRKIR|How intuitive is GIRKIR?]]
+  - Created: *2021-03-14 1:27* by Aaron Hsu
+  - Last Activity: *2021-03-15 4:43*
+  - Replies: 2
+- [[General Forum/The 1090 rule of planning|The 10/90 rule of planning]]
+  - Created: *2021-03-14 17:42* by Alan Baljeu
+  - Last Activity: *2021-03-15 14:02*
+  - Replies: 4
+- [[General Forum/Improving Faster|Improving Faster]]
+  - Created: *2021-03-3 16:40* by Alan Baljeu
+  - Last Activity: *2021-03-7 5:50*
+  - Replies: 9
+- [[General Forum/Structured procrastination|Structured procrastination]]
+  - Created: *2009-04-26 21:13* by Jay
+  - Last Activity: *2021-03-5 15:56*
+  - Replies: 7
+- [[General Forum/What am I afraid of|What am I afraid of?]]
+  - Created: *2021-02-26 14:49* by Jesse
+  - Last Activity: *2021-02-28 17:30*
+  - Replies: 19
+- [[General Forum/Nia's Lenten Challenge Log (ASEM)|Nia's Lenten Challenge Log (ASEM)]]
+  - Created: *2021-02-19 16:59* by Nia
+  - Last Activity: *2021-02-26 11:57*
+  - Replies: 3
+- [[General Forum/Dialoguing, journalling or a mixture|Dialoguing, journalling or a mixture?]]
+  - Created: *2021-02-9 15:48* by IanS
+  - Last Activity: *2021-02-23 19:45*
+  - Replies: 8
+- [[General Forum/I will... versus Will I...|"I will..." versus "Will I..."]]
+  - Created: *2021-02-12 14:27* by michael
+  - Last Activity: *2021-02-23 13:40*
+  - Replies: 12
+- [[General Forum/RSSATOM feeds for new threads and comments|RSS/ATOM feeds for new threads and comments]]
+  - Created: *2021-01-24 10:18* by D
+  - Last Activity: *2021-02-22 13:18*
+  - Replies: 10
+- [[General Forum/Hafiz the poet says...|Hafiz the poet says...]]
+  - Created: *2021-02-18 18:59* by michael
+  - Last Activity: *2021-02-19 17:27*
+  - Replies: 1
+- [[General Forum/Bullet Journal --- had to laugh|Bullet Journal --- had to laugh]]
+  - Created: *2013-09-20 14:15* by Cricket
+  - Last Activity: *2021-02-14 2:23*
+  - Replies: 33
+- [[General Forum/Help me pick a system for Lent!|Help me pick a system for Lent!]]
+  - Created: *2021-02-9 12:17* by Aaron Hsu
+  - Last Activity: *2021-02-10 5:04*
+  - Replies: 2
+- [[General Forum/How do YOU define discretionary time|How do YOU define discretionary time?]]
+  - Created: *2009-03-6 19:14* by Otto Fox
+  - Last Activity: *2021-02-9 16:10*
+  - Replies: 17
+- [[General Forum/No Listing|No Listing?]]
+  - Created: *2021-01-29 0:16* by Alan Baljeu
+  - Last Activity: *2021-01-29 15:23*
+  - Replies: 3
+- [[General Forum/Dilbert comic strip supports the Do It Tomorrow principle|Dilbert comic strip supports the Do It Tomorrow principle]]
+  - Created: *2021-01-24 15:53* by George
+  - Last Activity: *2021-01-24 15:53*
+  - Replies: 0
+- [[General Forum/The ToC Change Matrix and the Time Mgmt Vicious Cycle|The ToC Change Matrix and the Time Mgmt Vicious Cycle]]
+  - Created: *2021-01-20 6:57* by Seraphim
+  - Last Activity: *2021-01-24 0:08*
+  - Replies: 8
+- [[General Forum/Suppose I don't do anything|Suppose I don't do anything]]
+  - Created: *2021-01-22 3:16* by Alan Baljeu
+  - Last Activity: *2021-01-22 15:21*
+  - Replies: 2
+- [[General Forum/A different perspective on Personal Kanban|A different perspective on Personal Kanban]]
+  - Created: *2020-12-23 0:23* by Aaron Hsu
+  - Last Activity: *2021-01-17 11:30*
+  - Replies: 28
+- [[General Forum/No meeting, No deadlines, No FT employees|No meeting, No deadlines, No FT employees]]
+  - Created: *2021-01-15 9:27* by Sathya
+  - Last Activity: *2021-01-15 20:51*
+  - Replies: 2
+- [[General Forum/amFVP|amFVP]]
+  - Created: *2019-11-8 17:33* by MotherWit
+  - Last Activity: *2021-01-5 19:10*
+  - Replies: 14
+- [[General Forum/What do you do with future tasks|What do you do with future tasks?]]
+  - Created: *2020-12-31 9:02* by Aaron Hsu
+  - Last Activity: *2020-12-31 19:16*
+  - Replies: 1
+- [[General Forum/Handling long projects and over commitment.|Handling long projects and over commitment.]]
+  - Created: *2020-12-23 7:08* by Aaron Hsu
+  - Last Activity: *2020-12-23 21:52*
+  - Replies: 2
+- [[General Forum/Everything every day|Everything every day]]
+  - Created: *2020-11-9 18:37* by Christopher
+  - Last Activity: *2020-11-27 7:31*
+  - Replies: 8
+- [[General Forum/Web Bookmarks|Web Bookmarks]]
+  - Created: *2020-11-9 19:00* by Christopher
+  - Last Activity: *2020-11-24 17:04*
+  - Replies: 5
+- [[General Forum/Cal Newport Time Block Planner|Cal Newport Time Block Planner]]
+  - Created: *2020-11-1 0:33* by Seraphim
+  - Last Activity: *2020-11-12 18:30*
+  - Replies: 19
+- [[General Forum/Some brain scientists experience Third-day syndrome...|Some brain scientists experience "Third-day syndrome"...]]
+  - Created: *2014-03-23 17:34* by michael
+  - Last Activity: *2020-09-22 14:45*
+  - Replies: 8
+- [[General Forum/Long list out of control|Long list out of control]]
+  - Created: *2020-09-2 1:21* by Eugenia
+  - Last Activity: *2020-09-13 22:03*
+  - Replies: 7
+- [[General Forum/Scott's Moehring's Index Card System|Scott's Moehring's Index Card System]]
+  - Created: *2020-09-5 14:54* by Alan Baljeu
+  - Last Activity: *2020-09-9 3:46*
+  - Replies: 3
+- [[General Forum/Focus, Flow, and Batch Size|Focus, Flow, and Batch Size]]
+  - Created: *2020-05-7 17:16* by Seraphim
+  - Last Activity: *2020-09-3 12:48*
+  - Replies: 25
+- [[General Forum/Serial No-List - The Rules|Serial No-List - The Rules]]
+  - Created: *2019-07-27 1:19* by Seraphim
+  - Last Activity: *2020-08-25 23:59*
+  - Replies: 65
+- [[General Forum/Journaling|Journaling]]
+  - Created: *2012-09-12 14:34* by moises
+  - Last Activity: *2020-08-20 14:40*
+  - Replies: 38
+- [[General Forum/Spoiler The Best System Is|Spoiler: The Best System Is:]]
+  - Created: *2020-08-5 14:04* by Alan Baljeu
+  - Last Activity: *2020-08-5 16:58*
+  - Replies: 1
+- [[General Forum/How does Make Dreams Come True work with a system|How does "Make Dreams Come True" work with a system]]
+  - Created: *2020-06-4 15:37* by Cameron
+  - Last Activity: *2020-07-21 19:55*
+  - Replies: 13
+- [[General Forum/What is the most recent system|What is the most recent system?]]
+  - Created: *2020-07-9 21:20* by Jonny
+  - Last Activity: *2020-07-10 11:07*
+  - Replies: 1
+- [[General Forum/Productivity and Happiness|Productivity and Happiness]]
+  - Created: *2020-06-27 2:55* by Melanie Wilson
+  - Last Activity: *2020-06-28 21:18*
+  - Replies: 2
+- [[General Forum/B4X -- Anyone already tried this selection method with a long list|B4X -- Anyone already tried this selection method with a long list?]]
+  - Created: *2020-06-25 11:22* by Leon
+  - Last Activity: *2020-06-25 19:10*
+  - Replies: 7
+- [[General Forum/SMART Objectives|SMART Objectives]]
+  - Created: *2020-06-18 12:41* by Colin
+  - Last Activity: *2020-06-20 16:29*
+  - Replies: 5
+- [[General Forum/What does time management manage|What does time management manage?]]
+  - Created: *2012-03-9 16:43* by michael
+  - Last Activity: *2020-06-8 1:15*
+  - Replies: 51
+- [[General Forum/Music practicing|Music practicing]]
+  - Created: *2020-05-5 19:52* by Mark H.
+  - Last Activity: *2020-06-3 4:21*
+  - Replies: 6
+- [[General Forum/Argument against Intuition|Argument against Intuition?]]
+  - Created: *2020-05-23 11:57* by Sathya
+  - Last Activity: *2020-05-23 19:28*
+  - Replies: 2
+- [[General Forum/How do you Journal|How do you Journal?]]
+  - Created: *2020-05-21 14:43* by Enrique
+  - Last Activity: *2020-05-21 22:46*
+  - Replies: 2
+- [[General Forum/Day FV|Day FV]]
+  - Created: *2020-05-1 14:18* by Christopher
+  - Last Activity: *2020-05-21 17:33*
+  - Replies: 5
+- [[General Forum/DIT - backlog vs new_work issue|DIT - backlog vs new_work issue]]
+  - Created: *2020-05-1 18:47* by AnneLaure
+  - Last Activity: *2020-05-2 18:42*
+  - Replies: 2
+- [[General Forum/Structuring My Day|Structuring My Day]]
+  - Created: *2020-04-15 14:16* by Alan Baljeu
+  - Last Activity: *2020-05-2 17:30*
+  - Replies: 10
+- [[General Forum/And so endeth the Lenten Challenge!|And so endeth the Lenten Challenge!]]
+  - Created: *2020-04-10 15:31* by Mike Brown
+  - Last Activity: *2020-05-1 14:12*
+  - Replies: 9
+- [[General Forum/Reverse AF2|Reverse AF2]]
+  - Created: *2020-04-30 4:49* by Seraphim
+  - Last Activity: *2020-04-30 4:59*
+  - Replies: 1
+- [[General Forum/Staying productive stuck at home|Staying productive stuck at home]]
+  - Created: *2020-03-23 12:55* by Alan Baljeu
+  - Last Activity: *2020-04-16 21:21*
+  - Replies: 8
+- [[General Forum/Making money out of AF|Making money out of AF?]]
+  - Created: *2009-02-9 15:45* by Mark Forster
+  - Last Activity: *2020-04-16 19:39*
+  - Replies: 120
+- [[General Forum/Make it Look Easy|Make it Look Easy]]
+  - Created: *2020-04-10 20:19* by Voluntas
+  - Last Activity: *2020-04-10 20:19*
+  - Replies: 0
+- [[General Forum/Challenge Started!|Challenge Started!]]
+  - Created: *2020-02-26 14:01* by Alan Baljeu
+  - Last Activity: *2020-04-9 3:14*
+  - Replies: 27
+- [[General Forum/Scheduling Tasks vs The Long List|Scheduling Tasks vs The Long List]]
+  - Created: *2020-04-2 14:58* by Christopher
+  - Last Activity: *2020-04-2 16:55*
+  - Replies: 1
+- [[General Forum/My current initiative sorting files|My current initiative: sorting files]]
+  - Created: *2020-03-28 2:03* by Cameron
+  - Last Activity: *2020-04-2 12:35*
+  - Replies: 11
+- [[General Forum/Chronos vs Kairos|Chronos vs Kairos]]
+  - Created: *2017-11-26 20:53* by michael
+  - Last Activity: *2020-03-27 14:05*
+  - Replies: 6
+- [[General Forum/The absolute best time management system|The absolute best time management system]]
+  - Created: *2020-03-17 18:17* by Christopher
+  - Last Activity: *2020-03-17 18:17*
+  - Replies: 0
+- [[General Forum/From pen & paper to digital|From pen & paper to digital]]
+  - Created: *2020-03-17 13:09* by Christopher
+  - Last Activity: *2020-03-17 13:09*
+  - Replies: 0
+- [[General Forum/Need help|Need help]]
+  - Created: *2020-03-12 1:28* by David
+  - Last Activity: *2020-03-13 20:04*
+  - Replies: 16
+- [[General Forum/Chicken or egg Does anxiety drive your trialing of productivity systems|Chicken or egg: Does anxiety drive your trialing of productivity systems]]
+  - Created: *2019-10-24 16:46* by avrum
+  - Last Activity: *2020-03-8 22:17*
+  - Replies: 44
+- [[General Forum/Success and Failure in Lenten Challenges|Success and Failure in Lenten Challenges]]
+  - Created: *2020-02-21 16:21* by Alan Baljeu
+  - Last Activity: *2020-02-25 19:18*
+  - Replies: 4
+- [[General Forum/Lent 2020 challenge post gone|Lent 2020 challenge post gone?]]
+  - Created: *2020-02-25 3:44* by Cameron
+  - Last Activity: *2020-02-25 11:20*
+  - Replies: 3
+- [[General Forum/Is this a new system|Is this a new system?]]
+  - Created: *2020-02-21 22:45* by Cameron
+  - Last Activity: *2020-02-24 2:22*
+  - Replies: 4
+- [[General Forum/Because one Lenten challenge is not enough...|Because one Lenten challenge is not enough...]]
+  - Created: *2020-02-16 17:07* by Mike Brown
+  - Last Activity: *2020-02-24 11:58*
+  - Replies: 6
+- [[General Forum/Organising Many Drafts of Many Documents|Organising Many Drafts of Many Documents]]
+  - Created: *2020-02-11 9:28* by Michaelis
+  - Last Activity: *2020-02-15 17:58*
+  - Replies: 4
+- [[General Forum/Lenten Challenge|Lenten Challenge?]]
+  - Created: *2020-02-3 23:56* by Zeloc
+  - Last Activity: *2020-02-7 11:24*
+  - Replies: 1
+- [[General Forum/LINK Daniel Gross on productivity|LINK: Daniel Gross on productivity]]
+  - Created: *2020-01-29 20:36* by Mike Brown
+  - Last Activity: *2020-02-6 17:21*
+  - Replies: 2
+- [[General Forum/LINK How to reduce 'attention residue' in your life - BBC Worklife|LINK: How to reduce 'attention residue' in your life - BBC Worklife]]
+  - Created: *2020-02-5 14:58* by Mike Brown
+  - Last Activity: *2020-02-6 11:28*
+  - Replies: 1
+- [[General Forum/Apple Reminders|Apple Reminders]]
+  - Created: *2011-10-5 8:37* by FocusGuy.
+  - Last Activity: *2020-01-31 19:04*
+  - Replies: 7
+- [[General Forum/Put it away, right away|Put it away, right away]]
+  - Created: *2020-01-27 22:13* by Cameron
+  - Last Activity: *2020-01-30 13:00*
+  - Replies: 13
+- [[General Forum/Enneagram typing for personality|Enneagram typing for personality]]
+  - Created: *2009-04-18 3:09* by Jacqueline
+  - Last Activity: *2020-01-29 13:15*
+  - Replies: 65
+- [[General Forum/Emergent Goals - a process for discovering the goals you already have, rather than defining the goals you think you ought to have|Emergent Goals - a process for discovering the goals you already have, rather than defining the goals you think you ought to have]]
+  - Created: *2020-01-4 7:07* by Seraphim
+  - Last Activity: *2020-01-27 18:39*
+  - Replies: 7
+- [[General Forum/Mood based productivity|Mood based productivity]]
+  - Created: *2020-01-11 10:45* by Sathya
+  - Last Activity: *2020-01-26 15:12*
+  - Replies: 14
+- [[General Forum/A Better Way to Track Your Habits|A Better Way to Track Your Habits]]
+  - Created: *2020-01-5 19:02* by Alan Baljeu
+  - Last Activity: *2020-01-19 17:08*
+  - Replies: 17
+- [[General Forum/Calendar as to-do list|Calendar as to-do list]]
+  - Created: *2019-12-10 15:43* by Mike Brown
+  - Last Activity: *2020-01-18 17:07*
+  - Replies: 12
+- [[General Forum/Should we bother prioritizing our work|Should we bother prioritizing our work?]]
+  - Created: *2020-01-6 16:55* by MrDone
+  - Last Activity: *2020-01-13 22:42*
+  - Replies: 9
+- [[General Forum/Merry Christmas and a Happy New Year to everyone here!|Merry Christmas and a Happy New Year to everyone here!]]
+  - Created: *2019-12-22 10:47* by Chris Cooper
+  - Last Activity: *2020-01-4 17:23*
+  - Replies: 4
+- [[General Forum/New Self-Improvement App in Beta|New Self-Improvement App in Beta]]
+  - Created: *2019-12-16 9:51* by Alexander
+  - Last Activity: *2019-12-30 22:07*
+  - Replies: 1
+- [[General Forum/SOS in a very stressfull moment|SOS in a very stressfull moment]]
+  - Created: *2019-12-12 12:43* by Pablo
+  - Last Activity: *2019-12-27 19:46*
+  - Replies: 7
+- [[General Forum/How do you manage your crew schedule|How do you manage your crew schedule]]
+  - Created: *2019-12-16 9:13* by Jason Asuncion
+  - Last Activity: *2019-12-16 9:13*
+  - Replies: 0
+- [[General Forum/Planning and Time Management|Planning and Time Management]]
+  - Created: *2019-12-2 20:32* by Salty
+  - Last Activity: *2019-12-6 9:08*
+  - Replies: 1
+- [[General Forum/You owe us nothing.|You owe us nothing.]]
+  - Created: *2019-09-28 18:57* by En.
+  - Last Activity: *2019-12-2 23:22*
+  - Replies: 14
+- [[General Forum/Looking for feedback A system for entrepreneurs|Looking for feedback: A system for entrepreneurs]]
+  - Created: *2019-10-10 16:42* by avrum
+  - Last Activity: *2019-11-20 22:56*
+  - Replies: 14
+- [[General Forum/Captcha - latest situation|Captcha - latest situation?]]
+  - Created: *2019-10-29 19:51* by Mark Forster
+  - Last Activity: *2019-11-1 16:29*
+  - Replies: 11
+- [[General Forum/Electronic Hybrid System|Electronic Hybrid System]]
+  - Created: *2019-09-24 12:50* by Colin
+  - Last Activity: *2019-10-30 9:43*
+  - Replies: 9
+- [[General Forum/Prerequisites for intuition|Prerequisites for intuition]]
+  - Created: *2019-03-16 1:01* by Seraphim
+  - Last Activity: *2019-10-30 16:35*
+  - Replies: 16
+- [[General Forum/Mark – are you still using NEO for email and do you ever check email on mobile|Mark – are you still using NEO for email and do you ever check email on mobile?]]
+  - Created: *2019-10-29 19:34* by Mark Forster
+  - Last Activity: *2019-10-29 19:36*
+  - Replies: 1
+- [[General Forum/What is a routine|What is a routine?]]
+  - Created: *2019-10-12 18:04* by Christopher
+  - Last Activity: *2019-10-21 17:12*
+  - Replies: 3
+- [[General Forum/Mark's top 5|Mark's top 5]]
+  - Created: *2019-10-9 15:04* by michael
+  - Last Activity: *2019-10-18 16:58*
+  - Replies: 13
+- [[General Forum/Carpe diem|Carpe diem]]
+  - Created: *2019-10-13 22:01* by michael
+  - Last Activity: *2019-10-15 11:09*
+  - Replies: 2
+- [[General Forum/Serial No-List - update|Serial No-List - update]]
+  - Created: *2019-09-21 17:33* by Seraphim
+  - Last Activity: *2019-10-7 15:36*
+  - Replies: 14
+- [[General Forum/Help Mark's Daily mind map system|Help: Mark's Daily "mind map" system]]
+  - Created: *2019-09-15 3:49* by avrum
+  - Last Activity: *2019-09-16 7:05*
+  - Replies: 3
+- [[General Forum/Best time management ideas|Best time management ideas]]
+  - Created: *2019-06-28 17:38* by MrBacklog
+  - Last Activity: *2019-09-11 19:03*
+  - Replies: 15
+- [[General Forum/An appreciationreview of Mark's first book on Todoist site|An appreciation/review of Mark's first book on Todoist site]]
+  - Created: *2019-08-26 15:52* by Mike Brown
+  - Last Activity: *2019-09-4 11:16*
+  - Replies: 5
+- [[General Forum/What do you really want to do right now The CHAPS checklist|What do you really want to do right now? The CHAPS checklist]]
+  - Created: *2019-08-9 2:13* by nuntym
+  - Last Activity: *2019-08-25 6:10*
+  - Replies: 29
+- [[General Forum/Starting and building Momentum|Starting and building Momentum]]
+  - Created: *2019-08-16 5:35* by Jeb
+  - Last Activity: *2019-08-18 6:01*
+  - Replies: 4
+- [[General Forum/toward a synthesis of fundamentals|toward a synthesis of fundamentals]]
+  - Created: *2019-07-21 2:45* by Seraphim
+  - Last Activity: *2019-08-18 18:33*
+  - Replies: 22
+- [[General Forum/AF4REVisited|AF4REVisited]]
+  - Created: *2019-08-6 20:49* by vegheadjones
+  - Last Activity: *2019-08-9 6:38*
+  - Replies: 2
+- [[General Forum/Sunday funtime a new dice-rolling app|Sunday funtime: a new dice-rolling app]]
+  - Created: *2019-08-4 15:36* by Mike Brown
+  - Last Activity: *2019-08-4 15:36*
+  - Replies: 0
+- [[General Forum/Dueling Current Initiatives|Dueling Current Initiatives]]
+  - Created: *2019-07-24 0:20* by Seraphim
+  - Last Activity: *2019-07-27 23:47*
+  - Replies: 2
+- [[General Forum/The Longest List - new methodmodification|The Longest List - new method/modification]]
+  - Created: *2019-07-10 5:42* by Lauren
+  - Last Activity: *2019-07-18 13:22*
+  - Replies: 22
+- [[General Forum/To list or not to list|To list or not to list]]
+  - Created: *2019-06-28 22:15* by Cameron
+  - Last Activity: *2019-07-12 4:47*
+  - Replies: 20
+- [[General Forum/Working towards a real hard deadline|Working towards a real hard deadline]]
+  - Created: *2014-02-19 10:42* by Nicole
+  - Last Activity: *2019-07-11 14:38*
+  - Replies: 37
+- [[General Forum/Serial No-List - Working the notebook in reverse order|Serial No-List - Working the notebook in reverse order]]
+  - Created: *2019-06-27 6:27* by Seraphim
+  - Last Activity: *2019-07-10 1:50*
+  - Replies: 13
+- [[General Forum/Domain Management|Domain Management]]
+  - Created: *2019-06-21 15:03* by Alan Baljeu
+  - Last Activity: *2019-07-8 23:49*
+  - Replies: 15
+- [[General Forum/I'm a bit lost|I'm a bit lost]]
+  - Created: *2019-06-27 22:38* by Jerome
+  - Last Activity: *2019-06-28 7:52*
+  - Replies: 3
+- [[General Forum/Favorite notebook|Favorite notebook?]]
+  - Created: *2009-04-18 4:28* by PaulCJ
+  - Last Activity: *2019-06-28 3:16*
+  - Replies: 31
+- [[General Forum/Serial No-List electronic variant|Serial No-List: electronic variant]]
+  - Created: *2019-05-27 21:50* by Seraphim
+  - Last Activity: *2019-06-27 6:25*
+  - Replies: 7
+- [[General Forum/Jordan Peterson|Jordan Peterson]]
+  - Created: *2019-06-8 12:02* by michael
+  - Last Activity: *2019-06-21 14:45*
+  - Replies: 8
+- [[General Forum/Kindness|Kindness]]
+  - Created: *2019-05-14 2:39* by Lenore
+  - Last Activity: *2019-05-28 22:45*
+  - Replies: 36
+- [[General Forum/Serial No-List - getting a sense of completion and closure like DIT|Serial No-List - getting a sense of completion and closure like DIT]]
+  - Created: *2019-05-5 22:02* by Seraphim
+  - Last Activity: *2019-05-27 7:32*
+  - Replies: 6
+- [[General Forum/Lent is over. Post results|Lent is over. Post results]]
+  - Created: *2019-04-22 12:38* by avrum
+  - Last Activity: *2019-05-27 5:24*
+  - Replies: 13
+- [[General Forum/Finding the breakpoint|Finding the breakpoint]]
+  - Created: *2019-05-25 13:03* by Christopher
+  - Last Activity: *2019-05-27 5:22*
+  - Replies: 1
+- [[General Forum/Question to Seraphim about DIT|Question to Seraphim about DIT]]
+  - Created: *2019-05-25 12:05* by Christopher
+  - Last Activity: *2019-05-27 4:51*
+  - Replies: 2
+- [[General Forum/Now and Not Now ADHD Time Perspective|Now and Not Now: ADHD Time Perspective]]
+  - Created: *2017-01-31 13:43* by Michael B.
+  - Last Activity: *2019-05-27 17:24*
+  - Replies: 2
+- [[General Forum/Serial No-List - getting a sense of flow like AF1|Serial No-List - getting a sense of flow like AF1]]
+  - Created: *2019-05-5 22:50* by Seraphim
+  - Last Activity: *2019-05-27 15:37*
+  - Replies: 15
+- [[General Forum/Dreams (not the book)|Dreams (not the book)]]
+  - Created: *2019-05-23 20:10* by vegheadjones
+  - Last Activity: *2019-05-26 20:31*
+  - Replies: 8
+- [[General Forum/No-List and Projects|No-List and Projects?]]
+  - Created: *2019-02-8 15:31* by Mike Brown
+  - Last Activity: *2019-05-25 16:59*
+  - Replies: 8
+- [[General Forum/ebook bundle|ebook bundle]]
+  - Created: *2019-05-22 23:39* by Chris
+  - Last Activity: *2019-05-22 23:39*
+  - Replies: 0
+- [[General Forum/Embracing Intuition|Embracing Intuition]]
+  - Created: *2019-05-13 22:02* by vegheadjones
+  - Last Activity: *2019-05-15 3:01*
+  - Replies: 6
+- [[General Forum/Kaizen Life|Kaizen Life]]
+  - Created: *2019-05-1 15:33* by Alan Baljeu
+  - Last Activity: *2019-05-15 16:27*
+  - Replies: 10
+- [[General Forum/The Goal, by EM Goldratt|The Goal, by EM Goldratt]]
+  - Created: *2019-04-25 3:05* by Cricket
+  - Last Activity: *2019-05-13 5:55*
+  - Replies: 11
+- [[General Forum/Mark|Mark?]]
+  - Created: *2019-05-6 17:53* by avrum
+  - Last Activity: *2019-05-6 20:12*
+  - Replies: 3
+- [[General Forum/Post Lent Fun Ultilist 2.0|Post Lent Fun: Ultilist 2.0]]
+  - Created: *2019-04-30 22:26* by vegheadjones
+  - Last Activity: *2019-05-2 23:21*
+  - Replies: 5
+- [[General Forum/Sorting Posts by authors|Sorting Posts by authors]]
+  - Created: *2019-04-10 13:42* by Ebb
+  - Last Activity: *2019-04-22 4:07*
+  - Replies: 8
+- [[General Forum/Three months of Serial No-List|Three months of Serial No-List]]
+  - Created: *2019-04-6 6:24* by Seraphim
+  - Last Activity: *2019-04-21 14:47*
+  - Replies: 17
+- [[General Forum/Book The art of the list|Book: The art of the list]]
+  - Created: *2019-03-3 17:44* by michael
+  - Last Activity: *2019-04-18 9:45*
+  - Replies: 8
+- [[General Forum/The Compound Effect|The Compound Effect]]
+  - Created: *2012-08-13 21:51* by Alan Baljeu
+  - Last Activity: *2019-04-13 21:24*
+  - Replies: 2
+- [[General Forum/My Lenten Challenge With DIT|My Lenten Challenge With DIT]]
+  - Created: *2019-04-9 19:03* by Christopher
+  - Last Activity: *2019-04-12 5:26*
+  - Replies: 1
+- [[General Forum/Setting aside the list|Setting aside the list]]
+  - Created: *2019-04-7 21:08* by Cameron
+  - Last Activity: *2019-04-8 0:12*
+  - Replies: 1
+- [[General Forum/What best MF List with the bullet journal|What best MF List with the bullet journal ?]]
+  - Created: *2019-03-25 16:49* by Jupiter
+  - Last Activity: *2019-04-5 14:39*
+  - Replies: 5
+- [[General Forum/Paper versus electronic lists|Paper versus electronic lists]]
+  - Created: *2019-01-15 16:59* by Cameron
+  - Last Activity: *2019-04-2 13:56*
+  - Replies: 23
+- [[General Forum/4 by 2|4 by 2]]
+  - Created: *2019-01-20 12:04* by David C
+  - Last Activity: *2019-04-1 16:59*
+  - Replies: 28
+- [[General Forum/New York Times article series|New York Times article series]]
+  - Created: *2019-03-30 12:49* by Seraphim
+  - Last Activity: *2019-04-1 10:34*
+  - Replies: 1
+- [[General Forum/The Forster MatrixBox; Or, I may have fixed Long Lists' main weaknesses|"The Forster Matrix/Box"; Or, I may have fixed Long Lists' main weaknesses]]
+  - Created: *2019-03-21 14:26* by nuntym
+  - Last Activity: *2019-03-30 4:28*
+  - Replies: 6
+- [[General Forum/A full month of serial no-list  inverse AF4|A full month of "serial no-list" / "inverse AF4"]]
+  - Created: *2019-02-2 5:36* by Seraphim
+  - Last Activity: *2019-03-28 13:17*
+  - Replies: 23
+- [[General Forum/Task Tracking The Definitive Thread|Task Tracking: The Definitive Thread]]
+  - Created: *2019-02-12 17:43* by nuntym
+  - Last Activity: *2019-03-21 12:19*
+  - Replies: 2
+- [[General Forum/Lenten Challenge Daily-Weekly Narrative|Lenten Challenge: Daily-Weekly Narrative]]
+  - Created: *2019-03-5 17:16* by avrum
+  - Last Activity: *2019-03-18 17:32*
+  - Replies: 10
+- [[General Forum/Lenten Challenge DailyWeekly Success Stories|Lenten Challenge: Daily/Weekly Success Stories]]
+  - Created: *2019-03-6 13:30* by Alan Baljeu
+  - Last Activity: *2019-03-18 0:54*
+  - Replies: 36
+- [[General Forum/Emergent routines with No-List and Serial No-List|Emergent routines with No-List and Serial No-List]]
+  - Created: *2019-03-16 0:42* by Seraphim
+  - Last Activity: *2019-03-17 23:56*
+  - Replies: 4
+- [[General Forum/Book Time Surfing|Book: Time Surfing]]
+  - Created: *2019-02-10 0:03* by avrum
+  - Last Activity: *2019-03-2 19:24*
+  - Replies: 38
+- [[General Forum/Serial No-List -- when the old pages build up|Serial No-List -- when the old pages build up]]
+  - Created: *2019-02-13 6:22* by Seraphim
+  - Last Activity: *2019-02-20 17:52*
+  - Replies: 16
+- [[General Forum/9+ years of fun (and maybe productive) conversations|9+ years of fun (and maybe productive?) conversations]]
+  - Created: *2019-02-14 15:00* by Mike Brown
+  - Last Activity: *2019-02-18 10:49*
+  - Replies: 18
+- [[General Forum/Variant on serial no-list|Variant on serial no-list]]
+  - Created: *2019-02-2 14:43* by Seraphim
+  - Last Activity: *2019-02-15 14:29*
+  - Replies: 61
+- [[General Forum/CD slim jewel case as portable dry erase board, and other DIY|CD slim jewel case as portable dry erase board, and other DIY]]
+  - Created: *2019-01-29 23:07* by Bernie
+  - Last Activity: *2019-02-14 15:38*
+  - Replies: 22
+- [[General Forum/Testing|Testing]]
+  - Created: *2019-02-13 18:30* by Tester
+  - Last Activity: *2019-02-13 18:30*
+  - Replies: 1
+- [[General Forum/Jordan Peterson on procrastination and resistance|Jordan Peterson on procrastination and resistance]]
+  - Created: *2019-01-31 4:46* by Seraphim
+  - Last Activity: *2019-02-11 19:29*
+  - Replies: 6
+- [[General Forum/Daily Recurring Tasks|Daily Recurring Tasks]]
+  - Created: *2019-02-8 10:20* by Colin
+  - Last Activity: *2019-02-8 20:25*
+  - Replies: 2
+- [[General Forum/Task Tracking Giving intuition what it truly needs|"Task Tracking": Giving intuition what it truly needs]]
+  - Created: *2019-01-19 21:05* by nuntym
+  - Last Activity: *2019-02-8 20:09*
+  - Replies: 26
+- [[General Forum/Stand-up desk|Stand-up desk]]
+  - Created: *2009-04-1 18:50* by moises
+  - Last Activity: *2019-02-5 19:28*
+  - Replies: 32
+- [[General Forum/More experimenting with intuition and focus|More experimenting with intuition and focus]]
+  - Created: *2019-01-6 5:42* by Seraphim
+  - Last Activity: *2019-02-2 5:37*
+  - Replies: 20
+- [[General Forum/Little and Often with practicing|Little and Often with practicing]]
+  - Created: *2019-01-24 18:53* by Cameron
+  - Last Activity: *2019-02-1 19:28*
+  - Replies: 24
+- [[General Forum/MEPFED vs WOPED|MEPFED vs WOPED]]
+  - Created: *2019-01-25 15:14* by Alan Baljeu
+  - Last Activity: *2019-01-31 5:49*
+  - Replies: 18
+- [[General Forum/Loose-leaf vs bound book compromise -- Midori Traveler DIY|Loose-leaf vs bound book compromise -- Midori Traveler DIY]]
+  - Created: *2017-01-10 17:55* by Cricket
+  - Last Activity: *2019-01-31 21:21*
+  - Replies: 10
+- [[General Forum/Productivity Report articles by Jill Duffy|Productivity Report articles by Jill Duffy]]
+  - Created: *2019-01-28 8:24* by Bernie
+  - Last Activity: *2019-01-28 19:12*
+  - Replies: 3
+- [[General Forum/Priority Simple Scanning|Priority Simple Scanning]]
+  - Created: *2018-11-26 3:13* by Cameron
+  - Last Activity: *2019-01-27 1:33*
+  - Replies: 11
+- [[General Forum/How reducing resistance for individual tasks causes WIP and misalignment to increase (part 2)|How reducing resistance for individual tasks causes WIP and misalignment to increase (part 2)]]
+  - Created: *2018-11-6 18:06* by Seraphim
+  - Last Activity: *2019-01-26 23:31*
+  - Replies: 36
+- [[General Forum/markforster.net Improvement Userscript|markforster.net Improvement Userscript]]
+  - Created: *2010-02-19 23:58* by Andreas Hofmann
+  - Last Activity: *2019-01-22 6:50*
+  - Replies: 66
+- [[General Forum/So Far so very very good. Mind blown, Mark!|So Far so very very good. Mind blown, Mark!]]
+  - Created: *2019-01-20 17:35* by Nick
+  - Last Activity: *2019-01-21 4:27*
+  - Replies: 4
+- [[General Forum/Books and Blogs|Books and Blogs]]
+  - Created: *2019-01-8 15:47* by Nicki
+  - Last Activity: *2019-01-20 20:15*
+  - Replies: 15
+- [[General Forum/Intuition for the whole|Intuition for the whole]]
+  - Created: *2018-11-9 15:19* by Seraphim
+  - Last Activity: *2019-01-18 21:27*
+  - Replies: 37
+- [[General Forum/The Day Page|The Day Page]]
+  - Created: *2019-01-16 1:06* by Bernie
+  - Last Activity: *2019-01-18 0:26*
+  - Replies: 6
+- [[General Forum/Could the improved AF2 variants be the best Long List systems|Could the improved AF2 variants be the best Long List systems?]]
+  - Created: *2018-12-31 21:02* by nuntym
+  - Last Activity: *2019-01-16 17:10*
+  - Replies: 25
+- [[General Forum/Long Deadline|Long Deadline]]
+  - Created: *2019-01-12 7:47* by Emma
+  - Last Activity: *2019-01-15 9:35*
+  - Replies: 5
+- [[General Forum/Resistance combined with Simple Scanning|Resistance combined with Simple Scanning]]
+  - Created: *2019-01-12 18:34* by Cameron
+  - Last Activity: *2019-01-14 0:19*
+  - Replies: 1
+- [[General Forum/Two lists or one|Two lists or one?]]
+  - Created: *2018-12-17 0:17* by Cameron
+  - Last Activity: *2019-01-12 23:39*
+  - Replies: 12
+- [[General Forum/Dotting Dots and Desirable Difficulty|Dotting Dots and Desirable Difficulty]]
+  - Created: *2018-12-28 20:54* by Brent
+  - Last Activity: *2019-01-8 3:46*
+  - Replies: 9
+- [[General Forum/Cross Platform Tools|Cross Platform Tools]]
+  - Created: *2019-01-3 19:21* by Peter Nelson
+  - Last Activity: *2019-01-4 8:48*
+  - Replies: 3
+- [[General Forum/Solving AF2's Problems|Solving AF2's Problems]]
+  - Created: *2018-11-11 10:26* by Mark Forster
+  - Last Activity: *2019-01-2 14:54*
+  - Replies: 27
+- [[General Forum/experiment with Simple Scanning and Randomizer|experiment with Simple Scanning and Randomizer]]
+  - Created: *2018-12-11 16:45* by Seraphim
+  - Last Activity: *2018-12-29 23:41*
+  - Replies: 23
+- [[General Forum/Decluttering|Decluttering]]
+  - Created: *2018-12-17 1:58* by Alan Baljeu
+  - Last Activity: *2018-12-21 19:19*
+  - Replies: 7
+- [[General Forum/Autofocus Thinking Time|Autofocus Thinking Time]]
+  - Created: *2018-12-15 9:50* by Christopher
+  - Last Activity: *2018-12-15 9:50*
+  - Replies: 0
+- [[General Forum/The Secret to Successful and Fast Dismissal|The Secret to Successful and Fast Dismissal]]
+  - Created: *2018-12-12 11:05* by Christopher
+  - Last Activity: *2018-12-15 22:39*
+  - Replies: 3
+- [[General Forum/Mark's methods and One Note|Mark's methods and One Note]]
+  - Created: *2018-11-28 20:41* by vegheadjones
+  - Last Activity: *2018-11-30 18:02*
+  - Replies: 9
+- [[General Forum/PDF of Mark's Auto Focus|PDF of Mark's Auto Focus]]
+  - Created: *2018-11-16 21:58* by Cameron
+  - Last Activity: *2018-11-29 16:40*
+  - Replies: 14
+- [[General Forum/Simple Scanning vs No-Dismissal AF1|Simple Scanning vs No-Dismissal AF1]]
+  - Created: *2018-11-20 6:45* by Seraphim
+  - Last Activity: *2018-11-21 5:26*
+  - Replies: 4
+- [[General Forum/URL Shortener Problem on MarkForster.net|URL Shortener Problem on MarkForster.net]]
+  - Created: *2018-10-9 3:22* by sabre23t
+  - Last Activity: *2018-11-19 8:28*
+  - Replies: 11
+- [[General Forum/Making choices by means of AF|Making choices by means of AF?]]
+  - Created: *2009-01-15 13:16* by Mark Forster
+  - Last Activity: *2018-11-18 17:59*
+  - Replies: 15
+- [[General Forum/Which system is best for me|Which system is best for me?]]
+  - Created: *2018-11-14 21:40* by Aaron
+  - Last Activity: *2018-11-15 19:39*
+  - Replies: 5
+- [[General Forum/Solving AF1's problems|Solving AF1's problems]]
+  - Created: *2018-09-28 2:12* by nuntym
+  - Last Activity: *2018-11-15 19:15*
+  - Replies: 14
+- [[General Forum/My Favourite New Task|My Favourite New Task]]
+  - Created: *2018-11-12 3:03* by Alan Baljeu
+  - Last Activity: *2018-11-15 16:28*
+  - Replies: 8
+- [[General Forum/1st impressions of AF|1st impressions of AF]]
+  - Created: *2009-02-19 15:46* by Steven
+  - Last Activity: *2018-11-14 15:31*
+  - Replies: 7
+- [[General Forum/A Strength of No List Systems|A Strength of No List Systems]]
+  - Created: *2018-11-7 11:31* by Christopher
+  - Last Activity: *2018-11-9 10:32*
+  - Replies: 7
+- [[General Forum/How reducing resistance for individual tasks causes WIP and misalignment to increase|How reducing resistance for individual tasks causes WIP and misalignment to increase]]
+  - Created: *2018-10-31 5:36* by Seraphim
+  - Last Activity: *2018-11-6 18:08*
+  - Replies: 42
+- [[General Forum/I started my system, now some follow on questions|I started my system, now some follow on questions]]
+  - Created: *2018-10-17 21:52* by Cameron
+  - Last Activity: *2018-10-29 2:01*
+  - Replies: 10
+- [[General Forum/Which system to start with|Which system to start with]]
+  - Created: *2018-10-10 0:06* by Cameron
+  - Last Activity: *2018-10-16 16:47*
+  - Replies: 17
+- [[General Forum/Newsletter|Newsletter]]
+  - Created: *2018-10-6 15:48* by Faye
+  - Last Activity: *2018-10-6 16:07*
+  - Replies: 1
+- [[General Forum/The ultimate question re Mark’s “Secrets of...”|The ultimate question re: Mark’s “Secrets of...”]]
+  - Created: *2018-09-20 19:35* by avrum
+  - Last Activity: *2018-10-5 15:26*
+  - Replies: 25
+- [[General Forum/Confused by Choice|Confused by Choice]]
+  - Created: *2018-09-2 11:51* by Mark C
+  - Last Activity: *2018-09-23 11:17*
+  - Replies: 11
+- [[General Forum/Question for Mark (Others) Ridiculous Goals|Question for Mark (Others): Ridiculous Goals]]
+  - Created: *2018-09-7 12:20* by avrum
+  - Last Activity: *2018-09-21 19:05*
+  - Replies: 10
+- [[General Forum/Recurring question, digital scheduler that handles recurring tasks the way I like|Recurring question, digital scheduler that handles recurring tasks the way I like]]
+  - Created: *2018-08-31 19:07* by Cricket
+  - Last Activity: *2018-09-6 1:43*
+  - Replies: 6
+- [[General Forum/Questions for Clarke Ching, Author The Bottleneck Rules|Questions for Clarke Ching, Author "The Bottleneck Rules"]]
+  - Created: *2018-07-3 12:06* by Mark Forster
+  - Last Activity: *2018-09-5 19:37*
+  - Replies: 9
+- [[General Forum/Article about Herding Cats -|Article about Herding Cats -]]
+  - Created: *2018-08-31 19:34* by Cricket
+  - Last Activity: *2018-09-1 4:49*
+  - Replies: 2
+- [[General Forum/Book clubdiscussion Connections by Roger A. Merrill|Book club/discussion: Connections by Roger A. Merrill]]
+  - Created: *2018-07-18 15:26* by avrum
+  - Last Activity: *2018-08-30 0:27*
+  - Replies: 11
+- [[General Forum/New system anyone|New system anyone?]]
+  - Created: *2018-08-17 13:01* by MrBacklog
+  - Last Activity: *2018-08-29 20:41*
+  - Replies: 32
+- [[General Forum/To think about ... quote|"To think about ..." quote]]
+  - Created: *2018-08-12 22:45* by Margaret1
+  - Last Activity: *2018-08-15 8:56*
+  - Replies: 3
+- [[General Forum/Kanban the week|Kanban the week]]
+  - Created: *2018-06-22 23:32* by Alan Baljeu
+  - Last Activity: *2018-08-11 19:43*
+  - Replies: 43
+- [[General Forum/Confused about implementation systems|Confused about implementation systems]]
+  - Created: *2018-06-28 18:20* by Victoria
+  - Last Activity: *2018-08-2 20:09*
+  - Replies: 22
+- [[General Forum/Does anyone use Mind Mapping for projects or tasks|Does anyone use Mind Mapping for projects or tasks?]]
+  - Created: *2012-02-23 15:17* by Alison Reeves
+  - Last Activity: *2018-07-23 14:32*
+  - Replies: 17
+- [[General Forum/Bottlenecks and Time Management Systems|Bottlenecks and Time Management Systems]]
+  - Created: *2018-07-1 9:17* by Mark Forster
+  - Last Activity: *2018-07-21 15:32*
+  - Replies: 60
+- [[General Forum/Did Mark ever post the instructions for this system|Did Mark ever post the instructions for this system?]]
+  - Created: *2018-07-14 15:00* by james220
+  - Last Activity: *2018-07-16 15:31*
+  - Replies: 10
+- [[General Forum/The Cynefin Framework and Time Management Systems|The Cynefin Framework and Time Management Systems]]
+  - Created: *2018-07-8 1:52* by Seraphim
+  - Last Activity: *2018-07-8 19:28*
+  - Replies: 1
+- [[General Forum/Praise for Anki and spaced repetition|Praise for Anki and spaced repetition]]
+  - Created: *2018-06-30 11:13* by Chris Cooper
+  - Last Activity: *2018-07-5 22:04*
+  - Replies: 3
+- [[General Forum/Back to Simple Scanning|Back to Simple Scanning]]
+  - Created: *2018-06-26 20:24* by nuntym
+  - Last Activity: *2018-06-28 22:33*
+  - Replies: 3
+- [[General Forum/Index Card System|Index Card System]]
+  - Created: *2014-08-23 20:56* by avrum
+  - Last Activity: *2018-06-26 15:23*
+  - Replies: 16
+- [[General Forum/didn't journal for two days...advice|didn't journal for two days...advice]]
+  - Created: *2018-06-12 19:52* by Pitt2812
+  - Last Activity: *2018-06-14 19:35*
+  - Replies: 5
+- [[General Forum/Timeboxing|Timeboxing]]
+  - Created: *2018-06-2 16:06* by Mambo71
+  - Last Activity: *2018-06-11 11:19*
+  - Replies: 26
+- [[General Forum/Using a Digital Notepad and Pen for Productivity|Using a Digital Notepad and Pen for Productivity]]
+  - Created: *2010-05-4 17:16* by Mark T.
+  - Last Activity: *2018-06-9 12:03*
+  - Replies: 11
+- [[General Forum/Make Small Decisions. Decide Often.|"Make Small Decisions. Decide Often."]]
+  - Created: *2018-06-1 2:58* by nuntym
+  - Last Activity: *2018-06-7 1:08*
+  - Replies: 4
+- [[General Forum/Manage Your Basecamp Projects Like 37signals|Manage Your Basecamp Projects Like 37signals]]
+  - Created: *2018-06-2 22:26* by Christopher
+  - Last Activity: *2018-06-2 22:26*
+  - Replies: 0
+- [[General Forum/The polarities of ready to do and not ready, willing or able to do|The polarities of "ready to do" and "not ready, willing or able to do"]]
+  - Created: *2018-05-22 15:42* by michael
+  - Last Activity: *2018-05-29 20:09*
+  - Replies: 4
+- [[General Forum/Personal Sprint Planning|Personal Sprint Planning]]
+  - Created: *2018-04-17 18:38* by Brent
+  - Last Activity: *2018-05-21 12:43*
+  - Replies: 13
+- [[General Forum/Learning FFV from Dalo|Learning FFV from Dalo]]
+  - Created: *2018-05-9 0:33* by Erin
+  - Last Activity: *2018-05-17 0:09*
+  - Replies: 6
+- [[General Forum/Context Simple Scanning|Context Simple Scanning]]
+  - Created: *2018-05-1 6:58* by nuntym
+  - Last Activity: *2018-05-3 9:09*
+  - Replies: 2
+- [[General Forum/A modified Autofocus 1|A modified Autofocus 1]]
+  - Created: *2018-04-17 20:20* by louisyurman
+  - Last Activity: *2018-05-1 4:18*
+  - Replies: 8
+- [[General Forum/How to deal with task that pull you in|How to deal with task that pull you in?]]
+  - Created: *2018-04-12 14:06* by Boris
+  - Last Activity: *2018-04-29 20:22*
+  - Replies: 26
+- [[General Forum/Stop writing down routine mundane tasks you are very likely to remember to do|Stop writing down routine mundane tasks you are very likely to remember to do?]]
+  - Created: *2018-04-27 15:59* by ubi
+  - Last Activity: *2018-04-27 21:07*
+  - Replies: 5
+- [[General Forum/Another D  Diminish|Another D : Diminish]]
+  - Created: *2018-04-24 20:56* by Cricket
+  - Last Activity: *2018-04-27 0:38*
+  - Replies: 7
+- [[General Forum/Quote from The Now Habit, Niel Fiore|Quote from The Now Habit, Niel Fiore]]
+  - Created: *2018-02-28 19:59* by Cricket
+  - Last Activity: *2018-04-19 15:53*
+  - Replies: 38
+- [[General Forum/Purpose of Goal Setting|Purpose of Goal Setting]]
+  - Created: *2018-03-22 0:32* by Christopher
+  - Last Activity: *2018-04-8 15:02*
+  - Replies: 37
+- [[General Forum/Flexible AF - Personal Experience|Flexible AF - Personal Experience]]
+  - Created: *2018-04-2 2:32* by james220
+  - Last Activity: *2018-04-6 13:45*
+  - Replies: 8
+- [[General Forum/Lenten learnings and Eastertide Challenge|Lenten learnings and Eastertide Challenge]]
+  - Created: *2018-04-2 19:46* by Mike Brown
+  - Last Activity: *2018-04-4 16:22*
+  - Replies: 2
+- [[General Forum/Dealing with new tasks in NL-FVP|Dealing with new tasks in NL-FVP]]
+  - Created: *2018-03-29 12:27* by Chris Cooper
+  - Last Activity: *2018-04-4 13:33*
+  - Replies: 12
+- [[General Forum/Lenten challenge|Lenten challenge?]]
+  - Created: *2018-02-14 15:20* by Mike Brown
+  - Last Activity: *2018-03-31 20:58*
+  - Replies: 11
+- [[General Forum/Goal Taxonomy|Goal Taxonomy]]
+  - Created: *2018-03-23 13:38* by Cricket
+  - Last Activity: *2018-03-31 20:49*
+  - Replies: 14
+- [[General Forum/AF4 in Bulk|AF4 in Bulk]]
+  - Created: *2009-09-6 9:33* by Andreas Hofmann
+  - Last Activity: *2018-03-29 20:18*
+  - Replies: 72
+- [[General Forum/Tool talk Things 3 vs. OmniFocus|Tool talk: Things 3 vs. OmniFocus]]
+  - Created: *2018-03-8 21:10* by Christopher
+  - Last Activity: *2018-03-27 16:19*
+  - Replies: 13
+- [[General Forum/Covey, DIT, and emergent goals|Covey, DIT, and emergent goals]]
+  - Created: *2018-03-26 7:50* by Christopher
+  - Last Activity: *2018-03-26 7:50*
+  - Replies: 0
+- [[General Forum/Quality of Life tweaks for your system|"Quality of Life" tweaks for your system]]
+  - Created: *2018-03-23 21:22* by nuntym
+  - Last Activity: *2018-03-24 22:16*
+  - Replies: 1
+- [[General Forum/Tracking digital materials with paper and pen|Tracking digital materials with paper and pen?]]
+  - Created: *2018-03-9 16:37* by Mike Brown
+  - Last Activity: *2018-03-23 14:23*
+  - Replies: 13
+- [[General Forum/Extreme Outlining|Extreme Outlining]]
+  - Created: *2018-02-27 20:35* by Alan Baljeu
+  - Last Activity: *2018-03-19 21:31*
+  - Replies: 16
+- [[General Forum/Text calendar 2018 to 2030|Text calendar 2018 to 2030]]
+  - Created: *2018-03-15 0:16* by Chris
+  - Last Activity: *2018-03-19 17:01*
+  - Replies: 13
+- [[General Forum/Wikipedia Entry|Wikipedia Entry]]
+  - Created: *2018-03-9 12:56* by Mark Forster
+  - Last Activity: *2018-03-9 18:15*
+  - Replies: 1
+- [[General Forum/I Need Some Help|I Need Some Help]]
+  - Created: *2018-02-22 5:24* by Rusty
+  - Last Activity: *2018-03-7 21:30*
+  - Replies: 20
+- [[General Forum/How to Stop Switching Systems|How to Stop Switching Systems?]]
+  - Created: *2018-02-25 17:33* by PerplexedPotato
+  - Last Activity: *2018-02-28 20:48*
+  - Replies: 6
+- [[General Forum/Automatic Scheduling with Skedpal|Automatic Scheduling with Skedpal]]
+  - Created: *2015-02-6 17:09* by Melanie Wilson
+  - Last Activity: *2018-02-22 20:24*
+  - Replies: 26
+- [[General Forum/A Supper Management System|A Supper Management System]]
+  - Created: *2018-02-14 12:47* by Alan Baljeu
+  - Last Activity: *2018-02-19 14:08*
+  - Replies: 9
+- [[General Forum/Doting On My List|Doting On My List]]
+  - Created: *2017-12-3 3:20* by Alan Baljeu
+  - Last Activity: *2018-02-15 0:52*
+  - Replies: 52
+- [[General Forum/The Oasis System - getting things done, without forcing yourself|The Oasis System - getting things done, without forcing yourself]]
+  - Created: *2018-02-5 12:46* by Frank
+  - Last Activity: *2018-02-12 18:30*
+  - Replies: 24
+- [[General Forum/Moment by Moment Progress Journal (Links and videos)|Moment by Moment Progress Journal (Links and videos)]]
+  - Created: *2016-09-5 22:34* by avrum
+  - Last Activity: *2018-02-9 0:16*
+  - Replies: 5
+- [[General Forum/immutability of the size of work|immutability of the size of work]]
+  - Created: *2018-02-2 15:27* by Seraphim
+  - Last Activity: *2018-02-6 2:47*
+  - Replies: 3
+- [[General Forum/Long lists|Long lists]]
+  - Created: *2018-01-16 22:15* by Voluntas
+  - Last Activity: *2018-02-6 19:10*
+  - Replies: 34
+- [[General Forum/High Intensity Interval Training|High Intensity Interval Training]]
+  - Created: *2018-01-25 4:15* by Alan Baljeu
+  - Last Activity: *2018-02-6 18:57*
+  - Replies: 13
+- [[General Forum/Budget|Budget]]
+  - Created: *2018-01-26 3:35* by Marco
+  - Last Activity: *2018-01-27 18:04*
+  - Replies: 4
+- [[General Forum/Your 2018 TM system|Your 2018 TM system]]
+  - Created: *2018-01-3 18:51* by vegheadjones
+  - Last Activity: *2018-01-25 18:45*
+  - Replies: 27
+- [[General Forum/Its About Self Discipline|Its About Self Discipline]]
+  - Created: *2007-11-25 17:37* by Mark in Tx
+  - Last Activity: *2018-01-6 16:55*
+  - Replies: 10
+- [[General Forum/Clarifying self-coaching|Clarifying self-coaching]]
+  - Created: *2011-05-9 2:11* by avrum
+  - Last Activity: *2018-01-6 12:34*
+  - Replies: 7
+- [[General Forum/The Mark Forster Project|The "Mark Forster Project"]]
+  - Created: *2017-11-17 15:42* by Pablo
+  - Last Activity: *2018-01-6 12:26*
+  - Replies: 5
+- [[General Forum/two ways to scan|two ways to scan]]
+  - Created: *2017-12-15 19:34* by Seraphim
+  - Last Activity: *2018-01-3 20:46*
+  - Replies: 23
+- [[General Forum/The incredible Analog Kanban|The incredible "Analog Kanban"]]
+  - Created: *2017-02-22 12:24* by Bernie
+  - Last Activity: *2018-01-1 7:47*
+  - Replies: 8
+- [[General Forum/Steps on how to do HITM|Steps on how to do HITM]]
+  - Created: *2017-12-23 5:10* by nuntym
+  - Last Activity: *2017-12-25 9:03*
+  - Replies: 5
+- [[General Forum/Research on Adaptive Unconscious|Research on Adaptive Unconscious?]]
+  - Created: *2017-12-11 19:16* by nuntym
+  - Last Activity: *2017-12-20 1:27*
+  - Replies: 8
+- [[General Forum/The More than OK system|The "More than OK" system]]
+  - Created: *2017-11-4 6:53* by nuntym
+  - Last Activity: *2017-12-15 17:39*
+  - Replies: 39
+- [[General Forum/Cricket's Latest System, All the Forms|Cricket's Latest System, All the Forms]]
+  - Created: *2017-12-5 23:34* by Cricket
+  - Last Activity: *2017-12-12 22:04*
+  - Replies: 3
+- [[General Forum/David Allen just scolded me|David Allen just scolded me]]
+  - Created: *2017-11-21 17:15* by ubi
+  - Last Activity: *2017-12-11 16:57*
+  - Replies: 42
+- [[General Forum/The Right Attitude|The Right Attitude]]
+  - Created: *2017-11-28 23:48* by Connor
+  - Last Activity: *2017-12-11 16:16*
+  - Replies: 15
+- [[General Forum/DIT help|DIT help]]
+  - Created: *2016-04-3 18:43* by Tommy
+  - Last Activity: *2017-12-11 16:05*
+  - Replies: 23
+- [[General Forum/A Better Defer Question|A Better Defer Question?]]
+  - Created: *2017-11-21 16:23* by Brent
+  - Last Activity: *2017-12-10 18:34*
+  - Replies: 15
+- [[General Forum/120 days of Real Autofocus (RA)|120 days of Real Autofocus (RA)]]
+  - Created: *2017-11-24 22:27* by ubi
+  - Last Activity: *2017-12-9 4:13*
+  - Replies: 8
+- [[General Forum/Short fixed list|Short fixed list]]
+  - Created: *2017-12-4 12:53* by MrBacklog
+  - Last Activity: *2017-12-4 21:53*
+  - Replies: 7
+- [[General Forum/How I handle Come back in a year.|How I handle "Come back in a year".]]
+  - Created: *2017-11-28 19:28* by Cricket
+  - Last Activity: *2017-11-28 19:28*
+  - Replies: 0
+- [[General Forum/Inspiration for next week|Inspiration for next week]]
+  - Created: *2017-11-26 21:01* by MrBacklog
+  - Last Activity: *2017-11-26 21:01*
+  - Replies: 0
+- [[General Forum/Make every minute count|Make every minute count]]
+  - Created: *2017-11-26 10:58* by Margaret1
+  - Last Activity: *2017-11-26 10:58*
+  - Replies: 0
+- [[General Forum/Give us your relaxationplay tips!|Give us your relaxation/play tips!]]
+  - Created: *2017-11-20 16:11* by nuntym
+  - Last Activity: *2017-11-23 22:48*
+  - Replies: 9
+- [[General Forum/Busy andor Productive|Busy and/or Productive?]]
+  - Created: *2015-07-28 19:05* by Mark Forster
+  - Last Activity: *2017-11-23 22:15*
+  - Replies: 14
+- [[General Forum/About another way of doing stuff|About another way of doing stuff]]
+  - Created: *2017-11-23 16:25* by Jupiter
+  - Last Activity: *2017-11-23 22:13*
+  - Replies: 2
+- [[General Forum/DIT Backlog Question|DIT Backlog Question]]
+  - Created: *2017-11-16 22:13* by JakeIsArmed
+  - Last Activity: *2017-11-19 13:14*
+  - Replies: 5
+- [[General Forum/An article Forget about setting goals...|An article: "Forget about setting goals..."]]
+  - Created: *2017-11-16 4:32* by nuntym
+  - Last Activity: *2017-11-17 23:53*
+  - Replies: 9
+- [[General Forum/The fastest yet thorough scanning techniques|The fastest yet thorough scanning techniques]]
+  - Created: *2017-11-16 5:41* by nuntym
+  - Last Activity: *2017-11-17 1:23*
+  - Replies: 5
+- [[General Forum/GTD and standing-out|GTD and standing-out]]
+  - Created: *2017-11-5 21:40* by Daneb
+  - Last Activity: *2017-11-17 14:50*
+  - Replies: 45
+- [[General Forum/Eliminating Resistance|Eliminating Resistance]]
+  - Created: *2017-11-8 17:34* by Alan Baljeu
+  - Last Activity: *2017-11-16 15:23*
+  - Replies: 44
+- [[General Forum/Simple scanning once|Simple scanning once]]
+  - Created: *2017-11-1 14:38* by MrBacklog
+  - Last Activity: *2017-11-13 23:49*
+  - Replies: 26
+- [[General Forum/The tension between creativity and productivity|The tension between creativity and productivity]]
+  - Created: *2017-11-10 22:34* by Mike Brown
+  - Last Activity: *2017-11-12 20:08*
+  - Replies: 5
+- [[General Forum/Dismissing a Task|Dismissing a Task]]
+  - Created: *2017-11-8 13:02* by Christopher
+  - Last Activity: *2017-11-9 0:03*
+  - Replies: 1
+- [[General Forum/Transcribing Email-Tasks or not|Transcribing Email-Tasks or not?]]
+  - Created: *2017-11-8 9:42* by Christopher
+  - Last Activity: *2017-11-8 9:42*
+  - Replies: 0
+- [[General Forum/Randomizer  Evernote|Randomizer / Evernote]]
+  - Created: *2017-11-8 13:05* by Christopher
+  - Last Activity: *2017-11-8 13:05*
+  - Replies: 0
+- [[General Forum/Is the emphasis on want too selfish|Is the emphasis on "want" too selfish?]]
+  - Created: *2017-11-6 7:40* by nuntym
+  - Last Activity: *2017-11-7 21:06*
+  - Replies: 11
+- [[General Forum/90 days of Real AutoFocus|90 days of Real AutoFocus]]
+  - Created: *2017-11-1 19:44* by ubi
+  - Last Activity: *2017-11-3 13:54*
+  - Replies: 6
+- [[General Forum/alternate paging method for Randomizer|alternate paging method for Randomizer]]
+  - Created: *2017-10-31 18:00* by Seraphim
+  - Last Activity: *2017-11-2 23:28*
+  - Replies: 9
+- [[General Forum/Random RAF|Random RAF]]
+  - Created: *2017-10-15 21:28* by vegheadjones
+  - Last Activity: *2017-11-1 19:34*
+  - Replies: 73
+- [[General Forum/24 Hour Time Tracking|24 Hour Time Tracking?]]
+  - Created: *2017-09-11 19:07* by Matt
+  - Last Activity: *2017-10-28 1:49*
+  - Replies: 13
+- [[General Forum/Resistance Is it always possible to wait for resistance to disappear|Resistance: Is it always possible to wait for resistance to disappear?]]
+  - Created: *2017-10-22 8:21* by Daneb
+  - Last Activity: *2017-10-25 22:23*
+  - Replies: 11
+- [[General Forum/A Cautionary Tale from comic xkcd|A Cautionary Tale from comic xkcd]]
+  - Created: *2017-10-25 19:04* by Cricket
+  - Last Activity: *2017-10-25 19:04*
+  - Replies: 0
+- [[General Forum/About List and GTD|About List and GTD]]
+  - Created: *2017-10-9 18:26* by Jupiter
+  - Last Activity: *2017-10-22 5:30*
+  - Replies: 16
+- [[General Forum/L&O Accountability Grid, Daily, with Mini-Diary and Excuse Log|L&O Accountability Grid, Daily, with Mini-Diary and Excuse Log]]
+  - Created: *2017-07-6 18:16* by Cricket
+  - Last Activity: *2017-10-19 22:49*
+  - Replies: 25
+- [[General Forum/What's Time Management Technique you use|What's Time Management Technique you use?]]
+  - Created: *2017-10-17 14:45* by Ken Adam
+  - Last Activity: *2017-10-17 17:42*
+  - Replies: 2
+- [[General Forum/S2S8CA7 System - My Favorite One So Far|S2S8CA7 System - My Favorite One So Far]]
+  - Created: *2017-10-9 18:40* by nuntym
+  - Last Activity: *2017-10-13 1:05*
+  - Replies: 2
+- [[General Forum/Why I use a time management system|Why I use a time management system]]
+  - Created: *2017-10-12 16:50* by Christopher
+  - Last Activity: *2017-10-12 16:50*
+  - Replies: 0
+- [[General Forum/thinking about WIP - a modification to AF1|thinking about WIP - a modification to AF1]]
+  - Created: *2017-10-2 2:05* by Seraphim
+  - Last Activity: *2017-10-9 4:58*
+  - Replies: 9
+- [[General Forum/60 Days of Real AutoFocus|60 Days of Real AutoFocus]]
+  - Created: *2017-09-26 0:54* by ubi
+  - Last Activity: *2017-09-30 11:44*
+  - Replies: 13
+- [[General Forum/Checklists -- in order or not|Checklists -- in order or not?]]
+  - Created: *2017-09-28 22:35* by Cricket
+  - Last Activity: *2017-09-29 19:15*
+  - Replies: 2
+- [[General Forum/Things I like about RAF, p.5 Calendar Integration|Things I like about RAF, p.5: Calendar Integration]]
+  - Created: *2017-09-19 9:15* by Christopher
+  - Last Activity: *2017-09-26 0:18*
+  - Replies: 17
+- [[General Forum/30 days of Real AutoFocus|30 days of Real AutoFocus]]
+  - Created: *2017-08-24 1:05* by ubi
+  - Last Activity: *2017-09-25 21:02*
+  - Replies: 24
+- [[General Forum/Things I like about RAF, p.4 Daily Themes|Things I like about RAF, p.4: Daily Themes]]
+  - Created: *2017-09-14 8:03* by Christopher
+  - Last Activity: *2017-09-21 1:59*
+  - Replies: 4
+- [[General Forum/What I like about RAF, p.2 Graceful at “gun point” operation|What I like about RAF, p.2: Graceful at “gun point” operation]]
+  - Created: *2017-09-12 5:25* by Christopher
+  - Last Activity: *2017-09-16 18:46*
+  - Replies: 1
+- [[General Forum/What I like about RAF, p.1 Catch all truly works|What I like about RAF, p.1: Catch all truly works]]
+  - Created: *2017-09-11 3:05* by Christopher
+  - Last Activity: *2017-09-13 6:35*
+  - Replies: 7
+- [[General Forum/Things I like about RAF, p.3 Rewards|Things I like about RAF, p.3: Rewards]]
+  - Created: *2017-09-13 5:09* by Christopher
+  - Last Activity: *2017-09-13 5:09*
+  - Replies: 0
+- [[General Forum/New Week Planning Method - Totals, not Times|New Week Planning Method - Totals, not Times]]
+  - Created: *2017-09-13 17:21* by Cricket
+  - Last Activity: *2017-09-13 21:08*
+  - Replies: 2
+- [[General Forum/RAF() is the best in handling new tasks; DWM is the best for recurrent tasks; FAF is the best in balancing both. Why not combine them all|RAF(?) is the best in handling new tasks; DWM is the best for recurrent tasks; FAF is the best in balancing both. Why not combine them all?]]
+  - Created: *2017-09-3 20:33* by nuntym
+  - Last Activity: *2017-09-7 3:17*
+  - Replies: 8
+- [[General Forum/How I finally made it at last (Part 2) 20170906|How I finally made it at last (Part 2) 2017/09/06]]
+  - Created: *2017-09-6 20:34* by Jupiter
+  - Last Activity: *2017-09-7 10:49*
+  - Replies: 2
+- [[General Forum/Asana.com anybody use, thoughts|Asana.com anybody use, thoughts?]]
+  - Created: *2012-09-12 1:16* by matthewS
+  - Last Activity: *2017-08-29 10:50*
+  - Replies: 21
+- [[General Forum/DITRAF Mash-Up (DRAMA)|DIT/RAF Mash-Up (DRAMA?)]]
+  - Created: *2017-08-19 10:26* by Margaret1
+  - Last Activity: *2017-08-24 20:17*
+  - Replies: 8
+- [[General Forum/Easy things pushing aside the high-resistance things|Easy things pushing aside the high-resistance things]]
+  - Created: *2017-08-10 3:14* by Alan Baljeu
+  - Last Activity: *2017-08-18 16:57*
+  - Replies: 7
+- [[General Forum/Post your DDD stats line here if using RealAF|Post your DDD stats line here if using RealAF]]
+  - Created: *2017-07-27 2:16* by ubi
+  - Last Activity: *2017-08-14 21:50*
+  - Replies: 14
+- [[General Forum/Just to clarify in RAF|Just to clarify in RAF]]
+  - Created: *2017-08-10 13:54* by Alan Baljeu
+  - Last Activity: *2017-08-12 3:34*
+  - Replies: 3
+- [[General Forum/Create pull in AF4R (and variants)|Create "pull" in AF4R (and variants)]]
+  - Created: *2010-12-12 1:12* by Seraphim
+  - Last Activity: *2017-08-10 10:53*
+  - Replies: 83
+- [[General Forum/When to do the deferred tasks within RAF|When to do the deferred tasks within RAF?]]
+  - Created: *2017-08-6 18:12* by Christopher
+  - Last Activity: *2017-08-9 14:16*
+  - Replies: 5
+- [[General Forum/Sorting Yourself Out|Sorting Yourself Out]]
+  - Created: *2017-07-30 23:38* by Alan Baljeu
+  - Last Activity: *2017-08-5 22:20*
+  - Replies: 3
+- [[General Forum/System for Storing Ideas and Information for Future Use|System for Storing Ideas and Information for Future Use]]
+  - Created: *2017-07-17 8:31* by Dmitry P.
+  - Last Activity: *2017-08-2 19:29*
+  - Replies: 6
+- [[General Forum/The (maybe) Incredible Timeless Calendar|The (maybe) Incredible "Timeless Calendar"]]
+  - Created: *2017-07-24 3:18* by Bernie
+  - Last Activity: *2017-07-30 6:51*
+  - Replies: 22
+- [[General Forum/project management process|project management process]]
+  - Created: *2017-07-28 5:21* by rohit vasireddy
+  - Last Activity: *2017-07-28 5:21*
+  - Replies: 0
+- [[General Forum/Recurring Tasks List|Recurring Tasks List]]
+  - Created: *2017-07-24 20:50* by Cricket
+  - Last Activity: *2017-07-26 21:11*
+  - Replies: 2
+- [[General Forum/Transitioning to DBY in RAF|Transitioning to DBY in RAF]]
+  - Created: *2017-07-24 12:01* by Chris Cooper
+  - Last Activity: *2017-07-25 20:11*
+  - Replies: 9
+- [[General Forum/Trips and Ticks for Real() Autofocus|Trips and Ticks for Real(?) Autofocus]]
+  - Created: *2017-07-20 23:33* by Alan Baljeu
+  - Last Activity: *2017-07-24 8:26*
+  - Replies: 18
+- [[General Forum/RAF how to handle a missed day|RAF: how to handle a missed day]]
+  - Created: *2017-07-22 19:30* by Seraphim
+  - Last Activity: *2017-07-23 23:34*
+  - Replies: 7
+- [[General Forum/Three FoldersLists|Three Folders/Lists]]
+  - Created: *2017-07-18 19:14* by ubi
+  - Last Activity: *2017-07-20 21:32*
+  - Replies: 4
+- [[General Forum/Combining and Improving on DWM2 and FAF|Combining and Improving on DWM2 and FAF]]
+  - Created: *2017-06-26 18:56* by nuntym
+  - Last Activity: *2017-07-19 23:37*
+  - Replies: 6
+- [[General Forum/Progress marker|Progress marker]]
+  - Created: *2017-07-9 10:38* by MrBacklog
+  - Last Activity: *2017-07-17 0:09*
+  - Replies: 4
+- [[General Forum/Revisiting AF3RAF|Revisiting AF3/RAF]]
+  - Created: *2017-06-19 8:50* by Dino
+  - Last Activity: *2017-07-16 11:02*
+  - Replies: 17
+- [[General Forum/Excuse Log -- It Works|Excuse Log -- It Works]]
+  - Created: *2017-07-6 17:48* by Cricket
+  - Last Activity: *2017-07-14 20:41*
+  - Replies: 2
+- [[General Forum/The Eastertide Challenge|The Eastertide Challenge]]
+  - Created: *2017-04-19 0:20* by Alan Baljeu
+  - Last Activity: *2017-07-5 18:58*
+  - Replies: 19
+- [[General Forum/Fractals|Fractals]]
+  - Created: *2017-03-1 2:06* by Tommy
+  - Last Activity: *2017-06-24 17:07*
+  - Replies: 6
+- [[General Forum/Cutting time horizons|Cutting time horizons]]
+  - Created: *2017-06-16 16:45* by Seraphim
+  - Last Activity: *2017-06-23 2:27*
+  - Replies: 4
+- [[General Forum/How to find time for meeting friends|How to find time for meeting friends?]]
+  - Created: *2017-06-8 8:23* by Miłosz Piechocki
+  - Last Activity: *2017-06-18 22:14*
+  - Replies: 2
+- [[General Forum/Definition for staying on top of all work © Seraphim|Definition for "staying on top of all work" © Seraphim]]
+  - Created: *2017-05-28 19:00* by Christopher
+  - Last Activity: *2017-06-12 15:53*
+  - Replies: 30
+- [[General Forum/Alternate Ways to Design Master List|Alternate Ways to Design Master List]]
+  - Created: *2017-06-5 8:15* by SathyaWrites
+  - Last Activity: *2017-06-5 9:09*
+  - Replies: 1
+- [[General Forum/Alternate Measurements Impact, Window, and Investment|Alternate Measurements: Impact, Window, and Investment]]
+  - Created: *2017-06-5 19:20* by Cricket
+  - Last Activity: *2017-06-5 19:20*
+  - Replies: 0
+- [[General Forum/Procrastination, Laziness -- S.T.R.E.S.S.|Procrastination, Laziness -- S.T.R.E.S.S.]]
+  - Created: *2017-05-31 19:21* by Cricket
+  - Last Activity: *2017-06-1 8:02*
+  - Replies: 1
+- [[General Forum/Seeded No-List|Seeded No-List]]
+  - Created: *2017-05-12 0:22* by Seraphim
+  - Last Activity: *2017-06-1 13:27*
+  - Replies: 40
+- [[General Forum/TM-Systems catalogue|TM-Systems catalogue]]
+  - Created: *2017-05-27 18:32* by Christopher
+  - Last Activity: *2017-05-30 20:21*
+  - Replies: 3
+- [[General Forum/Seeded No-List (updated)|Seeded No-List (updated)]]
+  - Created: *2017-05-17 0:15* by Seraphim
+  - Last Activity: *2017-05-27 16:14*
+  - Replies: 3
+- [[General Forum/Opportunity Cost|Opportunity Cost]]
+  - Created: *2017-05-24 21:45* by Cricket
+  - Last Activity: *2017-05-26 1:17*
+  - Replies: 3
+- [[General Forum/Work the System|Work the System]]
+  - Created: *2017-05-12 7:56* by Tommy
+  - Last Activity: *2017-05-25 20:33*
+  - Replies: 13
+- [[General Forum/Time-Horizon for Must Get Done-Tasks|Time-Horizon for "Must Get Done"-Tasks?]]
+  - Created: *2017-05-19 17:29* by Christopher
+  - Last Activity: *2017-05-24 22:00*
+  - Replies: 1
+- [[General Forum/Time-Horizon for Must Get Done-Tasks|Time-Horizon for "Must Get Done"-Tasks?]]
+  - Created: *2017-05-19 17:29* by Christopher
+  - Last Activity: *2017-05-19 17:29*
+  - Replies: 0
+- [[General Forum/Emergent goals and predetermined goals|Emergent goals and predetermined goals]]
+  - Created: *2017-05-17 0:16* by Seraphim
+  - Last Activity: *2017-05-18 16:07*
+  - Replies: 4
+- [[General Forum/Calm is the best system of all|Calm is the best system of all?]]
+  - Created: *2017-05-12 18:18* by Brent
+  - Last Activity: *2017-05-14 11:05*
+  - Replies: 6
+- [[General Forum/Focuster - automatic online task scheduler|Focuster - automatic online task scheduler]]
+  - Created: *2017-05-13 22:05* by Frank
+  - Last Activity: *2017-05-13 22:05*
+  - Replies: 0
+- [[General Forum/Diary definition -- UK vs American|Diary definition -- UK vs American]]
+  - Created: *2017-05-10 19:19* by Cricket
+  - Last Activity: *2017-05-12 2:47*
+  - Replies: 2
+- [[General Forum/Self-adjusting Systematic No-List|Self-adjusting Systematic No-List]]
+  - Created: *2017-05-9 4:49* by Seraphim
+  - Last Activity: *2017-05-12 0:26*
+  - Replies: 13
+- [[General Forum/DIT|DIT]]
+  - Created: *2017-05-10 20:22* by JakeIsArmed
+  - Last Activity: *2017-05-10 21:37*
+  - Replies: 1
+- [[General Forum/How I finally made it ! At last !!!|How I finally made it ! At last !!!]]
+  - Created: *2017-02-24 19:12* by Jupiter
+  - Last Activity: *2017-05-3 13:12*
+  - Replies: 55
+- [[General Forum/Setting up GQueues with Autofocus FV|Setting up GQueues with Autofocus FV]]
+  - Created: *2017-04-29 21:44* by Jeremy
+  - Last Activity: *2017-04-29 21:44*
+  - Replies: 0
+- [[General Forum/Just Get Out the Folder -- Teenage Job Search Edition|Just Get Out the Folder -- Teenage Job Search Edition]]
+  - Created: *2017-04-26 22:04* by Cricket
+  - Last Activity: *2017-04-26 22:04*
+  - Replies: 0
+- [[General Forum/Stop the presses! Flexible Autofocus is here!|Stop the presses! Flexible Autofocus is here!]]
+  - Created: *2017-01-9 17:37* by nuntym
+  - Last Activity: *2017-04-13 3:39*
+  - Replies: 42
+- [[General Forum/Product and System -- Planner Pads|Product and System -- Planner Pads]]
+  - Created: *2017-04-10 21:38* by Cricket
+  - Last Activity: *2017-04-10 21:38*
+  - Replies: 0
+- [[General Forum/Lenten Challenge - I'm out!|Lenten Challenge - I'm out!]]
+  - Created: *2017-03-24 14:23* by tomcal
+  - Last Activity: *2017-04-10 21:28*
+  - Replies: 12
+- [[General Forum/List of Time Management Systems|List of Time Management Systems]]
+  - Created: *2017-03-31 10:00* by Mark Forster
+  - Last Activity: *2017-04-7 9:25*
+  - Replies: 7
+- [[General Forum/Salami Slice-o-Matic|Salami Slice-o-Matic]]
+  - Created: *2017-04-7 18:23* by Ryan Freckleton
+  - Last Activity: *2017-04-7 18:23*
+  - Replies: 0
+- [[General Forum/What's Mark's best book|What's Mark's best book?]]
+  - Created: *2017-02-9 15:24* by Martin Williams
+  - Last Activity: *2017-04-1 0:12*
+  - Replies: 26
+- [[General Forum/Lent Update AF4 No List|Lent Update: AF4 No List]]
+  - Created: *2017-03-26 4:57* by Ryan Freckleton
+  - Last Activity: *2017-03-29 20:49*
+  - Replies: 6
+- [[General Forum/Basics|Basics]]
+  - Created: *2017-03-17 15:51* by Alexg
+  - Last Activity: *2017-03-26 21:14*
+  - Replies: 16
+- [[General Forum/Bullet Journal|Bullet Journal]]
+  - Created: *2015-10-11 22:48* by Tommy
+  - Last Activity: *2017-03-26 20:40*
+  - Replies: 56
+- [[General Forum/from no list to DIT (Lent challenge)|from no list to DIT (Lent challenge)]]
+  - Created: *2017-03-1 5:29* by Christopher
+  - Last Activity: *2017-03-26 20:35*
+  - Replies: 8
+- [[General Forum/New System Halves|New System: Halves]]
+  - Created: *2016-08-5 21:04* by Cricket
+  - Last Activity: *2017-03-26 0:55*
+  - Replies: 35
+- [[General Forum/Breakthroughs vs Balancing|Breakthroughs vs Balancing]]
+  - Created: *2017-03-23 4:51* by Seraphim
+  - Last Activity: *2017-03-26 0:18*
+  - Replies: 13
+- [[General Forum/How do you treat reluctant projects|How do you treat reluctant projects]]
+  - Created: *2017-03-22 16:47* by jupiter
+  - Last Activity: *2017-03-23 5:02*
+  - Replies: 2
+- [[General Forum/Direct The Flow 90 (DTF 90)|Direct The Flow 90 (DTF 90)]]
+  - Created: *2017-03-17 22:27* by Leon
+  - Last Activity: *2017-03-18 4:11*
+  - Replies: 1
+- [[General Forum/Using DIT with TOC|Using DIT with TOC]]
+  - Created: *2017-03-13 20:34* by Seraphim
+  - Last Activity: *2017-03-17 2:35*
+  - Replies: 6
+- [[General Forum/Minimal steps system for Lent|Minimal steps system for Lent]]
+  - Created: *2017-03-2 7:06* by Don R
+  - Last Activity: *2017-03-16 20:57*
+  - Replies: 1
+- [[General Forum/Best machine learningartificial intelligence scheduler|Best machine learning/artificial intelligence scheduler]]
+  - Created: *2017-02-14 21:14* by zeloc
+  - Last Activity: *2017-03-15 6:13*
+  - Replies: 37
+- [[General Forum/ToodleDo and Randomizer Lenten Challenge|ToodleDo and Randomizer Lenten Challenge]]
+  - Created: *2017-03-2 20:22* by Cricket
+  - Last Activity: *2017-03-13 17:19*
+  - Replies: 5
+- [[General Forum/Rereading Get Everything Done|Rereading Get Everything Done]]
+  - Created: *2017-03-12 20:39* by Daneb
+  - Last Activity: *2017-03-12 22:59*
+  - Replies: 1
+- [[General Forum/Multiple Time Frames|Multiple Time Frames]]
+  - Created: *2017-03-12 0:29* by Cricket
+  - Last Activity: *2017-03-12 0:29*
+  - Replies: 0
+- [[General Forum/New System Most Important on the Page (MIP)|New System: Most Important on the Page (MIP)]]
+  - Created: *2017-03-12 0:15* by Cricket
+  - Last Activity: *2017-03-12 0:15*
+  - Replies: 0
+- [[General Forum/Lenten AF4|Lenten AF4]]
+  - Created: *2017-03-6 22:51* by Ryan Freckleton
+  - Last Activity: *2017-03-10 3:55*
+  - Replies: 4
+- [[General Forum/How Can I make the list more manageable and follow my goals|How Can I make the list more manageable and follow my goals ?]]
+  - Created: *2017-03-8 18:18* by jupiter
+  - Last Activity: *2017-03-10 17:24*
+  - Replies: 3
+- [[General Forum/Decluttering Giving Up Dreams -- Podcast|Decluttering Giving Up Dreams -- Podcast]]
+  - Created: *2017-03-3 20:52* by Cricket
+  - Last Activity: *2017-03-8 9:03*
+  - Replies: 3
+- [[General Forum/Free timers on the web|Free timers on the web]]
+  - Created: *2017-03-4 3:34* by Bernie
+  - Last Activity: *2017-03-8 19:34*
+  - Replies: 3
+- [[General Forum/The temptation to live in a constant state of emergency|The temptation to live in a constant state of emergency]]
+  - Created: *2017-03-5 1:50* by Seraphim
+  - Last Activity: *2017-03-5 23:45*
+  - Replies: 2
+- [[General Forum/Your Life in Weeks|Your Life in Weeks]]
+  - Created: *2017-02-28 23:55* by Cricket
+  - Last Activity: *2017-02-28 23:55*
+  - Replies: 0
+- [[General Forum/The Bounce Method - Your Experiences|The Bounce Method - Your Experiences]]
+  - Created: *2017-02-21 17:37* by JakeIsArmed
+  - Last Activity: *2017-02-28 13:29*
+  - Replies: 7
+- [[General Forum/The Fall of GTD (for me)|The Fall of GTD (for me)]]
+  - Created: *2011-09-1 17:21* by jFenter
+  - Last Activity: *2017-02-25 22:23*
+  - Replies: 39
+- [[General Forum/Thanks for systems and for this site!|Thanks for systems and for this site!]]
+  - Created: *2017-02-23 9:50* by Tobba, Oslo
+  - Last Activity: *2017-02-23 16:39*
+  - Replies: 3
+- [[General Forum/The tyranny of achievement|The tyranny of achievement]]
+  - Created: *2017-02-21 19:46* by JD
+  - Last Activity: *2017-02-23 10:15*
+  - Replies: 15
+- [[General Forum/No-List vs Catch-all Are the previous arguments for each still relevant|No-List vs Catch-all: Are the previous arguments for each still relevant?]]
+  - Created: *2017-02-19 23:44* by nuntym
+  - Last Activity: *2017-02-22 20:45*
+  - Replies: 9
+- [[General Forum/Rational and intuitive mind|Rational and intuitive mind]]
+  - Created: *2009-01-24 12:02* by David C
+  - Last Activity: *2017-02-17 10:24*
+  - Replies: 16
+- [[General Forum/What do you encounter during tasks that test your patience|What do you encounter during tasks that test your patience?]]
+  - Created: *2017-02-8 2:37* by Michael B.
+  - Last Activity: *2017-02-14 19:03*
+  - Replies: 5
+- [[General Forum/Sidetracked and hijacked|Sidetracked and hijacked]]
+  - Created: *2017-01-27 9:23* by Margaret1
+  - Last Activity: *2017-02-14 18:54*
+  - Replies: 7
+- [[General Forum/Video Test for ADD -- Unofficial|Video Test for ADD -- Unofficial]]
+  - Created: *2016-08-10 21:20* by Cricket
+  - Last Activity: *2017-02-14 18:50*
+  - Replies: 10
+- [[General Forum/Natural AF4|Natural AF4]]
+  - Created: *2017-02-8 2:25* by Ryan Freckleton
+  - Last Activity: *2017-02-8 8:54*
+  - Replies: 3
+- [[General Forum/Filing Cabinets|Filing Cabinets]]
+  - Created: *2008-11-5 20:43* by Alex W.
+  - Last Activity: *2017-01-30 21:59*
+  - Replies: 7
+- [[General Forum/Profound Time & Life Management Quotes|Profound Time & Life Management Quotes]]
+  - Created: *2015-01-7 11:55* by Michael B.
+  - Last Activity: *2017-01-27 3:20*
+  - Replies: 38
+- [[General Forum/Tools but no plan|Tools but no plan]]
+  - Created: *2016-12-31 8:36* by Tommy
+  - Last Activity: *2017-01-23 21:36*
+  - Replies: 7
+- [[General Forum/Random Thoughts 1|Random Thoughts 1]]
+  - Created: *2016-12-6 4:00* by Michael B.
+  - Last Activity: *2017-01-20 0:37*
+  - Replies: 48
+- [[General Forum/Ask Mark Overrated Underrated|Ask Mark: Overrated Underrated]]
+  - Created: *2017-01-16 6:09* by Michael B.
+  - Last Activity: *2017-01-18 21:17*
+  - Replies: 10
+- [[General Forum/Half-pipe Autofocus|Half-pipe Autofocus]]
+  - Created: *2017-01-15 21:10* by Daneb
+  - Last Activity: *2017-01-15 21:10*
+  - Replies: 0
+- [[General Forum/Your Current Notebook Is...|Your Current Notebook Is...]]
+  - Created: *2017-01-10 22:40* by Michael B.
+  - Last Activity: *2017-01-14 23:48*
+  - Replies: 11
+- [[General Forum/Thoughts on Mark Forster's next goal The Systematic Next Hour|Thoughts on Mark Forster's next goal: The Systematic Next Hour]]
+  - Created: *2017-01-11 18:36* by nuntym
+  - Last Activity: *2017-01-12 0:51*
+  - Replies: 4
+- [[General Forum/Waiting vs Being Patient|Waiting vs Being Patient]]
+  - Created: *2017-01-7 11:27* by michael
+  - Last Activity: *2017-01-10 22:22*
+  - Replies: 2
+- [[General Forum/Time Management Course (and More) for $10|Time Management Course (and More) for $10]]
+  - Created: *2016-11-16 18:25* by Michael B.
+  - Last Activity: *2017-01-10 22:17*
+  - Replies: 8
+- [[General Forum/The RelaxPlay Card|The Relax/Play Card]]
+  - Created: *2016-12-21 21:50* by nuntym
+  - Last Activity: *2016-12-28 15:52*
+  - Replies: 2
+- [[General Forum/Dreams checklist|Dreams checklist]]
+  - Created: *2014-02-25 18:06* by Vegheadjones
+  - Last Activity: *2016-12-28 12:48*
+  - Replies: 8
+- [[General Forum/DART Board Task Management System|DART Board Task Management System]]
+  - Created: *2016-08-7 21:20* by DAZ
+  - Last Activity: *2016-12-27 0:48*
+  - Replies: 15
+- [[General Forum/Where is your time going method|"Where is your time going?" method]]
+  - Created: *2016-11-25 12:04* by Shamil
+  - Last Activity: *2016-12-26 22:53*
+  - Replies: 2
+- [[General Forum/Problem with Randomizer, and Possible Solutions|Problem with Randomizer, and Possible Solutions]]
+  - Created: *2016-08-6 21:15* by Cricket
+  - Last Activity: *2016-12-26 22:27*
+  - Replies: 9
+- [[General Forum/Facebook haters unite!|Facebook haters unite!]]
+  - Created: *2016-05-21 1:33* by ubi
+  - Last Activity: *2016-12-24 17:50*
+  - Replies: 9
+- [[General Forum/Best way to define daily workload|Best way to define daily workload?]]
+  - Created: *2016-12-19 7:19* by Christopher
+  - Last Activity: *2016-12-19 7:19*
+  - Replies: 0
+- [[General Forum/Experience with the 5T system|Experience with the 5T system]]
+  - Created: *2015-10-20 11:35* by Chris Cooper
+  - Last Activity: *2016-12-13 23:38*
+  - Replies: 9
+- [[General Forum/Expanding Time Now-focused and novel or auto-piloted and routine|Expanding Time: Now-focused and novel or auto-piloted and routine?]]
+  - Created: *2016-11-2 6:38* by Michael B.
+  - Last Activity: *2016-11-3 5:01*
+  - Replies: 4
+- [[General Forum/Reverse order of urgency|Reverse order of urgency?]]
+  - Created: *2016-11-2 21:06* by Brian M.
+  - Last Activity: *2016-11-2 23:26*
+  - Replies: 1
+- [[General Forum/Why short views of time might be better|Why short views of time might be better]]
+  - Created: *2016-10-30 18:11* by michael
+  - Last Activity: *2016-10-31 18:36*
+  - Replies: 2
+- [[General Forum/New thread in FVFVP forum|New thread in FV/FVP forum]]
+  - Created: *2016-10-23 10:43* by Chris Cooper
+  - Last Activity: *2016-10-23 11:54*
+  - Replies: 1
+- [[General Forum/Combining the pomodoro technique and AF|Combining the pomodoro technique and AF]]
+  - Created: *2009-04-25 17:04* by ChrisK
+  - Last Activity: *2016-10-12 16:27*
+  - Replies: 35
+- [[General Forum/Source of overwhelm|Source of overwhelm]]
+  - Created: *2016-10-10 14:20* by Margaret1
+  - Last Activity: *2016-10-11 11:02*
+  - Replies: 6
+- [[General Forum/Best IOSMAC APP for this|Best IOS/MAC APP for this?]]
+  - Created: *2016-09-9 20:48* by ZeroMorale
+  - Last Activity: *2016-10-1 2:21*
+  - Replies: 5
+- [[General Forum/AF4R vs FVP and the Condorcet method|AF4R vs FVP and the Condorcet method]]
+  - Created: *2016-09-29 2:08* by Gareth Hughes
+  - Last Activity: *2016-09-30 4:17*
+  - Replies: 1
+- [[General Forum/David Allen On how to stick to a productivity system|David Allen: On how to stick to a productivity system]]
+  - Created: *2016-09-13 18:09* by avrum
+  - Last Activity: *2016-09-23 15:10*
+  - Replies: 7
+- [[General Forum/Google Keep, anyone use|Google Keep, anyone use?]]
+  - Created: *2016-08-19 19:14* by matthewS
+  - Last Activity: *2016-09-11 0:26*
+  - Replies: 10
+- [[General Forum/Notch system + time predictions for tasks|Notch system + time predictions for tasks]]
+  - Created: *2016-08-26 7:45* by Elo
+  - Last Activity: *2016-08-31 22:43*
+  - Replies: 3
+- [[General Forum/no-list makes it easier to say NO|no-list makes it easier to say NO]]
+  - Created: *2016-06-19 17:10* by Seraphim
+  - Last Activity: *2016-08-31 22:36*
+  - Replies: 13
+- [[General Forum/Looking for BETA testers... new productivity system|Looking for BETA testers... new productivity system]]
+  - Created: *2016-08-27 16:26* by avrum
+  - Last Activity: *2016-08-31 17:32*
+  - Replies: 20
+- [[General Forum/Listing it again|Listing it again]]
+  - Created: *2016-06-9 14:55* by Alan Baljeu
+  - Last Activity: *2016-08-22 16:01*
+  - Replies: 32
+- [[General Forum/Doing Journal|Doing Journal]]
+  - Created: *2016-08-2 0:43* by Brent
+  - Last Activity: *2016-08-21 18:07*
+  - Replies: 16
+- [[General Forum/Going back to AF4, with a tweak|Going back to AF4, with a tweak]]
+  - Created: *2016-08-14 23:27* by nuntym
+  - Last Activity: *2016-08-18 17:20*
+  - Replies: 3
+- [[General Forum/I don't know what to call this...|I don't know what to call this...]]
+  - Created: *2016-06-28 9:57* by nuntym
+  - Last Activity: *2016-08-17 8:17*
+  - Replies: 13
+- [[General Forum/Pyramid Scheme|Pyramid Scheme]]
+  - Created: *2016-08-11 20:48* by Cricket
+  - Last Activity: *2016-08-16 19:44*
+  - Replies: 4
+- [[General Forum/Have you any use Mind Vector|Have you any use Mind Vector?]]
+  - Created: *2016-08-16 12:44* by pdash
+  - Last Activity: *2016-08-16 12:44*
+  - Replies: 0
+- [[General Forum/8 Folders|8 Folders]]
+  - Created: *2016-06-28 9:41* by DAZ
+  - Last Activity: *2016-08-15 11:50*
+  - Replies: 21
+- [[General Forum/Where's your donate button|Where's your donate button?]]
+  - Created: *2016-08-14 22:47* by nuntym
+  - Last Activity: *2016-08-14 22:47*
+  - Replies: 0
+- [[General Forum/Dropbox Paper|Dropbox Paper]]
+  - Created: *2016-08-7 8:25* by Frank
+  - Last Activity: *2016-08-7 8:25*
+  - Replies: 0
+- [[General Forum/Task dismissal introspection|Task dismissal introspection]]
+  - Created: *2016-07-28 8:44* by John
+  - Last Activity: *2016-08-5 22:30*
+  - Replies: 1
+- [[General Forum/Let's Discuss the Art of Little!|Let's Discuss the Art of "Little"!]]
+  - Created: *2016-07-18 9:22* by AndreasE
+  - Last Activity: *2016-08-5 22:06*
+  - Replies: 3
+- [[General Forum/New Question(s) How disappointed would I be|New Question(s): How disappointed would I be?]]
+  - Created: *2016-08-5 21:40* by Cricket
+  - Last Activity: *2016-08-5 21:40*
+  - Replies: 0
+- [[General Forum/Lowering the Priority|Lowering the Priority]]
+  - Created: *2016-08-5 20:55* by Cricket
+  - Last Activity: *2016-08-5 20:55*
+  - Replies: 0
+- [[General Forum/How to Handle Reminders in No List Systems|How to Handle Reminders in No List Systems]]
+  - Created: *2016-07-21 18:05* by newguy
+  - Last Activity: *2016-08-1 9:41*
+  - Replies: 15
+- [[General Forum/Original SMEMA instructions & FAQ|Original SMEMA instructions & FAQ]]
+  - Created: *2013-04-15 22:09* by ubi
+  - Last Activity: *2016-07-31 23:57*
+  - Replies: 48
+- [[General Forum/Dynamic Lists as the core system|Dynamic Lists as the core system?]]
+  - Created: *2016-07-27 21:05* by Seraphim
+  - Last Activity: *2016-07-31 1:50*
+  - Replies: 7
+- [[General Forum/Poll What are your favorite official No-List systems so far|Poll: What are your favorite official No-List systems so far?]]
+  - Created: *2016-07-25 7:57* by Michael B.
+  - Last Activity: *2016-07-27 15:41*
+  - Replies: 10
+- [[General Forum/Commitments  Feeder Lists|Commitments / Feeder Lists]]
+  - Created: *2016-07-24 16:28* by Christopher
+  - Last Activity: *2016-07-26 22:02*
+  - Replies: 2
+- [[General Forum/Why I left GTD (Podcast)|Why I left GTD (Podcast)]]
+  - Created: *2016-07-12 3:15* by avrum
+  - Last Activity: *2016-07-23 10:21*
+  - Replies: 11
+- [[General Forum/The incredible DIT and How I fixed my method - Update june 2016|The incredible DIT and How I fixed my method - Update june 2016]]
+  - Created: *2016-06-23 9:26* by Jupiter
+  - Last Activity: *2016-07-23 10:13*
+  - Replies: 1
+- [[General Forum/Discussion Full List of Official No List Systems|Discussion: "Full List of Official "No List" Systems"]]
+  - Created: *2016-06-22 3:36* by Michael B.
+  - Last Activity: *2016-07-22 15:38*
+  - Replies: 16
+- [[General Forum/5T tweaks|5T tweaks]]
+  - Created: *2016-07-14 19:09* by michael
+  - Last Activity: *2016-07-14 19:09*
+  - Replies: 0
+- [[General Forum/Using a vertical line to check off tasks|Using a vertical line to check off tasks]]
+  - Created: *2016-07-8 16:44* by Scott Moehring
+  - Last Activity: *2016-07-9 14:46*
+  - Replies: 5
+- [[General Forum/No-List Support systems|No-List Support systems]]
+  - Created: *2016-07-4 0:50* by Alan Baljeu
+  - Last Activity: *2016-07-8 16:38*
+  - Replies: 3
+- [[General Forum/Why do we feel so comfortable with list.|Why do we feel so comfortable with list.]]
+  - Created: *2016-06-17 17:32* by Jupiter
+  - Last Activity: *2016-06-27 20:58*
+  - Replies: 19
+- [[General Forum/Full List of Official No-List Systems|Full List of Official No-List Systems]]
+  - Created: *2016-06-22 2:53* by Michael B.
+  - Last Activity: *2016-06-23 22:55*
+  - Replies: 17
+- [[General Forum/Productivity works (redux) Book Number Two!|Productivity works (redux): Book Number Two!]]
+  - Created: *2016-06-22 15:29* by avrum
+  - Last Activity: *2016-06-23 16:14*
+  - Replies: 1
+- [[General Forum/Thanks, Michael B ...|Thanks, Michael B ...]]
+  - Created: *2016-06-23 10:26* by Chris Cooper
+  - Last Activity: *2016-06-23 13:02*
+  - Replies: 1
+- [[General Forum/another advantage of no-list|another advantage of no-list?]]
+  - Created: *2016-06-18 16:40* by Seraphim
+  - Last Activity: *2016-06-21 14:10*
+  - Replies: 1
+- [[General Forum/I gave May 9th a good try...|I gave May 9th a good try...]]
+  - Created: *2016-06-16 16:16* by Seraphim
+  - Last Activity: *2016-06-19 17:08*
+  - Replies: 24
+- [[General Forum/Emergent strategy going where the work takes me|Emergent strategy? going where the work takes me]]
+  - Created: *2016-06-16 16:37* by Seraphim
+  - Last Activity: *2016-06-16 20:04*
+  - Replies: 1
+- [[General Forum/The Strange Paradox about GTD and full intuition.|The Strange Paradox about GTD and full intuition.]]
+  - Created: *2016-05-13 17:57* by Jupiter
+  - Last Activity: *2016-06-16 18:43*
+  - Replies: 11
+- [[General Forum/Daily close-up with May9 system plus June7 extentions|Daily close-up with May9 system plus June7 extentions]]
+  - Created: *2016-06-16 10:51* by Christopher
+  - Last Activity: *2016-06-16 15:37*
+  - Replies: 1
+- [[General Forum/Seraphim's method; or, how to live one day at a time|Seraphim's method; or, how to live one day at a time]]
+  - Created: *2016-05-11 18:32* by nuntym
+  - Last Activity: *2016-06-13 10:52*
+  - Replies: 32
+- [[General Forum/More coffee with a no-list list|More coffee with a no-list list]]
+  - Created: *2016-06-8 8:56* by Christopher
+  - Last Activity: *2016-06-8 9:02*
+  - Replies: 1
+- [[General Forum/Empty list Intrigue and Terror|Empty list Intrigue and Terror]]
+  - Created: *2016-06-6 16:38* by Jim Coyle
+  - Last Activity: *2016-06-8 15:29*
+  - Replies: 3
+- [[General Forum/Capture|Capture?]]
+  - Created: *2016-06-3 17:07* by Joshua Newman
+  - Last Activity: *2016-06-7 16:48*
+  - Replies: 2
+- [[General Forum/Fear of an Empty List|Fear of an Empty List]]
+  - Created: *2016-05-16 21:20* by Scott Moehring
+  - Last Activity: *2016-05-27 17:41*
+  - Replies: 6
+- [[General Forum/A song for all of us|A song for all of us]]
+  - Created: *2016-05-26 15:25* by Scott Moehring
+  - Last Activity: *2016-05-27 13:16*
+  - Replies: 2
+- [[General Forum/4T|4T]]
+  - Created: *2016-01-28 9:43* by Michael B.
+  - Last Activity: *2016-05-23 18:42*
+  - Replies: 16
+- [[General Forum/Processing Gmail|Processing Gmail]]
+  - Created: *2016-05-20 18:34* by Seraphim
+  - Last Activity: *2016-05-20 18:34*
+  - Replies: 0
+- [[General Forum/Scatter Maps, etc|Scatter Maps, etc]]
+  - Created: *2016-05-19 9:54* by Will
+  - Last Activity: *2016-05-19 22:03*
+  - Replies: 5
+- [[General Forum/Thinking about another way.|Thinking about another way.]]
+  - Created: *2016-05-18 16:19* by Jupiter
+  - Last Activity: *2016-05-19 21:48*
+  - Replies: 1
+- [[General Forum/My No-List Hack|My No-List Hack]]
+  - Created: *2016-05-16 4:12* by Jesse
+  - Last Activity: *2016-05-18 16:10*
+  - Replies: 6
+- [[General Forum/Ode to a do-list|Ode to a do-list]]
+  - Created: *2016-03-31 19:27* by michael
+  - Last Activity: *2016-05-17 8:41*
+  - Replies: 3
+- [[General Forum/Focus It's not just for cameras anymore!|Focus: It's not just for cameras anymore!]]
+  - Created: *2016-05-15 2:49* by Michael B.
+  - Last Activity: *2016-05-16 20:52*
+  - Replies: 6
+- [[General Forum/The P in Tony Robbins' RPM|The "P" in Tony Robbins' RPM]]
+  - Created: *2016-05-2 22:32* by Michael B.
+  - Last Activity: *2016-05-16 20:03*
+  - Replies: 7
+- [[General Forum/Which is better - a notebook, clipboard, index cards|Which is better - a notebook, clipboard, index cards?]]
+  - Created: *2016-04-14 14:55* by mark h.
+  - Last Activity: *2016-05-14 17:32*
+  - Replies: 16
+- [[General Forum/The WOOP Method|The WOOP Method]]
+  - Created: *2016-05-3 1:56* by Michael B.
+  - Last Activity: *2016-05-11 4:22*
+  - Replies: 19
+- [[General Forum/Directional Open List|Directional Open List]]
+  - Created: *2016-05-3 21:41* by Michael B.
+  - Last Activity: *2016-05-5 16:10*
+  - Replies: 13
+- [[General Forum/An early draft of Can Time Be Managed|An early draft of "Can Time Be Managed"]]
+  - Created: *2016-05-4 10:42* by Francis Wade
+  - Last Activity: *2016-05-4 11:38*
+  - Replies: 1
+- [[General Forum/The Perfect Time Management App|The Perfect Time Management App]]
+  - Created: *2012-07-7 17:18* by Seraphim
+  - Last Activity: *2016-05-2 13:30*
+  - Replies: 16
+- [[General Forum/Analog vs Digital Watch Faces|Analog vs Digital Watch Faces]]
+  - Created: *2016-03-15 8:34* by Michael B.
+  - Last Activity: *2016-04-28 15:27*
+  - Replies: 34
+- [[General Forum/Making time for idleness and reverie|Making time for idleness and reverie]]
+  - Created: *2016-04-10 19:01* by michael
+  - Last Activity: *2016-04-26 9:53*
+  - Replies: 7
+- [[General Forum/Want a No-ListCatch-All-List Hybrid Try SuperFocus|Want a No-List/Catch-All-List Hybrid? Try SuperFocus]]
+  - Created: *2016-04-26 15:56* by nuntym
+  - Last Activity: *2016-04-26 15:56*
+  - Replies: 0
+- [[General Forum/Two Book Darts and 5T walk into a bar...|Two Book Darts and 5T walk into a bar...]]
+  - Created: *2016-04-6 21:17* by Seraphim
+  - Last Activity: *2016-04-25 22:20*
+  - Replies: 10
+- [[General Forum/FireGoal.com integration|FireGoal.com integration]]
+  - Created: *2016-04-21 4:55* by Dave
+  - Last Activity: *2016-04-21 4:55*
+  - Replies: 0
+- [[General Forum/My New Method|My New Method]]
+  - Created: *2016-04-15 0:04* by Gerry
+  - Last Activity: *2016-04-15 0:04*
+  - Replies: 0
+- [[General Forum/Is DIT still alive|Is DIT still alive?]]
+  - Created: *2016-03-22 12:51* by Andreas
+  - Last Activity: *2016-04-9 9:35*
+  - Replies: 52
+- [[General Forum/Thank You, Mark!|Thank You, Mark!]]
+  - Created: *2016-04-8 6:14* by Michael B.
+  - Last Activity: *2016-04-8 9:06*
+  - Replies: 1
+- [[General Forum/Remembering things with no-list -- a DIT-like approach|Remembering things with no-list -- a DIT-like approach]]
+  - Created: *2016-04-1 20:09* by Seraphim
+  - Last Activity: *2016-04-5 16:44*
+  - Replies: 2
+- [[General Forum/Weekly AutoFocus (WAF)|Weekly AutoFocus (WAF)]]
+  - Created: *2011-01-17 20:27* by nuntym
+  - Last Activity: *2016-04-3 23:28*
+  - Replies: 11
+- [[General Forum/Mise-en-place|Mise-en-place]]
+  - Created: *2016-03-29 14:12* by Mike Brown
+  - Last Activity: *2016-04-3 19:11*
+  - Replies: 5
+- [[General Forum/amFive - A Simple 5T Web App|amFive - A Simple 5T Web App]]
+  - Created: *2015-09-18 22:06* by Andreas Maurer
+  - Last Activity: *2016-04-2 1:24*
+  - Replies: 5
+- [[General Forum/Using a Mini Whiteboard for Capture|Using a Mini Whiteboard for Capture]]
+  - Created: *2016-03-31 15:14* by DAZ
+  - Last Activity: *2016-04-1 20:30*
+  - Replies: 1
+- [[General Forum/Roll Call Who has cured the productivity itch|Roll Call: Who has cured the productivity itch?]]
+  - Created: *2016-03-31 21:49* by avrum
+  - Last Activity: *2016-04-1 15:23*
+  - Replies: 5
+- [[General Forum/Scheduling tasks|Scheduling tasks]]
+  - Created: *2016-01-31 11:29* by David C
+  - Last Activity: *2016-03-31 0:14*
+  - Replies: 13
+- [[General Forum/The Best Slightly Obscure Apps|The Best Slightly Obscure Apps]]
+  - Created: *2015-01-8 8:54* by Michael B.
+  - Last Activity: *2016-03-29 23:55*
+  - Replies: 26
+- [[General Forum/How do you consume media|How do you consume media]]
+  - Created: *2016-03-25 20:28* by Nico
+  - Last Activity: *2016-03-29 21:07*
+  - Replies: 9
+- [[General Forum/About the nolist system.|About the nolist system.]]
+  - Created: *2016-03-1 12:58* by Jupiter
+  - Last Activity: *2016-03-28 9:35*
+  - Replies: 16
+- [[General Forum/Life support for Superfocus v3 Any brilliant minds want to help|Life support for Superfocus v3? Any brilliant minds want to help?]]
+  - Created: *2013-08-13 23:02* by GMBW
+  - Last Activity: *2016-03-26 5:10*
+  - Replies: 14
+- [[General Forum/why was Superfocus v3 abandoned again|why was Superfocus v3 abandoned again?]]
+  - Created: *2016-03-3 18:09* by nuntym
+  - Last Activity: *2016-03-25 23:05*
+  - Replies: 28
+- [[General Forum/The KonMari method of Project and Goal Review|The KonMari method of Project and Goal Review]]
+  - Created: *2016-03-13 16:06* by Cricket
+  - Last Activity: *2016-03-24 9:36*
+  - Replies: 20
+- [[General Forum/Tim Ferriss Saying No, and dealing with The Fear of Missing Out|Tim Ferriss: Saying No, and dealing with The Fear of Missing Out]]
+  - Created: *2016-03-24 20:43* by Seraphim
+  - Last Activity: *2016-03-24 20:43*
+  - Replies: 0
+- [[General Forum/Please Explain a No List System|Please Explain a No List System]]
+  - Created: *2016-03-21 15:36* by Gerry
+  - Last Activity: *2016-03-24 20:28*
+  - Replies: 8
+- [[General Forum/inbox withdrawal|inbox withdrawal]]
+  - Created: *2016-03-22 10:25* by Nicole
+  - Last Activity: *2016-03-24 16:09*
+  - Replies: 6
+- [[General Forum/Universal capture and a no list system|Universal capture and a no list system]]
+  - Created: *2016-03-21 19:50* by Jesse
+  - Last Activity: *2016-03-23 9:42*
+  - Replies: 5
+- [[General Forum/ADHD|ADHD]]
+  - Created: *2016-03-19 16:05* by Cricket
+  - Last Activity: *2016-03-20 1:24*
+  - Replies: 3
+- [[General Forum/Count-Down Method  Burn Down Chart|Count-Down Method / Burn Down Chart]]
+  - Created: *2016-03-18 18:17* by Cricket
+  - Last Activity: *2016-03-19 21:23*
+  - Replies: 3
+- [[General Forum/GoalsOnTrack|GoalsOnTrack]]
+  - Created: *2016-03-19 20:34* by Chris
+  - Last Activity: *2016-03-19 20:34*
+  - Replies: 0
+- [[General Forum/Yesterbox|Yesterbox]]
+  - Created: *2016-03-17 14:43* by Seraphim
+  - Last Activity: *2016-03-18 1:22*
+  - Replies: 1
+- [[General Forum/Newsletters from Mark|Newsletters from Mark]]
+  - Created: *2016-03-14 13:32* by Miracle
+  - Last Activity: *2016-03-15 8:41*
+  - Replies: 1
+- [[General Forum/The Columbo method of Self-Discipline -- Just One More Thing|The Columbo method of Self-Discipline -- Just One More Thing]]
+  - Created: *2016-03-11 20:22* by Cricket
+  - Last Activity: *2016-03-15 21:56*
+  - Replies: 8
+- [[General Forum/5Ux, a no list system|5Ux, a "no list" system]]
+  - Created: *2016-02-12 18:31* by nuntym
+  - Last Activity: *2016-03-14 2:06*
+  - Replies: 4
+- [[General Forum/iPhone apps|iPhone apps]]
+  - Created: *2016-03-2 15:58* by Neil Cumming
+  - Last Activity: *2016-03-11 19:53*
+  - Replies: 9
+- [[General Forum/5T and limiting WIP|5T and "limiting WIP"]]
+  - Created: *2016-02-26 21:45* by Seraphim
+  - Last Activity: *2016-03-7 18:25*
+  - Replies: 4
+- [[General Forum/Testing Getting Results the Agile Way!|Testing "Getting Results the Agile Way!"]]
+  - Created: *2011-10-30 10:37* by Henrik Ekenberg
+  - Last Activity: *2016-03-7 16:55*
+  - Replies: 15
+- [[General Forum/5 by 5 Daily Planning|5 by 5 Daily Planning]]
+  - Created: *2016-03-5 9:45* by Kenny
+  - Last Activity: *2016-03-5 9:47*
+  - Replies: 1
+- [[General Forum/Best of both worlds|Best of both worlds?]]
+  - Created: *2016-03-4 9:40* by Caibre65
+  - Last Activity: *2016-03-4 10:06*
+  - Replies: 1
+- [[General Forum/Old Last Year Comments Shown as Latest|Old Last Year Comments Shown as Latest]]
+  - Created: *2016-03-2 9:42* by GlenC
+  - Last Activity: *2016-03-2 20:58*
+  - Replies: 2
+- [[General Forum/Reminders|Reminders]]
+  - Created: *2016-02-28 21:08* by Man of Kent
+  - Last Activity: *2016-03-1 8:12*
+  - Replies: 5
+- [[General Forum/Digging out vs Maintenance|Digging out vs Maintenance]]
+  - Created: *2016-02-28 20:53* by Man of Kent
+  - Last Activity: *2016-02-29 9:21*
+  - Replies: 1
+- [[General Forum/What do you guys think about this new promising approach to productivity apps|What do you guys think about this new promising approach to productivity apps?]]
+  - Created: *2016-02-29 13:49* by Centaurea
+  - Last Activity: *2016-02-29 21:06*
+  - Replies: 1
+- [[General Forum/Articles on the love offutility of Lists|Articles on the love of/futility of Lists]]
+  - Created: *2016-02-27 10:10* by Neil Cumming
+  - Last Activity: *2016-02-28 9:56*
+  - Replies: 4
+- [[General Forum/5T mentioned in the Guardian|5T mentioned in the Guardian]]
+  - Created: *2016-02-28 10:42* by DAZ
+  - Last Activity: *2016-02-28 19:30*
+  - Replies: 4
+- [[General Forum/Summary of the differences between A1, A2, A3, A4|Summary of the differences between A1, A2, A3, A4?]]
+  - Created: *2016-02-27 5:56* by Leo Staley
+  - Last Activity: *2016-02-27 9:25*
+  - Replies: 1
+- [[General Forum/5T + dynamic lists on White Board|5T + dynamic lists on White Board]]
+  - Created: *2016-02-26 19:47* by Seraphim
+  - Last Activity: *2016-02-26 19:47*
+  - Replies: 0
+- [[General Forum/Replacing my catch all list (FV) with a No-List (5T) + Time Blocking (Pomodoro)|Replacing my catch all list (FV) with a No-List (5T) + Time Blocking (Pomodoro)]]
+  - Created: *2016-02-24 19:56* by Brad Mills
+  - Last Activity: *2016-02-24 19:56*
+  - Replies: 0
+- [[General Forum/Theory No list systems work because they are incomplete by themselves|Theory: "No list" systems work because they are incomplete by themselves]]
+  - Created: *2016-02-21 23:41* by nuntym
+  - Last Activity: *2016-02-23 8:38*
+  - Replies: 5
+- [[General Forum/minor tasks list works great - but what about this|minor tasks list works great - but what about this?]]
+  - Created: *2016-02-16 19:02* by Seraphim
+  - Last Activity: *2016-02-20 22:52*
+  - Replies: 14
+- [[General Forum/5T, folded paper, and distractions|5T, folded paper, and distractions]]
+  - Created: *2016-02-15 17:58* by Mike Brown
+  - Last Activity: *2016-02-20 1:59*
+  - Replies: 9
+- [[General Forum/Timeful Intelligent Time Assistance|Timeful: Intelligent Time Assistance]]
+  - Created: *2014-08-2 10:17* by Michael B.
+  - Last Activity: *2016-02-19 9:57*
+  - Replies: 5
+- [[General Forum/How to Limit Yourself|How to Limit Yourself]]
+  - Created: *2016-02-18 22:15* by Mark Forster
+  - Last Activity: *2016-02-19 7:39*
+  - Replies: 1
+- [[General Forum/5T - importance of working the list in order|5T - importance of working the list in order?]]
+  - Created: *2016-02-18 21:37* by Seraphim
+  - Last Activity: *2016-02-19 22:03*
+  - Replies: 3
+- [[General Forum/5-Task and the 'No-List' method.|5-Task and the 'No-List' method.]]
+  - Created: *2016-02-14 21:47* by Neil Cumming
+  - Last Activity: *2016-02-19 16:14*
+  - Replies: 4
+- [[General Forum/5T - urgent interruptions|5T - urgent interruptions?]]
+  - Created: *2016-02-16 19:10* by Seraphim
+  - Last Activity: *2016-02-18 21:34*
+  - Replies: 8
+- [[General Forum/Dynamic List vs Project Files|Dynamic List vs Project Files]]
+  - Created: *2016-02-17 14:57* by Seraphim
+  - Last Activity: *2016-02-18 21:30*
+  - Replies: 2
+- [[General Forum/Cal Newport Eliminate email|Cal Newport: Eliminate email]]
+  - Created: *2016-02-18 20:36* by Seraphim
+  - Last Activity: *2016-02-18 20:36*
+  - Replies: 0
+- [[General Forum/The Great Big Book Recommendations Post|The Great Big Book Recommendations Post]]
+  - Created: *2015-06-12 3:40* by Michael B.
+  - Last Activity: *2016-02-13 19:37*
+  - Replies: 13
+- [[General Forum/Combining Current Initiative with AutoFocus 2 CIAF2|Combining "Current Initiative" with AutoFocus 2: CIAF2]]
+  - Created: *2016-01-25 5:46* by nuntym
+  - Last Activity: *2016-02-12 16:39*
+  - Replies: 11
+- [[General Forum/T4T|T4T]]
+  - Created: *2016-02-4 8:46* by Kenny
+  - Last Activity: *2016-02-10 18:02*
+  - Replies: 3
+- [[General Forum/An honest question why not daily dismissal|An honest question: why not daily dismissal?]]
+  - Created: *2016-02-3 5:41* by nuntym
+  - Last Activity: *2016-02-6 20:17*
+  - Replies: 6
+- [[General Forum/About AF1|About AF1]]
+  - Created: *2016-02-3 8:38* by Jupiter
+  - Last Activity: *2016-02-4 16:45*
+  - Replies: 2
+- [[General Forum/Question on dates for goal setting|Question on dates for goal setting]]
+  - Created: *2015-12-19 19:09* by Christopher
+  - Last Activity: *2016-01-30 10:35*
+  - Replies: 9
+- [[General Forum/Current Initiative System idea|Current Initiative System idea]]
+  - Created: *2016-01-23 11:03* by Leon
+  - Last Activity: *2016-01-23 11:03*
+  - Replies: 0
+- [[General Forum/Improprement of jane Westman method|Improprement of jane Westman method]]
+  - Created: *2016-01-19 17:34* by Jupiter
+  - Last Activity: *2016-01-22 15:43*
+  - Replies: 3
+- [[General Forum/SF3TFVP|SF3TFVP]]
+  - Created: *2016-01-8 18:09* by vegheadjones
+  - Last Activity: *2016-01-22 10:45*
+  - Replies: 21
+- [[General Forum/List of webiOS apps for Mark's systems|List of web/iOS apps for Mark's systems?]]
+  - Created: *2016-01-20 16:36* by Jesse
+  - Last Activity: *2016-01-20 17:54*
+  - Replies: 1
+- [[General Forum/Intentional Living|Intentional Living]]
+  - Created: *2015-12-31 5:56* by Alan Baljeu
+  - Last Activity: *2016-01-2 21:33*
+  - Replies: 6
+- [[General Forum/2015 will be a year of...|2015 will be a year of...]]
+  - Created: *2014-12-26 15:16* by avrum
+  - Last Activity: *2015-12-29 12:14*
+  - Replies: 27
+- [[General Forum/Credit to Mark|Credit to Mark]]
+  - Created: *2015-12-27 23:11* by avrum
+  - Last Activity: *2015-12-27 23:11*
+  - Replies: 0
+- [[General Forum/Academic interlude chronemics!|Academic interlude: "chronemics"!]]
+  - Created: *2015-11-26 0:36* by michael
+  - Last Activity: *2015-12-27 13:49*
+  - Replies: 3
+- [[General Forum/About Questionning and journaling|About Questionning and journaling]]
+  - Created: *2015-12-16 12:28* by Jupiter123
+  - Last Activity: *2015-12-18 13:17*
+  - Replies: 5
+- [[General Forum/book suggestion for teen|book suggestion for teen?]]
+  - Created: *2015-10-28 23:08* by matthewS
+  - Last Activity: *2015-12-10 4:37*
+  - Replies: 8
+- [[General Forum/When productivity works...|When productivity works...]]
+  - Created: *2015-10-19 12:31* by avrum
+  - Last Activity: *2015-11-27 21:46*
+  - Replies: 15
+- [[General Forum/'Secrets of Productive People' in Guardian magazine|'Secrets of Productive People' in Guardian magazine]]
+  - Created: *2015-11-23 17:58* by Neil Cumming
+  - Last Activity: *2015-11-25 6:41*
+  - Replies: 5
+- [[General Forum/Hurray! new book almost here!|Hurray! new book almost here!]]
+  - Created: *2015-11-10 15:14* by Seraphim
+  - Last Activity: *2015-11-20 23:43*
+  - Replies: 4
+- [[General Forum/Creativity x Efficiency = Productivity|Creativity x Efficiency = Productivity?]]
+  - Created: *2015-09-23 17:13* by michael
+  - Last Activity: *2015-11-16 10:31*
+  - Replies: 8
+- [[General Forum/Why people abandon their task list|Why people abandon their task list]]
+  - Created: *2013-06-3 16:07* by avrum
+  - Last Activity: *2015-11-2 9:50*
+  - Replies: 3
+- [[General Forum/Algorithms|Algorithms]]
+  - Created: *2015-09-25 21:32* by Mark Forster
+  - Last Activity: *2015-10-28 14:44*
+  - Replies: 3
+- [[General Forum/Back to FVP|Back to FVP]]
+  - Created: *2015-10-24 8:07* by Chris Cooper
+  - Last Activity: *2015-10-27 10:30*
+  - Replies: 10
+- [[General Forum/5T method selecting the five tasks|5T method: selecting the five tasks]]
+  - Created: *2015-10-20 12:00* by Chris Cooper
+  - Last Activity: *2015-10-20 18:19*
+  - Replies: 2
+- [[General Forum/The Secret System - Part 2|The Secret System - Part 2]]
+  - Created: *2015-09-19 9:01* by Newguy
+  - Last Activity: *2015-10-17 9:47*
+  - Replies: 26
+- [[General Forum/Book Giveaway|Book Giveaway]]
+  - Created: *2015-09-17 12:44* by Andreas Maurer
+  - Last Activity: *2015-10-13 19:06*
+  - Replies: 2
+- [[General Forum/Little and often vs Multitasking|Little and often vs Multitasking]]
+  - Created: *2015-10-7 19:31* by nick61
+  - Last Activity: *2015-10-9 14:07*
+  - Replies: 3
+- [[General Forum/A blog post quoting Do it Tomorrow|A blog post quoting "Do it Tomorrow"]]
+  - Created: *2015-10-4 19:41* by nick61
+  - Last Activity: *2015-10-4 23:02*
+  - Replies: 1
+- [[General Forum/A Guide to Making Your Values|A Guide to Making Your Values]]
+  - Created: *2015-09-24 16:22* by nuntym
+  - Last Activity: *2015-09-26 19:48*
+  - Replies: 7
+- [[General Forum/Secrets of Productive People is in the US|"Secrets of Productive People" is in the US]]
+  - Created: *2015-08-27 14:52* by Mike Brown
+  - Last Activity: *2015-09-19 13:36*
+  - Replies: 20
+- [[General Forum/A self-improvement to do list|A self-improvement to do list:]]
+  - Created: *2015-09-18 23:36* by michael
+  - Last Activity: *2015-09-18 23:36*
+  - Replies: 0
+- [[General Forum/The Secret System|The Secret System]]
+  - Created: *2015-08-29 13:06* by Newguy
+  - Last Activity: *2015-09-17 17:04*
+  - Replies: 57
+- [[General Forum/My Book is Live|My Book is Live]]
+  - Created: *2014-12-31 18:39* by Gerry
+  - Last Activity: *2015-08-29 19:58*
+  - Replies: 17
+- [[General Forum/Article Procrastination (iDoneThis.com)|Article: Procrastination (iDoneThis.com)]]
+  - Created: *2015-08-3 21:13* by Seraphim
+  - Last Activity: *2015-08-24 20:31*
+  - Replies: 2
+- [[General Forum/Simple Rules|Simple Rules]]
+  - Created: *2015-08-1 23:56* by Alan Baljeu
+  - Last Activity: *2015-08-10 3:43*
+  - Replies: 25
+- [[General Forum/For Nonfiction Book Lovers|For Nonfiction Book Lovers]]
+  - Created: *2015-01-19 15:12* by Melanie Wilson
+  - Last Activity: *2015-08-5 5:59*
+  - Replies: 4
+- [[General Forum/DIT and urgent emails|DIT and urgent emails]]
+  - Created: *2015-07-17 13:14* by Tony
+  - Last Activity: *2015-07-30 16:13*
+  - Replies: 5
+- [[General Forum/Dreams Mindmap|Dreams Mindmap]]
+  - Created: *2015-07-12 0:08* by Ryan Freckleton
+  - Last Activity: *2015-07-13 19:05*
+  - Replies: 1
+- [[General Forum/Covey's 7 Habits rebranded as the 5 Choices (New Book)|Covey's 7 Habits rebranded as the 5 Choices (New Book)]]
+  - Created: *2014-12-21 22:05* by avrum
+  - Last Activity: *2015-07-10 18:19*
+  - Replies: 8
+- [[General Forum/Can You Build a Better Scone with the Right System|Can You Build a Better Scone with the Right System?]]
+  - Created: *2013-06-15 0:14* by Michael B.
+  - Last Activity: *2015-06-25 16:51*
+  - Replies: 9
+- [[General Forum/The WJ Simple action list system|The WJ Simple action list system]]
+  - Created: *2015-06-11 16:50* by Jupiter
+  - Last Activity: *2015-06-20 10:45*
+  - Replies: 8
+- [[General Forum/Pros Schedule everything.|Pros: "Schedule everything."]]
+  - Created: *2015-06-16 1:09* by Michael B.
+  - Last Activity: *2015-06-16 22:10*
+  - Replies: 4
+- [[General Forum/Cons Schedule everything.|Cons: "Schedule everything."]]
+  - Created: *2015-06-16 1:06* by Michael B.
+  - Last Activity: *2015-06-16 11:35*
+  - Replies: 4
+- [[General Forum/How have you organized your global system|How have you organized your global system]]
+  - Created: *2015-06-9 21:26* by Jupiter
+  - Last Activity: *2015-06-15 4:02*
+  - Replies: 4
+- [[General Forum/Poll What system are you using|Poll: What system are you using?]]
+  - Created: *2015-03-21 1:40* by Austin
+  - Last Activity: *2015-06-12 20:49*
+  - Replies: 36
+- [[General Forum/TargetFocus|TargetFocus]]
+  - Created: *2015-06-9 14:07* by Michael B.
+  - Last Activity: *2015-06-10 5:35*
+  - Replies: 5
+- [[General Forum/Digital system with Omnifocus|Digital system with Omnifocus]]
+  - Created: *2015-06-8 17:13* by JUpiter
+  - Last Activity: *2015-06-10 4:35*
+  - Replies: 3
+- [[General Forum/Let's get Mark on The Tim Ferriss Show|Let's get Mark on The Tim Ferriss Show]]
+  - Created: *2015-06-10 15:56* by Michael B.
+  - Last Activity: *2015-06-10 16:36*
+  - Replies: 5
+- [[General Forum/Updating Do It Tomorrow with Developments in Time Management Theory|Updating "Do It Tomorrow" with Developments in Time Management Theory]]
+  - Created: *2015-04-8 13:12* by Michael B.
+  - Last Activity: *2015-06-10 15:14*
+  - Replies: 22
+- [[General Forum/Binary SMEMA (SMEMA FVP)|Binary SMEMA (SMEMA FVP)]]
+  - Created: *2015-06-4 15:08* by Michael B.
+  - Last Activity: *2015-06-7 11:36*
+  - Replies: 8
+- [[General Forum/Thank Mark with a PayPal donation!|Thank Mark with a PayPal donation!]]
+  - Created: *2015-05-30 18:32* by Brenda
+  - Last Activity: *2015-05-30 23:36*
+  - Replies: 1
+- [[General Forum/An Easy Challenge - Have you tried it|An Easy Challenge - Have you tried it?]]
+  - Created: *2015-05-28 0:19* by Austin
+  - Last Activity: *2015-05-28 10:14*
+  - Replies: 3
+- [[General Forum/Two Minute Task Shredder|Two Minute Task Shredder]]
+  - Created: *2015-05-21 20:02* by Liverpool Dreamer
+  - Last Activity: *2015-05-26 19:13*
+  - Replies: 22
+- [[General Forum/Date Enforced Context AutoFocus (DECAF)|Date Enforced Context AutoFocus (DECAF)]]
+  - Created: *2015-05-16 3:05* by nuntym
+  - Last Activity: *2015-05-23 9:47*
+  - Replies: 8
+- [[General Forum/Light Bulb!|Light Bulb!]]
+  - Created: *2015-05-23 1:21* by Tommy
+  - Last Activity: *2015-05-23 12:24*
+  - Replies: 6
+- [[General Forum/The Pitfalls of Productivity (NYT)|The Pitfalls of Productivity (NYT)]]
+  - Created: *2015-01-8 19:24* by avrum
+  - Last Activity: *2015-05-21 19:22*
+  - Replies: 25
+- [[General Forum/Posts about FVP|Posts about FVP]]
+  - Created: *2015-05-21 14:09* by Mark Forster
+  - Last Activity: *2015-05-21 14:09*
+  - Replies: 0
+- [[General Forum/Mindmup|Mindmup]]
+  - Created: *2015-05-3 14:16* by David C
+  - Last Activity: *2015-05-12 22:13*
+  - Replies: 1
+- [[General Forum/Slow is smooth, smooth is fast... Well, not quite.|"Slow is smooth, smooth is fast"... Well, not quite.]]
+  - Created: *2015-05-11 2:43* by Michael B.
+  - Last Activity: *2015-05-11 15:51*
+  - Replies: 4
+- [[General Forum/The Perfect Time Management System|The Perfect Time Management System]]
+  - Created: *2015-05-8 12:38* by Mark Forster
+  - Last Activity: *2015-05-8 12:38*
+  - Replies: 0
+- [[General Forum/Productivity During Chronic Pain or Illness|Productivity During Chronic Pain or Illness]]
+  - Created: *2015-04-27 2:02* by Melanie Wilson
+  - Last Activity: *2015-04-27 16:13*
+  - Replies: 4
+- [[General Forum/DWM with evernote|DWM with evernote]]
+  - Created: *2015-04-16 6:03* by nick61
+  - Last Activity: *2015-04-23 20:49*
+  - Replies: 2
+- [[General Forum/What is the optimum frequency of squeeze to apply to unfinished tasks|What is the optimum frequency of squeeze to apply to unfinished tasks?]]
+  - Created: *2015-04-22 7:43* by Michael B.
+  - Last Activity: *2015-04-22 20:57*
+  - Replies: 3
+- [[General Forum/Article on non-logical (intuitive) decision proceses|Article on non-logical (intuitive) decision proceses]]
+  - Created: *2015-04-22 18:07* by michael
+  - Last Activity: *2015-04-22 18:07*
+  - Replies: 0
+- [[General Forum/Context-AF4|Context-AF4]]
+  - Created: *2014-12-6 23:20* by nuntym
+  - Last Activity: *2015-04-9 21:54*
+  - Replies: 4
+- [[General Forum/Generating new ideas|Generating new ideas]]
+  - Created: *2015-04-9 13:55* by michael
+  - Last Activity: *2015-04-9 13:55*
+  - Replies: 0
+- [[General Forum/Do It Tomorrow Reviews|Do It Tomorrow Reviews]]
+  - Created: *2015-04-8 5:52* by Michael B.
+  - Last Activity: *2015-04-8 5:52*
+  - Replies: 0
+- [[General Forum/Success, according to H D Thoreau|Success, according to H D Thoreau]]
+  - Created: *2015-04-8 14:53* by michael
+  - Last Activity: *2015-04-8 21:26*
+  - Replies: 1
+- [[General Forum/We Tried Baseball and It Didn't Work|We Tried Baseball and It Didn't Work]]
+  - Created: *2015-03-30 16:03* by Seraphim
+  - Last Activity: *2015-03-31 1:39*
+  - Replies: 2
+- [[General Forum/What dodon't you need from a productivity system|What do/don't you need from a productivity system?]]
+  - Created: *2015-03-14 19:12* by Austin
+  - Last Activity: *2015-03-27 7:02*
+  - Replies: 31
+- [[General Forum/DIT- What is one day's work|DIT- What is one day's work?]]
+  - Created: *2015-03-25 2:22* by Mark H.
+  - Last Activity: *2015-03-26 0:58*
+  - Replies: 11
+- [[General Forum/GED system on 43Folders site +-!|"GED" system on 43Folders site +-?!]]
+  - Created: *2015-03-25 12:52* by Christopher
+  - Last Activity: *2015-03-25 12:52*
+  - Replies: 0
+- [[General Forum/Morning Routine|Morning Routine]]
+  - Created: *2015-03-20 17:44* by Christopher
+  - Last Activity: *2015-03-23 3:48*
+  - Replies: 1
+- [[General Forum/All-consuming tasks|All-consuming tasks]]
+  - Created: *2015-03-13 9:01* by AndreasE
+  - Last Activity: *2015-03-18 13:19*
+  - Replies: 7
+- [[General Forum/What small helpers do you use|What small helpers do you use?]]
+  - Created: *2015-03-4 15:54* by Daneb
+  - Last Activity: *2015-03-14 2:32*
+  - Replies: 13
+- [[General Forum/Small Acts of Courage|Small Acts of Courage]]
+  - Created: *2015-02-26 21:01* by nuntym
+  - Last Activity: *2015-03-14 2:23*
+  - Replies: 4
+- [[General Forum/Project task connection dilemma|Project task connection dilemma]]
+  - Created: *2015-02-28 11:54* by Alan
+  - Last Activity: *2015-03-14 2:01*
+  - Replies: 13
+- [[General Forum/Minute-by-minute timelog|Minute-by-minute timelog]]
+  - Created: *2015-02-26 10:07* by Margaret1
+  - Last Activity: *2015-03-13 8:23*
+  - Replies: 4
+- [[General Forum/Productivity in the face of a terminal illness|Productivity in the face of a terminal illness]]
+  - Created: *2015-03-12 14:40* by avrum
+  - Last Activity: *2015-03-13 23:49*
+  - Replies: 3
+- [[General Forum/Eisenhower matrix|Eisenhower matrix]]
+  - Created: *2015-02-17 22:32* by Tommy
+  - Last Activity: *2015-03-4 12:09*
+  - Replies: 17
+- [[General Forum/DIT condition for removing project from backlog|DIT: condition for removing project from backlog]]
+  - Created: *2015-02-22 2:35* by Austin
+  - Last Activity: *2015-02-23 12:19*
+  - Replies: 2
+- [[General Forum/Best metric to gauge success of any system|Best metric to gauge success of any system?]]
+  - Created: *2015-02-15 15:27* by avrum
+  - Last Activity: *2015-02-17 23:32*
+  - Replies: 6
+- [[General Forum/Ever dialogued with your future self|Ever dialogued with your future self?]]
+  - Created: *2015-02-15 22:59* by michael
+  - Last Activity: *2015-02-15 22:59*
+  - Replies: 0
+- [[General Forum/Using the Future Vision with the AF list|Using the Future Vision with the AF list?]]
+  - Created: *2015-02-4 12:44* by michael
+  - Last Activity: *2015-02-14 20:03*
+  - Replies: 29
+- [[General Forum/Scott Young When the Less Efficient Method Gets the Job Done Faster|Scott Young: When the Less Efficient Method Gets the Job Done Faster]]
+  - Created: *2015-02-13 15:36* by Seraphim
+  - Last Activity: *2015-02-13 20:31*
+  - Replies: 2
+- [[General Forum/An AF1 Question|An AF1 Question]]
+  - Created: *2015-02-11 20:13* by avrum
+  - Last Activity: *2015-02-13 15:20*
+  - Replies: 14
+- [[General Forum/Its spinning plates similar to don´t break the chain|Its spinning plates similar to don´t break the chain?]]
+  - Created: *2015-02-11 18:02* by Ana Cecilia
+  - Last Activity: *2015-02-12 17:56*
+  - Replies: 3
+- [[General Forum/Clearing Clutter From Your List|Clearing Clutter From Your List]]
+  - Created: *2015-02-1 9:26* by Mark Forster
+  - Last Activity: *2015-02-6 6:17*
+  - Replies: 14
+- [[General Forum/Ruminations - tradeoffs between DIT and AF1|Ruminations - tradeoffs between DIT and AF1]]
+  - Created: *2015-01-15 17:14* by Seraphim
+  - Last Activity: *2015-02-5 18:51*
+  - Replies: 19
+- [[General Forum/For System Users & Experimenters What are you working with or on|For System Users & Experimenters: What are you working with or on?]]
+  - Created: *2014-12-15 5:08* by Michael B.
+  - Last Activity: *2015-01-31 15:50*
+  - Replies: 62
+- [[General Forum/Radio Programme The Price of Time|Radio Programme: The Price of Time]]
+  - Created: *2015-01-29 10:05* by michael
+  - Last Activity: *2015-01-30 17:17*
+  - Replies: 3
+- [[General Forum/Productivity to suit your personality (Free Webinar w Carson Tate)|Productivity to suit your personality (Free Webinar w/ Carson Tate)]]
+  - Created: *2015-01-23 13:55* by avrum
+  - Last Activity: *2015-01-23 13:55*
+  - Replies: 0
+- [[General Forum/Productivity Favorites|Productivity Favorites]]
+  - Created: *2015-01-19 19:35* by Melanie Wilson
+  - Last Activity: *2015-01-19 19:35*
+  - Replies: 0
+- [[General Forum/Question re Spinning Plates instructions|Question re Spinning Plates instructions]]
+  - Created: *2015-01-15 17:03* by Christopher
+  - Last Activity: *2015-01-16 17:40*
+  - Replies: 7
+- [[General Forum/Tracking DONEs|Tracking DONEs]]
+  - Created: *2015-01-15 17:14* by Seraphim
+  - Last Activity: *2015-01-15 19:22*
+  - Replies: 2
+- [[General Forum/Survey When do you use your system [daysweek & hrsday]|Survey: When do you use your system? [days/week & hrs/day]]]
+  - Created: *2015-01-12 18:36* by ubi
+  - Last Activity: *2015-01-13 17:49*
+  - Replies: 6
+- [[General Forum/Dismissal  a collection of links|Dismissal : a collection of links]]
+  - Created: *2014-12-21 17:31* by michael
+  - Last Activity: *2015-01-6 19:08*
+  - Replies: 13
+- [[General Forum/Happy Christmas, Everyone!|Happy Christmas, Everyone!]]
+  - Created: *2014-12-26 1:32* by Michael B.
+  - Last Activity: *2014-12-27 3:50*
+  - Replies: 1
+- [[General Forum/Morsels of Time (MoT)|Morsels of Time (MoT)]]
+  - Created: *2014-03-21 22:26* by ubi
+  - Last Activity: *2014-12-27 21:27*
+  - Replies: 16
+- [[General Forum/My Own Task Management Using My Phone|My Own Task Management Using My Phone]]
+  - Created: *2014-11-24 0:57* by nuntym
+  - Last Activity: *2014-12-27 1:17*
+  - Replies: 7
+- [[General Forum/Merry Christmas!|Merry Christmas!]]
+  - Created: *2014-12-25 16:52* by Tommy
+  - Last Activity: *2014-12-26 1:30*
+  - Replies: 1
+- [[General Forum/Other TM Systems|Other TM Systems]]
+  - Created: *2014-12-17 21:03* by Abderrafie
+  - Last Activity: *2014-12-24 21:01*
+  - Replies: 38
+- [[General Forum/Spinning Plates An Update|Spinning Plates: An Update]]
+  - Created: *2014-12-22 4:01* by Ryan Freckleton
+  - Last Activity: *2014-12-22 4:01*
+  - Replies: 0
+- [[General Forum/Working with yourself VS working against yourself|Working with yourself VS working against yourself]]
+  - Created: *2014-12-19 9:51* by Abderrafie
+  - Last Activity: *2014-12-22 20:41*
+  - Replies: 14
+- [[General Forum/App for CAF4|App for CAF4?]]
+  - Created: *2014-12-21 20:53* by Seraphim
+  - Last Activity: *2014-12-22 17:19*
+  - Replies: 1
+- [[General Forum/why was random task selection effective|why was random task selection effective?]]
+  - Created: *2014-12-21 21:12* by Seraphim
+  - Last Activity: *2014-12-21 22:40*
+  - Replies: 1
+- [[General Forum/Spinning Plates|Spinning Plates]]
+  - Created: *2014-12-14 4:12* by Ryan Freckleton
+  - Last Activity: *2014-12-19 0:23*
+  - Replies: 21
+- [[General Forum/Start from zero experiment|Start from zero experiment]]
+  - Created: *2014-04-2 8:07* by Daneb
+  - Last Activity: *2014-12-16 1:21*
+  - Replies: 26
+- [[General Forum/Littler, oftener (use any system)|Littler, oftener (use any system)]]
+  - Created: *2014-12-11 23:27* by Alan Baljeu
+  - Last Activity: *2014-12-14 15:05*
+  - Replies: 5
+- [[General Forum/Contrarian|Contrarian]]
+  - Created: *2014-12-2 14:04* by Tommy
+  - Last Activity: *2014-12-13 17:54*
+  - Replies: 54
+- [[General Forum/How to actually use any system|How to actually use any system]]
+  - Created: *2014-09-29 10:12* by Optimist
+  - Last Activity: *2014-12-11 21:32*
+  - Replies: 45
+- [[General Forum/Seeking 1-2 Beta Testers for Productivity Worksheet|Seeking 1-2 Beta Testers for Productivity Worksheet]]
+  - Created: *2014-12-3 14:56* by avrum
+  - Last Activity: *2014-12-5 18:58*
+  - Replies: 2
+- [[General Forum/DayMap A Visual Project Planner and ToDo App for the Mac|DayMap: A Visual Project Planner and ToDo App for the Mac]]
+  - Created: *2014-07-23 20:38* by Todd Cothran
+  - Last Activity: *2014-12-4 20:55*
+  - Replies: 29
+- [[General Forum/Question re UMTS' old list|Question re UMTS' old list]]
+  - Created: *2014-12-2 13:55* by Christopher
+  - Last Activity: *2014-12-3 13:16*
+  - Replies: 13
+- [[General Forum/The Worker Is Too Slow|The Worker Is Too Slow]]
+  - Created: *2014-10-28 14:18* by Christopher
+  - Last Activity: *2014-11-30 21:03*
+  - Replies: 22
+- [[General Forum/Kindle books finally able to be preordered!|Kindle books finally able to be preordered!]]
+  - Created: *2014-11-15 14:07* by EC
+  - Last Activity: *2014-11-27 8:19*
+  - Replies: 3
+- [[General Forum/Thanks for Listening|Thanks for Listening]]
+  - Created: *2014-11-12 22:31* by Cricket
+  - Last Activity: *2014-11-13 11:27*
+  - Replies: 4
+- [[General Forum/Habits and attitudes that are holding me back|Habits and attitudes that are holding me back]]
+  - Created: *2014-10-26 11:31* by Margaret1
+  - Last Activity: *2014-11-7 22:47*
+  - Replies: 24
+- [[General Forum/AF-list end, or means to an end|AF-list: end, or means to an end?]]
+  - Created: *2014-10-21 10:54* by michael
+  - Last Activity: *2014-11-4 17:54*
+  - Replies: 6
+- [[General Forum/More on randomness|More on randomness]]
+  - Created: *2014-10-11 16:12* by Mike Brown
+  - Last Activity: *2014-10-31 19:21*
+  - Replies: 7
+- [[General Forum/SuperMemo for scheduling|SuperMemo for scheduling]]
+  - Created: *2014-10-18 21:36* by Simon
+  - Last Activity: *2014-10-31 14:06*
+  - Replies: 4
+- [[General Forum/Scan Snap for Wndows Vista and 7|Scan Snap for Wndows Vista and 7]]
+  - Created: *2010-03-9 0:35* by Mark T
+  - Last Activity: *2014-10-9 15:42*
+  - Replies: 6
+- [[General Forum/How Good Enough is Actually Optimal|How Good Enough is Actually Optimal]]
+  - Created: *2014-10-4 17:08* by Seraphim
+  - Last Activity: *2014-10-8 21:20*
+  - Replies: 14
+- [[General Forum/They ALL stand out ! ! !|They ALL stand out ! ! !]]
+  - Created: *2009-01-19 23:29* by learning as I go
+  - Last Activity: *2014-10-7 21:05*
+  - Replies: 13
+- [[General Forum/Email Problems|Email Problems]]
+  - Created: *2014-08-22 20:04* by newguy
+  - Last Activity: *2014-10-5 23:25*
+  - Replies: 47
+- [[General Forum/goalscape|goalscape]]
+  - Created: *2014-09-27 8:40* by Marco
+  - Last Activity: *2014-10-1 6:48*
+  - Replies: 4
+- [[General Forum/Autofocus with a Maybe list|Autofocus with a Maybe list]]
+  - Created: *2014-09-12 20:48* by Alan Baljeu
+  - Last Activity: *2014-10-1 6:28*
+  - Replies: 3
+- [[General Forum/Precrastination|Precrastination]]
+  - Created: *2014-09-30 12:40* by MartyH
+  - Last Activity: *2014-10-1 6:06*
+  - Replies: 2
+- [[General Forum/Reverse Engineer a Successful Outcome|Reverse Engineer a Successful Outcome]]
+  - Created: *2014-09-30 14:35* by avrum
+  - Last Activity: *2014-09-30 15:43*
+  - Replies: 3
+- [[General Forum/Apps for Time Management|Apps for Time Management]]
+  - Created: *2014-05-31 5:30* by Royan
+  - Last Activity: *2014-09-24 19:10*
+  - Replies: 6
+- [[General Forum/Depth Rituals|Depth Rituals]]
+  - Created: *2014-09-17 14:43* by avrum
+  - Last Activity: *2014-09-17 20:03*
+  - Replies: 7
+- [[General Forum/Why does such a simple method work so well|Why does such a simple method work so well?]]
+  - Created: *2014-09-17 4:05* by Marco
+  - Last Activity: *2014-09-17 19:57*
+  - Replies: 9
+- [[General Forum/Productivity works... I'm getting published!|Productivity works... I'm getting published!]]
+  - Created: *2014-09-14 11:59* by avrum
+  - Last Activity: *2014-09-17 13:12*
+  - Replies: 5
+- [[General Forum/Correlation of TM Tinkering to Type of Work|Correlation of TM Tinkering to Type of Work]]
+  - Created: *2014-03-28 15:27* by Seraphim
+  - Last Activity: *2014-09-16 15:03*
+  - Replies: 6
+- [[General Forum/Greasemonky script for this forum|Greasemonky script for this forum]]
+  - Created: *2009-08-26 9:53* by Andreas Hofmann
+  - Last Activity: *2014-09-15 1:54*
+  - Replies: 9
+- [[General Forum/Closing out the day – evening routine|Closing out the day – evening routine?]]
+  - Created: *2014-08-20 20:07* by ubi
+  - Last Activity: *2014-09-12 14:56*
+  - Replies: 14
+- [[General Forum/Report Cricket's Not Just Yet Shelf and 10% Email Rule|Report: Cricket's Not Just Yet Shelf and 10% Email Rule]]
+  - Created: *2014-09-8 17:58* by Cricket
+  - Last Activity: *2014-09-10 15:05*
+  - Replies: 2
+- [[General Forum/The Carpet Makers by Andreas Eschbach|The Carpet Makers by Andreas Eschbach]]
+  - Created: *2014-08-20 17:04* by Deven
+  - Last Activity: *2014-09-3 15:15*
+  - Replies: 10
+- [[General Forum/Do it Tomorrow Referenced|Do it Tomorrow Referenced]]
+  - Created: *2014-09-2 22:28* by David Coyer
+  - Last Activity: *2014-09-2 23:52*
+  - Replies: 1
+- [[General Forum/Good article|Good article]]
+  - Created: *2014-08-29 0:52* by David C
+  - Last Activity: *2014-08-29 9:39*
+  - Replies: 1
+- [[General Forum/Little & Often with SMEMA|Little & Often with SMEMA]]
+  - Created: *2014-08-17 21:07* by Bernie
+  - Last Activity: *2014-08-26 23:28*
+  - Replies: 18
+- [[General Forum/DWM on OmniFocus|DWM on OmniFocus]]
+  - Created: *2010-02-17 22:34* by Curt
+  - Last Activity: *2014-08-25 9:48*
+  - Replies: 8
+- [[General Forum/The Best Article on Procrastination Ever Written|The Best Article on Procrastination Ever Written]]
+  - Created: *2014-08-22 12:03* by Michael B.
+  - Last Activity: *2014-08-22 23:47*
+  - Replies: 3
+- [[General Forum/Amazon FREE Kindle book - Time Management|Amazon FREE Kindle book - Time Management]]
+  - Created: *2014-08-22 13:37* by Justin Patrick
+  - Last Activity: *2014-08-22 13:37*
+  - Replies: 0
+- [[General Forum/Is UTMSi superior to SuperFocus, AF4, and AF4R|Is UTMSi superior to SuperFocus, AF4, and AF4R?]]
+  - Created: *2014-08-17 15:00* by Michael B.
+  - Last Activity: *2014-08-20 7:16*
+  - Replies: 5
+- [[General Forum/What does your unconscious think to your AF list|What does your unconscious think to your AF list?]]
+  - Created: *2014-06-30 21:30* by michael
+  - Last Activity: *2014-08-17 13:01*
+  - Replies: 11
+- [[General Forum/New Book on Its Way!|New Book on Its Way!]]
+  - Created: *2014-07-28 4:53* by Mark Forster
+  - Last Activity: *2014-08-3 4:46*
+  - Replies: 5
+- [[General Forum/The Dreaded Not Just Yet Shelf|The Dreaded "Not Just Yet" Shelf]]
+  - Created: *2014-07-29 20:36* by Cricket
+  - Last Activity: *2014-07-30 21:05*
+  - Replies: 3
+- [[General Forum/Looking for testers Weekly Review Progress & Complain Journal|Looking for testers: Weekly Review Progress & Complain Journal]]
+  - Created: *2014-07-28 13:06* by avrum
+  - Last Activity: *2014-07-28 13:06*
+  - Replies: 0
+- [[General Forum/Bragging Rights|Bragging Rights]]
+  - Created: *2014-07-14 20:55* by Cricket
+  - Last Activity: *2014-07-24 15:42*
+  - Replies: 49
+- [[General Forum/Jeffrey Tucker How Not To Be a Loser|Jeffrey Tucker: How Not To Be a Loser]]
+  - Created: *2014-07-21 1:21* by Seraphim
+  - Last Activity: *2014-07-21 1:21*
+  - Replies: 0
+- [[General Forum/Speaking of DWM...|Speaking of DWM...]]
+  - Created: *2014-05-28 19:42* by avrum
+  - Last Activity: *2014-07-18 19:19*
+  - Replies: 12
+- [[General Forum/Motivational Record-Keeping Possibility|Motivational Record-Keeping Possibility]]
+  - Created: *2014-07-14 18:31* by Cricket
+  - Last Activity: *2014-07-16 12:43*
+  - Replies: 2
+- [[General Forum/If Your Closed List Grows, Was It Really Closed|If Your Closed List Grows, Was It Really Closed?]]
+  - Created: *2014-07-10 14:59* by Cricket
+  - Last Activity: *2014-07-14 1:54*
+  - Replies: 8
+- [[General Forum/My system|My system]]
+  - Created: *2014-03-1 15:29* by Vegheadjones
+  - Last Activity: *2014-07-14 16:03*
+  - Replies: 34
+- [[General Forum/Folding Text and Autofocus|Folding Text and Autofocus]]
+  - Created: *2014-07-7 19:31* by Erin
+  - Last Activity: *2014-07-7 19:31*
+  - Replies: 0
+- [[General Forum/My Workflowy Everything List|My Workflowy Everything List]]
+  - Created: *2014-06-27 5:46* by ElynnWQ
+  - Last Activity: *2014-07-5 19:09*
+  - Replies: 2
+- [[General Forum/DIT with Evernote|DIT with Evernote]]
+  - Created: *2014-06-18 10:38* by Metin TINAY
+  - Last Activity: *2014-07-4 17:17*
+  - Replies: 4
+- [[General Forum/Time capsules|Time capsules]]
+  - Created: *2014-05-8 14:16* by Lachlan Black
+  - Last Activity: *2014-07-3 19:15*
+  - Replies: 15
+- [[General Forum/GED Kindle Edition shows wrong book cover|GED Kindle Edition shows wrong book cover]]
+  - Created: *2014-06-26 11:34* by Frank
+  - Last Activity: *2014-07-2 11:24*
+  - Replies: 2
+- [[General Forum/Sightings in the Wild|Sightings in the Wild]]
+  - Created: *2014-06-26 14:52* by Cricket
+  - Last Activity: *2014-06-26 14:52*
+  - Replies: 0
+- [[General Forum/Dismissal - An opportunity to grow|Dismissal - An opportunity to grow?]]
+  - Created: *2014-06-17 12:35* by avrum
+  - Last Activity: *2014-06-21 16:30*
+  - Replies: 6
+- [[General Forum/Improvement to AF1|Improvement to AF1?]]
+  - Created: *2014-04-25 14:38* by Mark Forster
+  - Last Activity: *2014-06-17 16:06*
+  - Replies: 22
+- [[General Forum/What is your bare minimum for Little & Ofen (L&O)|What is your bare minimum for: "Little & Ofen" (L&O)]]
+  - Created: *2010-02-28 6:02* by Avrum
+  - Last Activity: *2014-06-11 23:38*
+  - Replies: 33
+- [[General Forum/I'm back to DWM2....wow this system really rocks|I'm back to DWM2....wow this system really rocks]]
+  - Created: *2014-05-6 16:24* by nuntym
+  - Last Activity: *2014-06-7 18:55*
+  - Replies: 23
+- [[General Forum/Dreams, time travel, and H.G. Wells|"Dreams", time travel, and H.G. Wells]]
+  - Created: *2014-06-4 22:42* by michael
+  - Last Activity: *2014-06-5 9:47*
+  - Replies: 1
+- [[General Forum/The 10% Backlog Clearing Method|The 10% Backlog Clearing Method]]
+  - Created: *2014-06-4 19:03* by Cricket
+  - Last Activity: *2014-06-5 19:02*
+  - Replies: 3
+- [[General Forum/AF1 with Randomization|AF1 with Randomization]]
+  - Created: *2014-05-21 4:42* by brett
+  - Last Activity: *2014-06-4 3:13*
+  - Replies: 7
+- [[General Forum/Link Update Anthony Robbins RPM Life Management System Seminar Video (1h 43m)|Link Update: Anthony Robbins RPM Life Management System Seminar Video (1h 43m)]]
+  - Created: *2014-06-4 13:56* by Michael B.
+  - Last Activity: *2014-06-4 13:56*
+  - Replies: 0
+- [[General Forum/Time management Eckhart Tolle style|Time management Eckhart Tolle style]]
+  - Created: *2013-12-22 10:39* by michael
+  - Last Activity: *2014-05-31 5:25*
+  - Replies: 11
+- [[General Forum/Alfred North Whitehead|Alfred North Whitehead]]
+  - Created: *2014-05-28 16:31* by Alan Baljeu
+  - Last Activity: *2014-05-29 17:41*
+  - Replies: 3
+- [[General Forum/Adaptive Focus|Adaptive Focus?]]
+  - Created: *2014-05-9 0:38* by nuntym
+  - Last Activity: *2014-05-20 9:26*
+  - Replies: 42
+- [[General Forum/Coaching Career Customize workflow systems based on...|Coaching Career? Customize workflow systems based on...]]
+  - Created: *2014-05-19 18:40* by avrum
+  - Last Activity: *2014-05-19 18:40*
+  - Replies: 0
+- [[General Forum/Stillpower vs Willpower 99% article|Stillpower vs Willpower: 99% article]]
+  - Created: *2011-11-19 16:03* by avrum
+  - Last Activity: *2014-05-16 22:30*
+  - Replies: 6
+- [[General Forum/Reverse FV|Reverse FV]]
+  - Created: *2014-05-9 17:46* by Cricket
+  - Last Activity: *2014-05-14 18:31*
+  - Replies: 2
+- [[General Forum/Links to the systems|Links to the systems]]
+  - Created: *2014-05-10 22:17* by Mark Forster
+  - Last Activity: *2014-05-14 16:11*
+  - Replies: 20
+- [[General Forum/Scheduling Tasks|Scheduling Tasks]]
+  - Created: *2007-02-23 22:16* by Pat Brown
+  - Last Activity: *2014-05-13 21:31*
+  - Replies: 8
+- [[General Forum/One week as a unit|One week as a unit]]
+  - Created: *2014-05-7 6:23* by Mark Thomas
+  - Last Activity: *2014-05-9 4:51*
+  - Replies: 10
+- [[General Forum/Integration of FV and Random|Integration of FV and Random]]
+  - Created: *2014-04-16 13:23* by Paul MacNeil
+  - Last Activity: *2014-05-6 0:28*
+  - Replies: 4
+- [[General Forum/New workflow system. Looking for 2 - 3 testers.|New workflow system. Looking for 2 - 3 testers.]]
+  - Created: *2014-04-30 12:33* by avrum
+  - Last Activity: *2014-05-3 15:11*
+  - Replies: 2
+- [[General Forum/No-S Diet vs. Intermittent Fasting|No-S Diet vs. Intermittent Fasting]]
+  - Created: *2014-04-24 19:33* by ubi
+  - Last Activity: *2014-04-25 20:18*
+  - Replies: 3
+- [[General Forum/Forget about the trees for a minute...|Forget about the trees for a minute...]]
+  - Created: *2014-04-12 1:36* by Mark Thomas
+  - Last Activity: *2014-04-22 19:21*
+  - Replies: 17
+- [[General Forum/Colley's Rule|Colley's Rule]]
+  - Created: *2014-04-5 0:39* by Mark Forster
+  - Last Activity: *2014-04-21 16:48*
+  - Replies: 18
+- [[General Forum/how do you think about your tasks|how do you think about your tasks?]]
+  - Created: *2014-03-6 20:52* by Seraphim
+  - Last Activity: *2014-04-14 0:53*
+  - Replies: 17
+- [[General Forum/My Deep Focus journey|My "Deep Focus" journey]]
+  - Created: *2014-01-1 6:06* by Seraphim
+  - Last Activity: *2014-04-13 6:54*
+  - Replies: 40
+- [[General Forum/DWM - D - M = W|DWM - D - M = W]]
+  - Created: *2014-04-10 22:46* by avrum
+  - Last Activity: *2014-04-13 23:29*
+  - Replies: 8
+- [[General Forum/Dave Ramsey's Baby Steps - applied to time and workload management|Dave Ramsey's Baby Steps - applied to time and workload management]]
+  - Created: *2014-03-24 0:50* by Seraphim
+  - Last Activity: *2014-04-10 15:55*
+  - Replies: 36
+- [[General Forum/Religious Interlude, Part 2|Religious Interlude, Part 2]]
+  - Created: *2014-02-16 11:01* by Mark Forster
+  - Last Activity: *2014-04-10 14:41*
+  - Replies: 33
+- [[General Forum/Free ebook - THE BUSY PERSON’S GUIDE TO THE DONE LIST|Free ebook - THE BUSY PERSON’S GUIDE TO THE DONE LIST]]
+  - Created: *2014-04-3 6:43* by Seraphim
+  - Last Activity: *2014-04-4 21:07*
+  - Replies: 4
+- [[General Forum/Layered SMEMA|Layered SMEMA]]
+  - Created: *2014-03-25 7:54* by Bernie
+  - Last Activity: *2014-04-4 20:49*
+  - Replies: 5
+- [[General Forum/Survey Correlation of TM Tinkering to Type of Work|Survey: Correlation of TM Tinkering to Type of Work?]]
+  - Created: *2014-03-28 15:58* by Seraphim
+  - Last Activity: *2014-04-4 13:44*
+  - Replies: 9
+- [[General Forum/Poll What system are you using, and paper or digital|Poll: What system are you using, and paper or digital?]]
+  - Created: *2014-03-20 16:33* by Michael B.
+  - Last Activity: *2014-03-29 1:13*
+  - Replies: 31
+- [[General Forum/Change of systems - useful thing|Change of systems - useful thing?]]
+  - Created: *2014-03-28 9:03* by Daneb
+  - Last Activity: *2014-03-28 21:06*
+  - Replies: 12
+- [[General Forum/Omnifocus 2.0 (released today - BETA) & DWM... A Match Made...|Omnifocus 2.0 (released today - BETA) & DWM... A Match Made...]]
+  - Created: *2014-03-26 22:12* by avrum
+  - Last Activity: *2014-03-26 22:12*
+  - Replies: 0
+- [[General Forum/Shifting Time Sense -- Away vs Work|Shifting Time Sense -- Away vs Work]]
+  - Created: *2014-03-24 16:05* by Cricket
+  - Last Activity: *2014-03-24 16:05*
+  - Replies: 0
+- [[General Forum/Academia and TM system considerations|Academia and TM system considerations?]]
+  - Created: *2014-03-4 16:07* by silviastraka
+  - Last Activity: *2014-03-21 15:28*
+  - Replies: 6
+- [[General Forum/Be one with Flappy Bird|Be one with Flappy Bird]]
+  - Created: *2014-03-9 0:49* by Seraphim
+  - Last Activity: *2014-03-17 5:18*
+  - Replies: 9
+- [[General Forum/Matt Perman What`s best next|Matt Perman: What`s best next]]
+  - Created: *2014-03-8 16:46* by Daneb
+  - Last Activity: *2014-03-13 19:50*
+  - Replies: 13
+- [[General Forum/Natural 20 Custom Rolling Dice|Natural 20: Custom Rolling Dice]]
+  - Created: *2014-03-13 3:06* by Michael B.
+  - Last Activity: *2014-03-13 19:35*
+  - Replies: 1
+- [[General Forum/Tip|Tip]]
+  - Created: *2014-03-11 20:06* by GMBW
+  - Last Activity: *2014-03-12 17:45*
+  - Replies: 1
+- [[General Forum/A simple new system|A simple new system]]
+  - Created: *2014-02-20 18:23* by Austin
+  - Last Activity: *2014-03-9 21:33*
+  - Replies: 31
+- [[General Forum/Alpha Efficiency on Rolling the Dice & More|Alpha Efficiency on Rolling the Dice & More]]
+  - Created: *2014-03-7 23:46* by Melanie Wilson
+  - Last Activity: *2014-03-8 23:50*
+  - Replies: 2
+- [[General Forum/1-to-7 ideas|1-to-7 ideas]]
+  - Created: *2014-03-7 20:35* by Austin
+  - Last Activity: *2014-03-7 21:51*
+  - Replies: 1
+- [[General Forum/A test for clear thinking|A test for clear thinking]]
+  - Created: *2014-02-10 17:31* by Seraphim
+  - Last Activity: *2014-03-4 21:37*
+  - Replies: 25
+- [[General Forum/DIT goals and accountability thread|DIT goals and accountability thread]]
+  - Created: *2014-03-1 21:55* by Austin
+  - Last Activity: *2014-03-4 21:07*
+  - Replies: 8
+- [[General Forum/More on acting as if|More on "acting as if"]]
+  - Created: *2013-12-6 15:19* by michael
+  - Last Activity: *2014-03-4 16:30*
+  - Replies: 11
+- [[General Forum/A bouncy system|A bouncy system]]
+  - Created: *2014-02-27 23:52* by Austin
+  - Last Activity: *2014-03-1 2:42*
+  - Replies: 9
+- [[General Forum/Importance of structureframework over motivation|Importance of structure/framework over motivation]]
+  - Created: *2014-02-25 18:45* by Seraphim
+  - Last Activity: *2014-03-1 0:15*
+  - Replies: 14
+- [[General Forum/Urgent  Non-Urgent Dividing Line -- ideas for|Urgent / Non-Urgent Dividing Line -- ideas for]]
+  - Created: *2014-02-21 15:13* by Cricket
+  - Last Activity: *2014-02-26 17:10*
+  - Replies: 15
+- [[General Forum/SMEMA - $50 or $500|SMEMA - $50 or $500]]
+  - Created: *2014-01-29 3:11* by avrum
+  - Last Activity: *2014-02-25 22:49*
+  - Replies: 49
+- [[General Forum/How did you day go A check in thread|How did you day go? A check in thread]]
+  - Created: *2014-02-14 1:17* by Vegheadjones
+  - Last Activity: *2014-02-25 16:57*
+  - Replies: 30
+- [[General Forum/Randomizer mixing work and personal|Randomizer: mixing work and personal]]
+  - Created: *2014-02-15 5:53* by Seraphim
+  - Last Activity: *2014-02-24 20:26*
+  - Replies: 16
+- [[General Forum/Research on Project Mgmt tools (iPhone, Mailbox, Gmail, Dropbox, Any.do)|Research on Project Mgmt tools (iPhone, Mailbox, Gmail, Dropbox, Any.do)]]
+  - Created: *2014-02-15 5:32* by Seraphim
+  - Last Activity: *2014-02-24 17:31*
+  - Replies: 16
+- [[General Forum/Randomizer switching between electronic and paper|Randomizer: switching between electronic and paper?]]
+  - Created: *2014-02-15 5:46* by Seraphim
+  - Last Activity: *2014-02-23 19:49*
+  - Replies: 6
+- [[General Forum/the joy of polyhedra|the joy of polyhedra]]
+  - Created: *2014-02-21 5:15* by Seraphim
+  - Last Activity: *2014-02-22 1:47*
+  - Replies: 6
+- [[General Forum/Another variation on randomizing|Another variation on randomizing]]
+  - Created: *2014-02-21 14:57* by Cricket
+  - Last Activity: *2014-02-21 14:57*
+  - Replies: 0
+- [[General Forum/A Good Interview of Mark on SuperFocus|A Good Interview of Mark on SuperFocus]]
+  - Created: *2014-02-19 22:41* by Michael B.
+  - Last Activity: *2014-02-19 22:41*
+  - Replies: 0
+- [[General Forum/It’s not what’s happening … it’s how you respond|It’s not what’s happening … it’s how you respond]]
+  - Created: *2014-02-7 15:48* by Cricket
+  - Last Activity: *2014-02-17 4:45*
+  - Replies: 7
+- [[General Forum/Religious interlude|Religious interlude]]
+  - Created: *2014-01-27 14:24* by michael
+  - Last Activity: *2014-02-16 5:42*
+  - Replies: 49
+- [[General Forum/Backup Blu-rayDVDVCD to 1080p format to play on Apple TV (Apple TV 3)|Backup Blu-ray/DVD/VCD to 1080p format to play on Apple TV (Apple TV 3)]]
+  - Created: *2014-02-14 6:53* by Anncarrie
+  - Last Activity: *2014-02-14 6:53*
+  - Replies: 0
+- [[General Forum/RipStream DVD to MKVMP4MOV with chapter structure|Rip/Stream DVD to MKV/MP4/MOV with chapter structure]]
+  - Created: *2014-02-14 6:50* by Anncarrie
+  - Last Activity: *2014-02-14 6:50*
+  - Replies: 0
+- [[General Forum/Mixing DIT and randomizer|Mixing DIT and randomizer]]
+  - Created: *2014-02-10 13:06* by Nicole
+  - Last Activity: *2014-02-14 14:46*
+  - Replies: 35
+- [[General Forum/Struggle to find balance between Randomizer and Deep Focus|Struggle to find balance between Randomizer and Deep Focus]]
+  - Created: *2014-02-12 8:06* by Seraphim
+  - Last Activity: *2014-02-13 19:09*
+  - Replies: 18
+- [[General Forum/Keeping the list reasonably short|Keeping the list reasonably short]]
+  - Created: *2014-02-12 8:15* by Seraphim
+  - Last Activity: *2014-02-12 17:36*
+  - Replies: 4
+- [[General Forum/Randomizing an Un-Triaged Office|Randomizing an Un-Triaged Office]]
+  - Created: *2014-02-5 14:17* by Cricket
+  - Last Activity: *2014-02-8 18:44*
+  - Replies: 19
+- [[General Forum/Giving randomizer a try for one-off tasks|Giving randomizer a try for one-off tasks]]
+  - Created: *2014-02-4 20:28* by Seraphim
+  - Last Activity: *2014-02-7 15:45*
+  - Replies: 20
+- [[General Forum/My Deep Focus journey - Part 7 - Transforming Habits - Another Example|My "Deep Focus" journey - Part 7 - Transforming Habits - Another Example]]
+  - Created: *2014-01-31 6:47* by Seraphim
+  - Last Activity: *2014-01-31 8:34*
+  - Replies: 2
+- [[General Forum/My Deep Focus journey - Part 6 - Transform Habits|My "Deep Focus" journey - Part 6 - Transform Habits]]
+  - Created: *2014-01-31 6:34* by Seraphim
+  - Last Activity: *2014-01-31 6:44*
+  - Replies: 2
+- [[General Forum/Shades of the Diceman - Part 2|Shades of the Diceman - Part 2]]
+  - Created: *2014-01-18 10:40* by Mark Forster
+  - Last Activity: *2014-01-31 16:46*
+  - Replies: 81
+- [[General Forum/Does joy come more from activity or inactivity|Does joy come more from activity or inactivity?]]
+  - Created: *2014-01-29 16:19* by michael
+  - Last Activity: *2014-01-30 20:39*
+  - Replies: 12
+- [[General Forum/and yet more randomness|and yet more randomness]]
+  - Created: *2014-01-27 12:35* by michael
+  - Last Activity: *2014-01-30 16:02*
+  - Replies: 3
+- [[General Forum/SMEMA|SMEMA]]
+  - Created: *2014-01-24 22:15* by Neil Cumming
+  - Last Activity: *2014-01-29 10:00*
+  - Replies: 6
+- [[General Forum/12 MIT- Quick Planning Method|12 MIT- Quick Planning Method]]
+  - Created: *2014-01-25 18:56* by GMBW
+  - Last Activity: *2014-01-27 16:25*
+  - Replies: 10
+- [[General Forum/Do it Tomorrow might have changed my life. What do I do now|"Do it Tomorrow" might have changed my life. What do I do now?]]
+  - Created: *2014-01-25 19:41* by Ian Anderson Gray
+  - Last Activity: *2014-01-27 14:17*
+  - Replies: 4
+- [[General Forum/Play rental DVDs on Windows 8.18 RTPro without time limitation|Play rental DVDs on Windows 8.1/8 RT/Pro without time limitation]]
+  - Created: *2014-01-21 4:57* by JeanLiu
+  - Last Activity: *2014-01-21 4:57*
+  - Replies: 0
+- [[General Forum/CopyMove DVD ISOIFO image files to Galaxy Note 3|Copy/Move DVD ISO/IFO image files to Galaxy Note 3]]
+  - Created: *2014-01-21 4:53* by JeanLiu
+  - Last Activity: *2014-01-21 4:53*
+  - Replies: 0
+- [[General Forum/2 list AF - fun stuff and have to do|2 list AF - "fun stuff" and "have to do"]]
+  - Created: *2014-01-20 12:16* by michael
+  - Last Activity: *2014-01-21 19:48*
+  - Replies: 2
+- [[General Forum/My Deep Focus journey - Part 5 - Stop Trying to be a Morning Person|My "Deep Focus" journey - Part 5 - Stop Trying to be a Morning Person]]
+  - Created: *2014-01-19 7:01* by Seraphim
+  - Last Activity: *2014-01-20 3:40*
+  - Replies: 4
+- [[General Forum/My Deep Focus journey - Part 2 - Personal Kanban|My "Deep Focus" journey - Part 2 - Personal Kanban]]
+  - Created: *2014-01-2 20:52* by Seraphim
+  - Last Activity: *2014-01-19 7:18*
+  - Replies: 18
+- [[General Forum/Shades of the Diceman|Shades of the Diceman]]
+  - Created: *2014-01-6 20:09* by Mark Forster
+  - Last Activity: *2014-01-18 10:37*
+  - Replies: 80
+- [[General Forum/Making choices|Making choices]]
+  - Created: *2011-05-29 16:39* by DavidC
+  - Last Activity: *2014-01-16 14:09*
+  - Replies: 2
+- [[General Forum/The Expectation Bubble|The Expectation Bubble]]
+  - Created: *2014-01-16 13:37* by michael
+  - Last Activity: *2014-01-16 13:37*
+  - Replies: 0
+- [[General Forum/Distraction or illumination|Distraction or illumination?]]
+  - Created: *2014-01-6 17:07* by michael
+  - Last Activity: *2014-01-16 10:34*
+  - Replies: 12
+- [[General Forum/My Deep Focus journey - Part 4 - Calendar Control|My "Deep Focus" journey - Part 4 - Calendar Control]]
+  - Created: *2014-01-6 18:44* by Seraphim
+  - Last Activity: *2014-01-14 18:43*
+  - Replies: 3
+- [[General Forum/My Deep Focus journey - Part 3 - Add Pomodoros and Stir!|My "Deep Focus" journey - Part 3 - Add Pomodoros and Stir!]]
+  - Created: *2014-01-4 21:43* by Seraphim
+  - Last Activity: *2014-01-14 18:29*
+  - Replies: 12
+- [[General Forum/Three concrete yanks with DIT|Three concrete yanks with DIT]]
+  - Created: *2014-01-10 13:48* by Christopher
+  - Last Activity: *2014-01-10 20:03*
+  - Replies: 2
+- [[General Forum/Getting the best from my AF in 2014|Getting the best from my AF in 2014]]
+  - Created: *2013-12-17 20:16* by michael
+  - Last Activity: *2014-01-6 19:59*
+  - Replies: 35
+- [[General Forum/A meaning-making system for folks with discretionary time|A meaning-making system for folks with discretionary time]]
+  - Created: *2013-12-20 19:40* by avrum
+  - Last Activity: *2014-01-5 18:20*
+  - Replies: 7
+- [[General Forum/AF 1 (2013 Edition) Tools, tips & tricks, solutions & challenges...|AF 1 (2013 Edition): Tools, tips & tricks, solutions & challenges...]]
+  - Created: *2013-11-15 0:32* by avrum
+  - Last Activity: *2013-12-16 16:10*
+  - Replies: 42
+- [[General Forum/The Dreaded Lingering Home Office Mess|The Dreaded Lingering Home Office Mess]]
+  - Created: *2013-11-22 18:19* by TK
+  - Last Activity: *2013-12-16 10:24*
+  - Replies: 16
+- [[General Forum/The What-For|The What-For]]
+  - Created: *2013-12-4 7:56* by Michael B.
+  - Last Activity: *2013-12-14 22:18*
+  - Replies: 34
+- [[General Forum/Natural will vs forced will|Natural will vs "forced" will]]
+  - Created: *2013-12-11 21:47* by michael
+  - Last Activity: *2013-12-12 18:35*
+  - Replies: 2
+- [[General Forum/GQueues - anyond had success using|GQueues - anyond had success using?]]
+  - Created: *2013-12-10 15:50* by Mick G.
+  - Last Activity: *2013-12-10 21:41*
+  - Replies: 2
+- [[General Forum/Pre-Christmas Panic|Pre-Christmas Panic]]
+  - Created: *2013-12-3 10:42* by Margaret1
+  - Last Activity: *2013-12-8 21:25*
+  - Replies: 4
+- [[General Forum/Iron and ADHD|Iron and ADHD]]
+  - Created: *2013-12-2 14:45* by Cricket
+  - Last Activity: *2013-12-2 14:45*
+  - Replies: 0
+- [[General Forum/Imagine Procrastinating|Imagine Procrastinating]]
+  - Created: *2010-12-14 18:55* by moises
+  - Last Activity: *2013-12-2 11:58*
+  - Replies: 4
+- [[General Forum/How do you define being “productive”|How do you define being “productive”?]]
+  - Created: *2013-11-10 20:03* by michael
+  - Last Activity: *2013-12-1 3:55*
+  - Replies: 16
+- [[General Forum/Todoist Karma... interesting|Todoist: Karma... interesting]]
+  - Created: *2013-11-20 1:34* by avrum
+  - Last Activity: *2013-11-29 15:44*
+  - Replies: 3
+- [[General Forum/The elephant, it's rider and the path|The elephant, it's rider and the path]]
+  - Created: *2013-11-27 11:04* by michael
+  - Last Activity: *2013-11-27 11:04*
+  - Replies: 0
+- [[General Forum/Tony's RPM software... alive|Tony's RPM software... alive?]]
+  - Created: *2013-11-26 18:36* by avrum
+  - Last Activity: *2013-11-26 20:43*
+  - Replies: 1
+- [[General Forum/DIT with Little & Often and 3-day Dismissal|DIT with Little & Often and 3-day Dismissal]]
+  - Created: *2013-11-18 12:59* by Melanie Wilson
+  - Last Activity: *2013-11-23 7:00*
+  - Replies: 10
+- [[General Forum/Standardized work, kanban and AF|Standardized work, kanban and AF]]
+  - Created: *2011-09-5 17:52* by Alan Baljeu
+  - Last Activity: *2013-11-23 23:04*
+  - Replies: 8
+- [[General Forum/Kaizen|Kaizen]]
+  - Created: *2013-11-23 22:48* by Seraphim
+  - Last Activity: *2013-11-23 22:48*
+  - Replies: 0
+- [[General Forum/AF4 UTMS vs AF4 UTMSI vs AF Jefferson Nickel (Unfinished Rewritten, Dotted) vs SF Jefferson Nickel (Column 2 Urgent Only) vs FV Jefferson Nickel|AF4 "UTMS" vs AF4 "UTMSI" vs AF "Jefferson Nickel" (Unfinished: Rewritten, Dotted) vs SF "Jefferson Nickel" (Column 2: Urgent Only) vs FV "Jefferson Nickel"]]
+  - Created: *2013-11-23 1:04* by Michael B.
+  - Last Activity: *2013-11-23 1:04*
+  - Replies: 0
+- [[General Forum/What is Your Personality Type|What is Your Personality Type?]]
+  - Created: *2013-11-3 19:05* by Michael B.
+  - Last Activity: *2013-11-18 18:29*
+  - Replies: 16
+- [[General Forum/How to test a time management sytem|How to test a time management sytem?]]
+  - Created: *2013-11-1 11:47* by Leon
+  - Last Activity: *2013-11-15 0:02*
+  - Replies: 44
+- [[General Forum/Mark, please add Twitter link to top menu!|Mark, please add Twitter link to top menu!]]
+  - Created: *2009-02-13 5:52* by Joel
+  - Last Activity: *2013-11-9 16:27*
+  - Replies: 3
+- [[General Forum/Dreams and Details|Dreams and Details]]
+  - Created: *2011-06-6 16:28* by Seraphim
+  - Last Activity: *2013-11-8 17:41*
+  - Replies: 5
+- [[General Forum/Has Anyone Heard of this Productiviy System httpwww.missioncontrol.comindividuallevel.php|Has Anyone Heard of this Productiviy System: http://www.missioncontrol.com/individuallevel.php]]
+  - Created: *2013-11-7 21:11* by Mark T
+  - Last Activity: *2013-11-8 13:52*
+  - Replies: 1
+- [[General Forum/Willpower - excellent book|Willpower - excellent book]]
+  - Created: *2013-11-3 12:23* by Daneb
+  - Last Activity: *2013-11-4 22:08*
+  - Replies: 3
+- [[General Forum/The Role of Intuition or Standing Out|The Role of "Intuition" or "Standing Out"]]
+  - Created: *2010-03-7 8:42* by Norman U.
+  - Last Activity: *2013-11-4 19:05*
+  - Replies: 41
+- [[General Forum/New notebook useful for many systems|New notebook useful for many systems]]
+  - Created: *2013-10-30 0:53* by Melanie Wilson
+  - Last Activity: *2013-10-31 21:53*
+  - Replies: 4
+- [[General Forum/The Henry Miller system|The "Henry Miller" system]]
+  - Created: *2013-10-31 15:01* by michael
+  - Last Activity: *2013-10-31 21:51*
+  - Replies: 1
+- [[General Forum/Anthony Robbins' Rapid Planning Method Live Seminar|Anthony Robbins' Rapid Planning Method: Live Seminar]]
+  - Created: *2013-02-17 1:15* by Michael B.
+  - Last Activity: *2013-10-30 9:58*
+  - Replies: 53
+- [[General Forum/The One Push-Up Challenge|The One Push-Up Challenge]]
+  - Created: *2013-10-25 22:14* by Alan Baljeu
+  - Last Activity: *2013-10-30 21:12*
+  - Replies: 3
+- [[General Forum/From GTD to ADT (Avoiding Doing Things) DNM (Doing Nothing Much)|From GTD to ADT (Avoiding Doing Things)/ DNM (Doing Nothing Much)]]
+  - Created: *2013-10-25 13:15* by michael
+  - Last Activity: *2013-10-29 20:07*
+  - Replies: 6
+- [[General Forum/New Ebook to Be Published Monday!|New Ebook to Be Published Monday!]]
+  - Created: *2013-10-12 11:07* by Mark Forster
+  - Last Activity: *2013-10-29 17:06*
+  - Replies: 14
+- [[General Forum/DSAF = Dead Simple Auto Focus|DSAF = Dead Simple Auto Focus]]
+  - Created: *2012-12-23 16:14* by AndreasE
+  - Last Activity: *2013-10-27 16:49*
+  - Replies: 98
+- [[General Forum/Basic Elements of a Simple (but Extraordinary) TM System|Basic Elements of a Simple (but Extraordinary) TM System]]
+  - Created: *2012-01-14 13:19* by BKK
+  - Last Activity: *2013-10-17 19:00*
+  - Replies: 24
+- [[General Forum/Email flags considered harmful|Email flags considered harmful]]
+  - Created: *2013-10-9 20:42* by ubi
+  - Last Activity: *2013-10-16 2:24*
+  - Replies: 16
+- [[General Forum/On the Nature of Dabbling|On the Nature of Dabbling]]
+  - Created: *2013-10-4 14:21* by Cricket
+  - Last Activity: *2013-10-12 18:00*
+  - Replies: 2
+- [[General Forum/Musings on goals, success, satisfaction|Musings on goals, success, satisfaction]]
+  - Created: *2013-10-11 22:11* by michael
+  - Last Activity: *2013-10-11 22:11*
+  - Replies: 0
+- [[General Forum/Getting stuck in DIT|Getting stuck in DIT?]]
+  - Created: *2013-04-9 22:07* by Hail2U!
+  - Last Activity: *2013-10-11 17:30*
+  - Replies: 5
+- [[General Forum/Workaround for sorting by sender in Gmail|Workaround for sorting by sender in Gmail]]
+  - Created: *2013-10-11 14:43* by Deven
+  - Last Activity: *2013-10-11 14:43*
+  - Replies: 0
+- [[General Forum/Task Notation Just for Mark's Systems|Task Notation Just for Mark's Systems]]
+  - Created: *2013-10-10 18:54* by Miracle
+  - Last Activity: *2013-10-11 14:05*
+  - Replies: 1
+- [[General Forum/Paper Based Short Cut|Paper Based Short Cut]]
+  - Created: *2013-10-10 17:37* by Miracle
+  - Last Activity: *2013-10-10 17:37*
+  - Replies: 0
+- [[General Forum/If you were able to do everything you set out to do...|If you were able to do everything you set out to do...?]]
+  - Created: *2013-10-6 11:45* by Mark Forster
+  - Last Activity: *2013-10-10 10:09*
+  - Replies: 5
+- [[General Forum/Integrating DIT's core mechanism with project management|Integrating DIT's core mechanism with project management]]
+  - Created: *2013-07-16 21:23* by Christopher
+  - Last Activity: *2013-10-9 21:58*
+  - Replies: 3
+- [[General Forum/DIT, DWM, AF, FV, and so on - Chronology and Differences|DIT, DWM, AF, FV, and so on - Chronology and Differences]]
+  - Created: *2013-10-7 12:41* by Andreas
+  - Last Activity: *2013-10-8 22:00*
+  - Replies: 3
+- [[General Forum/FocusWhenever Lists|Focus/Whenever Lists]]
+  - Created: *2013-07-29 14:56* by Deven
+  - Last Activity: *2013-10-8 20:00*
+  - Replies: 113
+- [[General Forum/Idea Group Challenge|Idea: Group Challenge]]
+  - Created: *2013-10-7 16:22* by Cricket
+  - Last Activity: *2013-10-7 17:58*
+  - Replies: 1
+- [[General Forum/Poll Favorite Mark Forster system|Poll: Favorite Mark Forster system?]]
+  - Created: *2013-10-4 5:52* by Michael B.
+  - Last Activity: *2013-10-5 17:20*
+  - Replies: 8
+- [[General Forum/Autofocus Self-regulation versus Self-control|Autofocus: Self-regulation versus Self-control]]
+  - Created: *2009-01-5 16:13* by Rainer
+  - Last Activity: *2013-10-2 15:16*
+  - Replies: 11
+- [[General Forum/Procrastination!|Procrastination!]]
+  - Created: *2009-02-10 21:22* by Bill Baker
+  - Last Activity: *2013-09-29 20:34*
+  - Replies: 21
+- [[General Forum/First things first, and second things not at all (Peter Drucker)|"First things first, and second things not at all" (Peter Drucker)]]
+  - Created: *2013-08-17 1:45* by Seraphim
+  - Last Activity: *2013-09-26 20:49*
+  - Replies: 45
+- [[General Forum/Goals....and failures|Goals....and failures]]
+  - Created: *2013-09-20 21:25* by michael
+  - Last Activity: *2013-09-20 21:25*
+  - Replies: 0
+- [[General Forum/UTMSI vs FV|UTMSI vs FV]]
+  - Created: *2013-09-6 3:19* by Michael B.
+  - Last Activity: *2013-09-20 19:20*
+  - Replies: 4
+- [[General Forum/Accountability check-ins... anyone interested|Accountability check-ins... anyone interested?]]
+  - Created: *2013-09-18 15:00* by avrum
+  - Last Activity: *2013-09-18 21:51*
+  - Replies: 5
+- [[General Forum/Please Ignore Spam|Please Ignore Spam]]
+  - Created: *2013-09-18 12:16* by Mark Forster
+  - Last Activity: *2013-09-18 21:45*
+  - Replies: 2
+- [[General Forum/Cricket's Fall 2013 System - groups of projects on a weekly schedule.|Cricket's Fall 2013 System - groups of projects on a weekly schedule.]]
+  - Created: *2013-08-31 3:40* by Cricket
+  - Last Activity: *2013-09-17 21:52*
+  - Replies: 10
+- [[General Forum/I still haven't found a way to force myself to do high-resistance tasks|"I still haven't found a way to force myself to do high-resistance tasks"]]
+  - Created: *2013-09-6 21:49* by Seraphim
+  - Last Activity: *2013-09-15 23:23*
+  - Replies: 21
+- [[General Forum/First Hour of The Time of Your Life by Anthony Robbins|First Hour of "The Time of Your Life" by Anthony Robbins]]
+  - Created: *2013-08-29 10:15* by Michael B.
+  - Last Activity: *2013-09-12 3:37*
+  - Replies: 5
+- [[General Forum/Milestone Chart -- Updated to Include Long Term Planning|Milestone Chart -- Updated to Include Long Term Planning]]
+  - Created: *2013-09-6 18:09* by Cricket
+  - Last Activity: *2013-09-10 10:42*
+  - Replies: 5
+- [[General Forum/Feedback for Motivation|Feedback for Motivation]]
+  - Created: *2013-09-9 14:27* by Cricket
+  - Last Activity: *2013-09-9 20:09*
+  - Replies: 2
+- [[General Forum/UTMS(I) Refine Line tweak|UTMS(I) "Refine Line" tweak]]
+  - Created: *2013-09-8 13:54* by Katie
+  - Last Activity: *2013-09-9 13:35*
+  - Replies: 1
+- [[General Forum/Tao of Time (book)|Tao of Time (book)]]
+  - Created: *2011-11-12 6:22* by matthewS
+  - Last Activity: *2013-09-4 5:32*
+  - Replies: 5
+- [[General Forum/A way of running a personal project|A way of running a personal project]]
+  - Created: *2013-08-28 0:19* by Alan Baljeu
+  - Last Activity: *2013-09-4 11:59*
+  - Replies: 18
+- [[General Forum/Can a tool drive your productivity system|Can a tool drive your productivity system?]]
+  - Created: *2013-09-1 16:51* by avrum
+  - Last Activity: *2013-09-3 20:47*
+  - Replies: 6
+- [[General Forum/Courage rather than analysis|Courage rather than analysis]]
+  - Created: *2013-08-22 21:17* by Seraphim
+  - Last Activity: *2013-08-29 19:37*
+  - Replies: 14
+- [[General Forum/AF2ND Maximizing Little and Often|AF2ND: Maximizing "Little and Often"]]
+  - Created: *2012-08-1 3:25* by nuntym
+  - Last Activity: *2013-08-19 17:23*
+  - Replies: 63
+- [[General Forum/Productivity... it's all about your mother|Productivity... it's all about your mother]]
+  - Created: *2013-08-10 20:53* by avrum
+  - Last Activity: *2013-08-17 2:06*
+  - Replies: 43
+- [[General Forum/Make Lists. Not Too Much. Mostly Do.|"Make Lists. Not Too Much. Mostly Do."]]
+  - Created: *2013-08-13 20:32* by Austin
+  - Last Activity: *2013-08-13 22:41*
+  - Replies: 2
+- [[General Forum/The 4 things that stop me pursuing goals|The 4 things that stop me pursuing goals]]
+  - Created: *2013-08-12 21:25* by michael
+  - Last Activity: *2013-08-13 22:25*
+  - Replies: 2
+- [[General Forum/Did any body read Getting results for dummies|Did any body read Getting results for dummies]]
+  - Created: *2013-06-19 15:09* by Jupiter
+  - Last Activity: *2013-08-9 11:09*
+  - Replies: 5
+- [[General Forum/Ivy Lee Method|Ivy Lee Method]]
+  - Created: *2013-08-5 18:58* by avrum
+  - Last Activity: *2013-08-7 15:01*
+  - Replies: 4
+- [[General Forum/Poll Two words only. Which of Mark's systems are you using and paper or no|Poll: Two words only. Which of Mark's systems are you using and paper or no?]]
+  - Created: *2012-08-14 12:54* by Michael B.
+  - Last Activity: *2013-08-6 18:58*
+  - Replies: 26
+- [[General Forum/Related Discussion on Hacker News|Related Discussion on Hacker News]]
+  - Created: *2013-08-2 13:22* by Christopher
+  - Last Activity: *2013-08-5 0:44*
+  - Replies: 4
+- [[General Forum/A Multi-Level View|A Multi-Level View]]
+  - Created: *2013-07-15 20:56* by Alan Baljeu
+  - Last Activity: *2013-08-5 0:07*
+  - Replies: 5
+- [[General Forum/A(b)C method|A(b)C method]]
+  - Created: *2013-07-9 19:37* by Daneb
+  - Last Activity: *2013-07-24 16:47*
+  - Replies: 4
+- [[General Forum/Testing Learning As I Go's Method This Week|Testing Learning As I Go's Method This Week]]
+  - Created: *2013-07-13 1:22* by Melanie Wilson
+  - Last Activity: *2013-07-23 21:05*
+  - Replies: 10
+- [[General Forum/Note Taking Methods|Note Taking Methods]]
+  - Created: *2013-07-16 9:27* by Mark Forster
+  - Last Activity: *2013-07-19 9:58*
+  - Replies: 2
+- [[General Forum/The Best Ways to Get Started And Follow Through|The Best Ways to Get Started And Follow Through]]
+  - Created: *2013-07-17 15:54* by Hail2U!
+  - Last Activity: *2013-07-19 20:37*
+  - Replies: 8
+- [[General Forum/Ultimate TMS - how to get closed list sense of completion and overwhelm sensor|Ultimate TMS - how to get "closed list" sense of completion and overwhelm sensor]]
+  - Created: *2013-06-16 2:31* by Seraphim
+  - Last Activity: *2013-07-17 20:46*
+  - Replies: 29
+- [[General Forum/Poll What are your current top three tools to make things happen (No smartphones, computers, apps, digital files, mindbody-related, or services.)|Poll: What are your current top three tools to make things happen? (No smartphones, computers, apps, digital files, mind/body-related, or services.)]]
+  - Created: *2013-07-9 8:12* by Michael B.
+  - Last Activity: *2013-07-15 16:14*
+  - Replies: 17
+- [[General Forum/Big Rocks Last Planning|Big Rocks Last Planning]]
+  - Created: *2013-07-3 17:45* by Cricket
+  - Last Activity: *2013-07-5 22:52*
+  - Replies: 10
+- [[General Forum/Irony|Irony]]
+  - Created: *2013-07-5 17:17* by Cricket
+  - Last Activity: *2013-07-5 17:58*
+  - Replies: 1
+- [[General Forum/Notebook Question|Notebook Question]]
+  - Created: *2013-07-2 14:53* by Mike
+  - Last Activity: *2013-07-5 17:54*
+  - Replies: 8
+- [[General Forum/The SarcasticEvil To-Do List App (iPhone)|The Sarcastic/Evil To-Do List App (iPhone)]]
+  - Created: *2013-03-1 15:36* by avrum
+  - Last Activity: *2013-07-2 15:56*
+  - Replies: 12
+- [[General Forum/The Magic Box|The Magic Box]]
+  - Created: *2013-06-26 18:50* by michael
+  - Last Activity: *2013-06-26 18:50*
+  - Replies: 0
+- [[General Forum/The Impactful To Do List|The Impactful To Do List]]
+  - Created: *2013-06-22 14:38* by Michael B.
+  - Last Activity: *2013-06-23 3:24*
+  - Replies: 3
+- [[General Forum/Simple evening look-over - unexpected results for me|Simple evening look-over - unexpected results for me]]
+  - Created: *2013-05-21 19:24* by Daneb
+  - Last Activity: *2013-06-23 19:16*
+  - Replies: 11
+- [[General Forum/Will the Goal...|Will the Goal...]]
+  - Created: *2013-06-23 17:14* by Cricket
+  - Last Activity: *2013-06-23 17:14*
+  - Replies: 0
+- [[General Forum/The Avoidance List|The Avoidance List]]
+  - Created: *2013-06-9 13:01* by michael
+  - Last Activity: *2013-06-23 16:46*
+  - Replies: 30
+- [[General Forum/Single Text File|Single Text File]]
+  - Created: *2013-06-3 1:10* by Chris
+  - Last Activity: *2013-06-22 17:06*
+  - Replies: 63
+- [[General Forum/Rediscovering the magic|Rediscovering the magic]]
+  - Created: *2013-06-17 0:49* by Alan Baljeu
+  - Last Activity: *2013-06-21 18:21*
+  - Replies: 8
+- [[General Forum/Weekly  Daily Plan... suggestions|Weekly / Daily Plan... suggestions?]]
+  - Created: *2013-06-8 18:10* by Marco
+  - Last Activity: *2013-06-17 21:19*
+  - Replies: 30
+- [[General Forum/On the Nature of Notebook Bindings|On the Nature of Notebook Bindings]]
+  - Created: *2013-06-14 15:47* by Cricket
+  - Last Activity: *2013-06-14 22:52*
+  - Replies: 2
+- [[General Forum/Using Habits and Visual Cues|Using Habits and Visual Cues?]]
+  - Created: *2013-06-14 6:53* by nuntym
+  - Last Activity: *2013-06-14 15:58*
+  - Replies: 1
+- [[General Forum/SMEMA for me but not for thee|SMEMA for me but not for thee]]
+  - Created: *2013-03-7 14:05* by ubi
+  - Last Activity: *2013-06-13 8:31*
+  - Replies: 3
+- [[General Forum/My review of ASEMA|My review of ASEMA]]
+  - Created: *2013-06-7 23:24* by Melanie Wilson
+  - Last Activity: *2013-06-10 2:56*
+  - Replies: 4
+- [[General Forum/Productivity talk done beautifully|Productivity talk done beautifully]]
+  - Created: *2013-06-5 2:28* by avrum
+  - Last Activity: *2013-06-8 0:18*
+  - Replies: 17
+- [[General Forum/AF4R again|AF4R again]]
+  - Created: *2013-05-31 3:48* by Alan Baljeu
+  - Last Activity: *2013-06-7 22:06*
+  - Replies: 29
+- [[General Forum/ASEM system|ASEM system]]
+  - Created: *2013-06-6 16:12* by Frank
+  - Last Activity: *2013-06-7 1:03*
+  - Replies: 1
+- [[General Forum/Simple paper system inspired from MF sytems|Simple paper system inspired from MF sytems]]
+  - Created: *2013-06-7 11:05* by Jupiter
+  - Last Activity: *2013-06-7 11:05*
+  - Replies: 0
+- [[General Forum/Goals or values What would the person I want to be do now|Goals or values? What would the person I want to be do now?]]
+  - Created: *2013-05-19 12:01* by michael
+  - Last Activity: *2013-06-2 9:55*
+  - Replies: 17
+- [[General Forum/List Reduction Method -- Timed Groups|List Reduction Method -- Timed Groups]]
+  - Created: *2013-03-1 19:58* by Cricket
+  - Last Activity: *2013-05-30 16:39*
+  - Replies: 1
+- [[General Forum/Yesterbox|Yesterbox]]
+  - Created: *2013-05-27 13:19* by Michael B.
+  - Last Activity: *2013-05-29 20:10*
+  - Replies: 7
+- [[General Forum/Deailing with energy-draining tasks|Deailing with energy-draining tasks?]]
+  - Created: *2013-05-20 15:36* by Hail2U!
+  - Last Activity: *2013-05-27 19:57*
+  - Replies: 5
+- [[General Forum/HabitRPG|HabitRPG]]
+  - Created: *2013-05-7 9:31* by GMBW
+  - Last Activity: *2013-05-24 3:47*
+  - Replies: 7
+- [[General Forum/Easy paperwork culling|Easy paperwork culling]]
+  - Created: *2013-05-14 18:52* by Seraphim
+  - Last Activity: *2013-05-21 17:19*
+  - Replies: 7
+- [[General Forum/The Repeat Test and Personal Kanban|The Repeat Test and Personal Kanban]]
+  - Created: *2013-04-27 16:43* by Melanie Wilson
+  - Last Activity: *2013-05-14 17:56*
+  - Replies: 30
+- [[General Forum/Productive talk from an unlikely source|Productive talk from an unlikely source]]
+  - Created: *2013-05-13 16:03* by avrum
+  - Last Activity: *2013-05-13 16:03*
+  - Replies: 0
+- [[General Forum/Dynamic DIT (DIT + SMEMA)|Dynamic DIT (DIT + SMEMA)]]
+  - Created: *2013-04-21 22:07* by Hail2U!
+  - Last Activity: *2013-05-13 15:04*
+  - Replies: 2
+- [[General Forum/Goal Setting|Goal Setting]]
+  - Created: *2009-06-1 14:05* by Christine B
+  - Last Activity: *2013-05-8 9:20*
+  - Replies: 143
+- [[General Forum/Busy is the new Lazy|Busy is the new Lazy]]
+  - Created: *2013-04-30 18:16* by Alan Baljeu
+  - Last Activity: *2013-05-2 18:16*
+  - Replies: 4
+- [[General Forum/DIT question|DIT question]]
+  - Created: *2013-04-26 3:02* by brettypooh
+  - Last Activity: *2013-04-28 11:57*
+  - Replies: 2
+- [[General Forum/10 steps to total organization.|10 steps to total organization.]]
+  - Created: *2011-09-21 23:42* by Alan Baljeu
+  - Last Activity: *2013-04-23 17:14*
+  - Replies: 25
+- [[General Forum/Search function back!|Search function back!]]
+  - Created: *2013-04-13 20:03* by Caibre65
+  - Last Activity: *2013-04-15 4:21*
+  - Replies: 4
+- [[General Forum/Different TM systems for work and home|Different TM systems for work and home]]
+  - Created: *2013-04-7 20:59* by Daneb
+  - Last Activity: *2013-04-9 19:36*
+  - Replies: 1
+- [[General Forum/The Most Fun Method Ever!|The Most Fun Method Ever?!]]
+  - Created: *2013-03-31 20:17* by nuntym
+  - Last Activity: *2013-04-4 21:12*
+  - Replies: 5
+- [[General Forum/Overthinking Productivity and the Resistance Factor|Overthinking Productivity and the Resistance Factor]]
+  - Created: *2013-04-4 0:41* by Hail2U!
+  - Last Activity: *2013-04-4 18:59*
+  - Replies: 10
+- [[General Forum/My test of DIT|My test of DIT]]
+  - Created: *2013-03-31 0:43* by Melanie Wilson
+  - Last Activity: *2013-04-4 14:45*
+  - Replies: 34
+- [[General Forum/DIT and working on projects NOT daily|DIT and working on projects NOT daily]]
+  - Created: *2013-03-16 15:27* by Christopher
+  - Last Activity: *2013-03-23 0:33*
+  - Replies: 18
+- [[General Forum/What's really going on|What's really going on?]]
+  - Created: *2013-03-11 23:19* by Man of Kent
+  - Last Activity: *2013-03-18 16:47*
+  - Replies: 9
+- [[General Forum/The greatest advice I've ever had on self-management|The greatest advice I've ever had on self-management]]
+  - Created: *2013-01-31 19:02* by nuntym
+  - Last Activity: *2013-03-16 17:45*
+  - Replies: 16
+- [[General Forum/That's that... I'm a GTD Connect Member!|That's that... I'm a GTD Connect Member!]]
+  - Created: *2013-03-7 20:49* by avrum
+  - Last Activity: *2013-03-14 19:50*
+  - Replies: 8
+- [[General Forum/In praise of routines|In praise of routines]]
+  - Created: *2013-03-9 8:30* by Daneb
+  - Last Activity: *2013-03-12 10:38*
+  - Replies: 2
+- [[General Forum/What Would Branson Do|What Would Branson Do?]]
+  - Created: *2013-02-20 6:34* by Michael B.
+  - Last Activity: *2013-03-7 15:16*
+  - Replies: 4
+- [[General Forum/DIT+ Modification|DIT+ Modification]]
+  - Created: *2013-03-4 22:12* by Man of Kent
+  - Last Activity: *2013-03-6 12:28*
+  - Replies: 1
+- [[General Forum/Sounds all too Familiar, Sigh|Sounds all too Familiar, Sigh]]
+  - Created: *2013-03-4 14:22* by Cricket
+  - Last Activity: *2013-03-5 21:41*
+  - Replies: 2
+- [[General Forum/Finishing projects more quickly|Finishing projects more quickly]]
+  - Created: *2013-02-27 21:39* by Hail2U!
+  - Last Activity: *2013-03-2 2:29*
+  - Replies: 9
+- [[General Forum/M3 question - out of sight, out of mind|M3 question - "out of sight, out of mind"]]
+  - Created: *2013-02-26 19:45* by Seraphim
+  - Last Activity: *2013-03-2 15:54*
+  - Replies: 8
+- [[General Forum/M3 question - brain dump|M3 question - brain dump]]
+  - Created: *2013-02-26 20:03* by Seraphim
+  - Last Activity: *2013-02-28 16:26*
+  - Replies: 2
+- [[General Forum/Blended action list vs project action list|Blended action list vs project action list]]
+  - Created: *2013-02-18 19:51* by Navigare
+  - Last Activity: *2013-02-28 11:04*
+  - Replies: 13
+- [[General Forum/Time Management In An Urgency-Driven Environment|Time Management In An Urgency-Driven Environment]]
+  - Created: *2012-11-10 0:26* by MHW
+  - Last Activity: *2013-02-27 15:40*
+  - Replies: 47
+- [[General Forum/Delaying a Project|Delaying a Project]]
+  - Created: *2013-02-21 14:46* by Dave Deno
+  - Last Activity: *2013-02-23 0:20*
+  - Replies: 14
+- [[General Forum/3T (Revised)|3T (Revised)]]
+  - Created: *2013-02-22 3:56* by Michael B.
+  - Last Activity: *2013-02-22 13:11*
+  - Replies: 1
+- [[General Forum/DIT - going strong since July 1st (7 months)|DIT - going strong since July 1st (>7 months)]]
+  - Created: *2013-02-15 3:01* by Seraphim
+  - Last Activity: *2013-02-17 16:14*
+  - Replies: 3
+- [[General Forum/DWM - Alive and Kicking!|DWM - Alive and Kicking!]]
+  - Created: *2012-12-18 15:19* by avrum
+  - Last Activity: *2013-02-5 22:47*
+  - Replies: 6
+- [[General Forum/LCS daily work journal|LCS daily work journal]]
+  - Created: *2013-01-23 18:59* by ubi
+  - Last Activity: *2013-01-24 15:16*
+  - Replies: 1
+- [[General Forum/Avoid Public Commitments|Avoid Public Commitments]]
+  - Created: *2013-01-16 14:27* by moises
+  - Last Activity: *2013-01-18 2:30*
+  - Replies: 2
+- [[General Forum/Taste-of-the-day and Trickle List|Taste-of-the-day and Trickle List]]
+  - Created: *2013-01-16 22:35* by Daneb
+  - Last Activity: *2013-01-17 18:27*
+  - Replies: 1
+- [[General Forum/Reddit on living with ADHD|Reddit on living with ADHD]]
+  - Created: *2013-01-15 14:38* by Alan Baljeu
+  - Last Activity: *2013-01-16 17:40*
+  - Replies: 3
+- [[General Forum/POSCER Using the POSEC Method the AF Way|POSCER: Using the POSEC Method the AF Way]]
+  - Created: *2012-12-29 21:51* by nuntym
+  - Last Activity: *2013-01-1 19:20*
+  - Replies: 10
+- [[General Forum/FV New Book|FV New Book]]
+  - Created: *2012-12-20 7:49* by Anthony B.
+  - Last Activity: *2012-12-31 17:23*
+  - Replies: 7
+- [[General Forum/New year, new dreams|New year, new dreams]]
+  - Created: *2012-12-30 19:21* by michael
+  - Last Activity: *2012-12-30 19:21*
+  - Replies: 0
+- [[General Forum/DIT - Finally purchased!|DIT - Finally purchased!]]
+  - Created: *2012-11-2 19:38* by avrum
+  - Last Activity: *2012-12-21 9:20*
+  - Replies: 26
+- [[General Forum/One great tip which works with mainly all systems|One great tip which works with mainly all systems]]
+  - Created: *2012-12-21 18:11* by Jupiter
+  - Last Activity: *2012-12-21 20:49*
+  - Replies: 1
+- [[General Forum/What app do you use|What app do you use?]]
+  - Created: *2012-11-30 18:22* by Richard
+  - Last Activity: *2012-12-19 18:48*
+  - Replies: 10
+- [[General Forum/And never forget to read Get everything done!|And never forget to read "Get everything done"!]]
+  - Created: *2012-12-10 14:18* by Daneb
+  - Last Activity: *2012-12-12 17:17*
+  - Replies: 3
+- [[General Forum/Curating a Mark Forster book that doesn't exist...|Curating a Mark Forster book that doesn't exist...]]
+  - Created: *2012-11-23 2:04* by avrum
+  - Last Activity: *2012-12-11 8:08*
+  - Replies: 3
+- [[General Forum/New AF1 power-up -- AF-PBY|New AF1 power-up -- AF-PBY]]
+  - Created: *2012-08-25 13:12* by Wooba
+  - Last Activity: *2012-12-8 20:16*
+  - Replies: 14
+- [[General Forum/Entering the Same Project or Task Many Times|Entering the Same Project or Task Many Times]]
+  - Created: *2012-11-28 15:04* by Cricket
+  - Last Activity: *2012-12-4 23:25*
+  - Replies: 6
+- [[General Forum/Very Interesting and Unconventional To-Do List Method|Very Interesting and Unconventional To-Do List Method]]
+  - Created: *2012-10-18 12:41* by Theo
+  - Last Activity: *2012-12-4 13:54*
+  - Replies: 6
+- [[General Forum/Great tip for journaling - infinite diary|Great tip for journaling - infinite diary]]
+  - Created: *2012-11-22 8:52* by Daneb
+  - Last Activity: *2012-12-4 13:48*
+  - Replies: 4
+- [[General Forum/More Forster Props...|More Forster Props...]]
+  - Created: *2012-12-3 19:28* by avrum
+  - Last Activity: *2012-12-3 19:28*
+  - Replies: 0
+- [[General Forum/Question Working from list (any of Mark's systems)|Question: Working from list (any of Mark's systems)]]
+  - Created: *2012-11-21 18:43* by avrum
+  - Last Activity: *2012-11-26 21:44*
+  - Replies: 4
+- [[General Forum/When S happens, I will R|When S happens, I will R]]
+  - Created: *2012-11-13 19:05* by moises
+  - Last Activity: *2012-11-16 8:12*
+  - Replies: 1
+- [[General Forum/Pre-defining task outcomes clearly|Pre-defining task outcomes clearly]]
+  - Created: *2012-10-28 3:25* by HansBKK
+  - Last Activity: *2012-11-13 4:01*
+  - Replies: 17
+- [[General Forum/Hurricane Sandy|Hurricane Sandy]]
+  - Created: *2012-10-30 15:55* by Mark Forster
+  - Last Activity: *2012-11-9 10:09*
+  - Replies: 1
+- [[General Forum/Are you a real man if you don't follow a system|Are you a real man if you don't follow a system?]]
+  - Created: *2012-11-4 18:46* by Seraphim
+  - Last Activity: *2012-11-7 21:24*
+  - Replies: 7
+- [[General Forum/Cheering Squad|Cheering Squad]]
+  - Created: *2012-10-26 16:52* by Cricket
+  - Last Activity: *2012-11-5 15:11*
+  - Replies: 6
+- [[General Forum/Will DIT likely work for me|Will DIT likely work for me?]]
+  - Created: *2012-10-26 22:09* by Phil H
+  - Last Activity: *2012-11-4 19:21*
+  - Replies: 8
+- [[General Forum/zombies metaphor for modern overwhelming to-do lists|zombies: metaphor for modern overwhelming to-do lists?]]
+  - Created: *2012-10-30 14:51* by Scott Moehring
+  - Last Activity: *2012-10-31 17:55*
+  - Replies: 4
+- [[General Forum/short article on making lists, project structure, MythBusters|short article on making lists, project structure, MythBusters]]
+  - Created: *2012-10-10 18:56* by matthewS
+  - Last Activity: *2012-10-30 6:14*
+  - Replies: 5
+- [[General Forum/Rewards are Crucial to Changing the Brain|Rewards are Crucial to Changing the Brain]]
+  - Created: *2012-10-26 18:09* by Cricket
+  - Last Activity: *2012-10-26 18:09*
+  - Replies: 0
+- [[General Forum/What Went Better Today|What Went Better Today]]
+  - Created: *2012-10-25 21:38* by moises
+  - Last Activity: *2012-10-26 16:38*
+  - Replies: 1
+- [[General Forum/Hitchhiker's Guide Getting Everything Done|Hitchhiker's Guide Getting Everything Done]]
+  - Created: *2012-10-19 13:27* by Stratos Laspas
+  - Last Activity: *2012-10-20 11:05*
+  - Replies: 5
+- [[General Forum/Touch All Tasks Today (TATT)|Touch All Tasks Today (TATT)]]
+  - Created: *2012-07-31 23:22* by ubi
+  - Last Activity: *2012-10-20 0:41*
+  - Replies: 7
+- [[General Forum/Back at it|Back at it]]
+  - Created: *2012-10-18 22:51* by Alan Baljeu
+  - Last Activity: *2012-10-18 22:51*
+  - Replies: 0
+- [[General Forum/PlanForecast tomorrow's activity vs actual activity|Plan/Forecast tomorrow's activity vs actual activity]]
+  - Created: *2012-10-18 1:51* by avrum
+  - Last Activity: *2012-10-18 15:25*
+  - Replies: 3
+- [[General Forum/List of Projects, chart by month|List of Projects, chart by month]]
+  - Created: *2012-08-27 20:59* by Cricket
+  - Last Activity: *2012-10-17 1:26*
+  - Replies: 17
+- [[General Forum/If you're in a funk...|If you're in a funk...]]
+  - Created: *2012-09-17 2:12* by nuntym
+  - Last Activity: *2012-10-16 16:40*
+  - Replies: 24
+- [[General Forum/Messing with the flow of time|Messing with the flow of time]]
+  - Created: *2012-10-7 13:56* by michael
+  - Last Activity: *2012-10-9 1:17*
+  - Replies: 1
+- [[General Forum/Are there any other parents of young babies here|Are there any other parents of young babies here]]
+  - Created: *2012-08-24 9:10* by Josie S
+  - Last Activity: *2012-10-8 13:42*
+  - Replies: 6
+- [[General Forum/Flexagon productivity|Flexagon productivity]]
+  - Created: *2012-10-7 18:04* by Chris
+  - Last Activity: *2012-10-7 18:04*
+  - Replies: 0
+- [[General Forum/Doing and Being|Doing and Being]]
+  - Created: *2012-10-7 17:00* by michael
+  - Last Activity: *2012-10-7 17:00*
+  - Replies: 0
+- [[General Forum/Little and Often|Little and Often]]
+  - Created: *2012-09-19 17:29* by moises
+  - Last Activity: *2012-09-27 14:18*
+  - Replies: 11
+- [[General Forum/Mark's URL and loss of traffic|Mark's URL and loss of traffic]]
+  - Created: *2012-09-6 15:24* by avrum
+  - Last Activity: *2012-09-15 2:58*
+  - Replies: 10
+- [[General Forum/Why does productivity get so much more attention than Dreams|Why does "productivity" get so much more attention than "Dreams"?]]
+  - Created: *2012-08-23 11:49* by michael
+  - Last Activity: *2012-09-14 14:26*
+  - Replies: 22
+- [[General Forum/Looks familar|Looks familar]]
+  - Created: *2012-08-28 18:51* by David C
+  - Last Activity: *2012-09-4 22:51*
+  - Replies: 1
+- [[General Forum/Getting started, not getting distracted by details|Getting started, not getting distracted by details]]
+  - Created: *2012-08-27 17:22* by Triton
+  - Last Activity: *2012-08-28 14:11*
+  - Replies: 4
+- [[General Forum/iphone app procrastinator|iphone app: procrastinator]]
+  - Created: *2012-08-22 13:58* by michael
+  - Last Activity: *2012-08-23 21:05*
+  - Replies: 2
+- [[General Forum/This month's experiment, AF plus intermediate deadlines|This month's experiment, AF plus intermediate deadlines]]
+  - Created: *2012-08-11 18:19* by Cricket
+  - Last Activity: *2012-08-21 15:33*
+  - Replies: 9
+- [[General Forum/What you are using if you abandoned Mark's methods|What you are using if you abandoned Mark's methods]]
+  - Created: *2012-08-6 21:27* by Seraphim
+  - Last Activity: *2012-08-20 19:43*
+  - Replies: 25
+- [[General Forum/Simplest system to improve time usage|Simplest system to improve time usage]]
+  - Created: *2012-08-10 5:17* by Alan Baljeu
+  - Last Activity: *2012-08-20 16:34*
+  - Replies: 15
+- [[General Forum/Will-Do and Could-Do|Will-Do and Could-Do]]
+  - Created: *2012-08-17 19:56* by Seraphim
+  - Last Activity: *2012-08-19 22:05*
+  - Replies: 5
+- [[General Forum/Using a Hipster PDA as an Autofocus notebook|Using a Hipster PDA as an Autofocus notebook]]
+  - Created: *2009-03-1 4:02* by Jonathan H
+  - Last Activity: *2012-08-13 21:02*
+  - Replies: 21
+- [[General Forum/DIT and tasks that need percolation|DIT and tasks that need percolation]]
+  - Created: *2012-08-10 23:00* by Seraphim
+  - Last Activity: *2012-08-13 18:31*
+  - Replies: 3
+- [[General Forum/Is Mark MIA|Is Mark MIA?]]
+  - Created: *2012-06-30 9:40* by Nico McDonald
+  - Last Activity: *2012-08-12 7:16*
+  - Replies: 8
+- [[General Forum/High Value Days and Marginal Gains|High Value Days and Marginal Gains]]
+  - Created: *2012-08-10 16:21* by michael
+  - Last Activity: *2012-08-10 19:43*
+  - Replies: 3
+- [[General Forum/combining SAF and AF4R|combining SAF and AF4R]]
+  - Created: *2010-12-7 18:44* by Seraphim
+  - Last Activity: *2012-08-8 18:33*
+  - Replies: 10
+- [[General Forum/Faith in what stands out in AF1|Faith in "what stands out" in AF1]]
+  - Created: *2012-08-5 11:03* by michael
+  - Last Activity: *2012-08-8 18:29*
+  - Replies: 1
+- [[General Forum/Do what I did yesterday|Do what I did yesterday]]
+  - Created: *2012-07-11 15:32* by Alan Baljeu
+  - Last Activity: *2012-08-1 16:53*
+  - Replies: 13
+- [[General Forum/Holiday Reading Suggestions|Holiday Reading Suggestions]]
+  - Created: *2012-07-18 16:49* by Daneb
+  - Last Activity: *2012-07-31 19:24*
+  - Replies: 8
+- [[General Forum/My Productivity App Idea|My Productivity App Idea]]
+  - Created: *2012-07-28 18:58* by Richard Parsons
+  - Last Activity: *2012-07-28 18:58*
+  - Replies: 0
+- [[General Forum/Procrastination contemplation|Procrastination contemplation]]
+  - Created: *2012-05-14 17:27* by michael
+  - Last Activity: *2012-07-21 21:01*
+  - Replies: 20
+- [[General Forum/Stephen Covey RIP|Stephen Covey RIP]]
+  - Created: *2012-07-16 20:03* by avrum
+  - Last Activity: *2012-07-19 16:00*
+  - Replies: 2
+- [[General Forum/Af is best for not doing|Af is best for not doing?]]
+  - Created: *2012-07-15 15:29* by michael
+  - Last Activity: *2012-07-17 5:28*
+  - Replies: 2
+- [[General Forum/A checklist for creating a holiday mood|A checklist for creating a holiday mood]]
+  - Created: *2012-07-12 11:42* by michael
+  - Last Activity: *2012-07-12 18:17*
+  - Replies: 1
+- [[General Forum/Behave as if you are NOT a procrastinator|Behave "as if" you are NOT a procrastinator?]]
+  - Created: *2012-07-10 20:33* by michael
+  - Last Activity: *2012-07-12 16:05*
+  - Replies: 4
+- [[General Forum/Mindbloom- Goals and Actions|Mindbloom- Goals and Actions]]
+  - Created: *2012-07-10 16:10* by GMBW
+  - Last Activity: *2012-07-12 13:56*
+  - Replies: 3
+- [[General Forum/Google is changing -- discontinuing iGoogle next year.|Google is changing -- discontinuing iGoogle next year.]]
+  - Created: *2012-07-9 18:40* by Cricket
+  - Last Activity: *2012-07-9 18:40*
+  - Replies: 0
+- [[General Forum/refreshing those lists using doodling|refreshing those lists using doodling]]
+  - Created: *2012-07-8 11:40* by michael
+  - Last Activity: *2012-07-8 11:40*
+  - Replies: 0
+- [[General Forum/Instant Brightness Changer for iOS Devices|Instant Brightness Changer for iOS Devices]]
+  - Created: *2012-07-5 20:49* by Michael B.
+  - Last Activity: *2012-07-6 22:03*
+  - Replies: 1
+- [[General Forum/What if DWM wed GTD|What if DWM wed GTD?]]
+  - Created: *2012-05-29 1:39* by avrum
+  - Last Activity: *2012-06-15 7:43*
+  - Replies: 4
+- [[General Forum/One Note help|One Note help]]
+  - Created: *2012-06-8 20:51* by vegheadjones
+  - Last Activity: *2012-06-15 20:30*
+  - Replies: 12
+- [[General Forum/Dilbert on time management|Dilbert on time management]]
+  - Created: *2012-05-31 23:03* by David C
+  - Last Activity: *2012-06-5 0:23*
+  - Replies: 1
+- [[General Forum/DWM + Levenger Circa Brilliant!|DWM + Levenger Circa: Brilliant!]]
+  - Created: *2012-06-3 13:10* by avrum
+  - Last Activity: *2012-06-3 13:10*
+  - Replies: 0
+- [[General Forum/Projects - Dealing with tasks that cannot be completed in one sitting|Projects - Dealing with tasks that cannot be completed in one sitting]]
+  - Created: *2012-05-26 11:00* by TAB
+  - Last Activity: *2012-05-27 16:11*
+  - Replies: 3
+- [[General Forum/Testing a new system or a tweak|Testing a new system or a tweak]]
+  - Created: *2012-05-20 11:46* by Jens
+  - Last Activity: *2012-05-23 2:11*
+  - Replies: 4
+- [[General Forum/The Future of the Newsletter|The Future of the Newsletter]]
+  - Created: *2008-01-7 12:55* by Mark Forster
+  - Last Activity: *2012-05-22 3:57*
+  - Replies: 139
+- [[General Forum/Help with system|Help with system]]
+  - Created: *2011-12-30 22:29* by brettypooh
+  - Last Activity: *2012-05-22 2:56*
+  - Replies: 15
+- [[General Forum/Paper versus electronic|Paper versus electronic]]
+  - Created: *2012-05-7 20:30* by David C
+  - Last Activity: *2012-05-21 2:10*
+  - Replies: 5
+- [[General Forum/Death Anxiety & Productivity|Death Anxiety & Productivity]]
+  - Created: *2011-11-26 16:06* by avrum
+  - Last Activity: *2012-05-21 19:00*
+  - Replies: 11
+- [[General Forum/TMProcrastination and Taking Phone calls|TM/Procrastination and Taking Phone calls]]
+  - Created: *2012-05-19 16:14* by mary
+  - Last Activity: *2012-05-20 2:49*
+  - Replies: 3
+- [[General Forum/Kanban again  Trello|Kanban again / Trello]]
+  - Created: *2012-05-10 9:32* by Alison Reeves
+  - Last Activity: *2012-05-12 21:07*
+  - Replies: 6
+- [[General Forum/Do It Tomorrow Windows Application|Do It Tomorrow Windows Application]]
+  - Created: *2010-12-3 16:44* by Thomas
+  - Last Activity: *2012-05-8 14:19*
+  - Replies: 6
+- [[General Forum/E-mail Frequency|E-mail Frequency]]
+  - Created: *2012-05-3 3:18* by zeloc
+  - Last Activity: *2012-05-7 14:16*
+  - Replies: 10
+- [[General Forum/Best practice for meetings|Best practice for meetings]]
+  - Created: *2012-04-29 17:15* by Seraphim
+  - Last Activity: *2012-05-5 6:22*
+  - Replies: 10
+- [[General Forum/Another Habit-Tracking  Helping  Rewarding Program -- DailyFeats.com|Another Habit-Tracking / Helping / Rewarding Program -- DailyFeats.com]]
+  - Created: *2012-05-3 13:20* by Cricket
+  - Last Activity: *2012-05-3 13:20*
+  - Replies: 0
+- [[General Forum/Without (insert tooltechnique) I won't get it done (Personal examples)|Without (insert tool/technique) I won't get it done (Personal examples)]]
+  - Created: *2012-04-18 15:25* by avrum
+  - Last Activity: *2012-05-2 21:48*
+  - Replies: 19
+- [[General Forum/Why is there a contour map at the top of this page|Why is there a contour map at the top of this page?]]
+  - Created: *2012-04-23 4:33* by sabre23t
+  - Last Activity: *2012-04-26 17:06*
+  - Replies: 8
+- [[General Forum/Chop wood, carry water|Chop wood, carry water]]
+  - Created: *2012-04-25 22:27* by michael
+  - Last Activity: *2012-04-25 22:27*
+  - Replies: 0
+- [[General Forum/Your Brain at Work|Your Brain at Work]]
+  - Created: *2011-11-13 18:46* by therevisionguy
+  - Last Activity: *2012-04-22 20:03*
+  - Replies: 22
+- [[General Forum/AF4 Without Dismissal|AF4 Without Dismissal]]
+  - Created: *2012-04-19 19:36* by nuntym
+  - Last Activity: *2012-04-19 19:36*
+  - Replies: 0
+- [[General Forum/Interview with Evernote CEO|Interview with Evernote CEO]]
+  - Created: *2012-04-13 2:25* by Seraphim
+  - Last Activity: *2012-04-16 22:00*
+  - Replies: 2
+- [[General Forum/Happy Easter!|Happy Easter!]]
+  - Created: *2012-04-8 19:12* by Christian G.
+  - Last Activity: *2012-04-13 2:20*
+  - Replies: 1
+- [[General Forum/Something to think about|Something to think about]]
+  - Created: *2012-04-11 4:45* by nuntym
+  - Last Activity: *2012-04-11 18:21*
+  - Replies: 2
+- [[General Forum/Testing notification of follow-up comments|Testing notification of follow-up comments]]
+  - Created: *2012-04-5 10:33* by Mark Forster (unregistered)
+  - Last Activity: *2012-04-9 7:05*
+  - Replies: 8
+- [[General Forum/Off on My Travels Again|Off on My Travels Again]]
+  - Created: *2012-04-7 3:27* by Mark Forster
+  - Last Activity: *2012-04-7 3:27*
+  - Replies: 0
+- [[General Forum/Forum requestquibble|Forum request/quibble]]
+  - Created: *2012-04-4 20:11* by Sarah
+  - Last Activity: *2012-04-6 13:06*
+  - Replies: 7
+- [[General Forum/90 minutes of focus|90 minutes of focus]]
+  - Created: *2012-03-1 19:35* by Alan Baljeu
+  - Last Activity: *2012-04-6 0:39*
+  - Replies: 10
+- [[General Forum/Crossing off items without getting to the list|Crossing off items without getting to the list]]
+  - Created: *2012-04-4 17:17* by ckuettner
+  - Last Activity: *2012-04-4 19:53*
+  - Replies: 2
+- [[General Forum/Wunderlist - an electronic list manager|Wunderlist - an electronic list manager]]
+  - Created: *2012-02-1 12:35* by Alison Reeves
+  - Last Activity: *2012-04-4 12:38*
+  - Replies: 14
+- [[General Forum/Is this where personal development might lead us|Is this where personal development might lead us?]]
+  - Created: *2012-04-3 22:18* by Navigare
+  - Last Activity: *2012-04-4 10:14*
+  - Replies: 3
+- [[General Forum/When Office Technology Overwhelms, Get Organized - David Allen's NYT article|When Office Technology Overwhelms, Get Organized - David Allen's NYT article]]
+  - Created: *2012-03-19 16:07* by Bay Fox
+  - Last Activity: *2012-03-20 5:19*
+  - Replies: 2
+- [[General Forum/[off-topic] Forum Email Problems|[off-topic] Forum Email Problems]]
+  - Created: *2012-03-15 20:33* by Erik Westra
+  - Last Activity: *2012-03-20 23:37*
+  - Replies: 5
+- [[General Forum/An RSS feed for AF Forum comments|An RSS feed for AF Forum comments ?]]
+  - Created: *2009-01-23 8:56* by Jacques Turbé
+  - Last Activity: *2012-03-20 14:38*
+  - Replies: 7
+- [[General Forum/Focus Me (Distraction Blocking Productivity Software)|Focus Me (Distraction Blocking Productivity Software)]]
+  - Created: *2012-03-20 0:47* by FocusMe
+  - Last Activity: *2012-03-20 0:47*
+  - Replies: 0
+- [[General Forum/Andreas Hofmann's helper script|Andreas Hofmann's helper script]]
+  - Created: *2011-12-9 15:50* by jFenter
+  - Last Activity: *2012-03-19 22:17*
+  - Replies: 39
+- [[General Forum/Lost colour coding|Lost colour coding]]
+  - Created: *2012-03-16 7:34* by Will
+  - Last Activity: *2012-03-18 23:04*
+  - Replies: 4
+- [[General Forum/Loose leaf vs bound notebook for lists|Loose leaf vs bound notebook for lists]]
+  - Created: *2011-02-3 9:16* by Alison Reeves
+  - Last Activity: *2012-03-18 21:10*
+  - Replies: 97
+- [[General Forum/Suggestions Electronic Task Manager that can change date completed|Suggestions: Electronic Task Manager that can change date completed]]
+  - Created: *2012-03-7 20:28* by Cricket
+  - Last Activity: *2012-03-14 12:32*
+  - Replies: 13
+- [[General Forum/Keeping the list short|Keeping the list short]]
+  - Created: *2012-03-7 23:56* by ubi
+  - Last Activity: *2012-03-10 14:26*
+  - Replies: 10
+- [[General Forum/Colley's Cascade for prioritizing by urgency|Colley's Cascade for prioritizing by urgency]]
+  - Created: *2012-02-28 4:03* by Bernie
+  - Last Activity: *2012-03-7 20:53*
+  - Replies: 16
+- [[General Forum/Head and heart Colley and the heart|Head and heart: Colley and the heart]]
+  - Created: *2012-03-4 18:37* by michael
+  - Last Activity: *2012-03-7 10:39*
+  - Replies: 7
+- [[General Forum/More Mindmapping Questions|More Mindmapping Questions]]
+  - Created: *2012-03-5 19:14* by TK
+  - Last Activity: *2012-03-6 23:36*
+  - Replies: 7
+- [[General Forum/Committments, Colley's rule and work-life balance|Committments, Colley's rule and work-life balance]]
+  - Created: *2012-02-28 16:36* by michael
+  - Last Activity: *2012-03-3 3:28*
+  - Replies: 8
+- [[General Forum/Should I Start It Now --- A Time Management System to Exercise One's WIll|"Should I Start It Now?" --- A Time Management System to Exercise One's WIll]]
+  - Created: *2012-02-26 7:58* by nuntym
+  - Last Activity: *2012-03-1 13:27*
+  - Replies: 12
+- [[General Forum/Include only commitments|Include only commitments]]
+  - Created: *2012-02-28 14:15* by Alan Baljeu
+  - Last Activity: *2012-02-28 16:23*
+  - Replies: 2
+- [[General Forum/My current system - How AF works pretty well|My current system - How AF works pretty well]]
+  - Created: *2012-02-15 10:02* by FocusGuy.
+  - Last Activity: *2012-02-27 4:43*
+  - Replies: 11
+- [[General Forum/Seraphim's project pages|Seraphim's project pages]]
+  - Created: *2012-02-17 2:37* by Alan Baljeu
+  - Last Activity: *2012-02-21 3:11*
+  - Replies: 2
+- [[General Forum/Clues to FV workings|Clues to FV workings]]
+  - Created: *2012-02-19 4:10* by Seraphim
+  - Last Activity: *2012-02-20 2:17*
+  - Replies: 3
+- [[General Forum/Small changes huge difference|Small changes huge difference]]
+  - Created: *2012-02-17 2:59* by Alan Baljeu
+  - Last Activity: *2012-02-18 15:26*
+  - Replies: 4
+- [[General Forum/SuperFocus for procrastinators|SuperFocus for procrastinators]]
+  - Created: *2012-02-15 13:52* by Hans V
+  - Last Activity: *2012-02-16 10:09*
+  - Replies: 4
+- [[General Forum/What is your favourite notebook for AF or SF|What is your favourite notebook for AF or SF?]]
+  - Created: *2012-01-30 20:51* by Alison Reeves
+  - Last Activity: *2012-02-15 17:25*
+  - Replies: 17
+- [[General Forum/4D+CL System|4D+CL System]]
+  - Created: *2012-02-11 23:36* by ubi
+  - Last Activity: *2012-02-14 19:43*
+  - Replies: 9
+- [[General Forum/Delegation|Delegation]]
+  - Created: *2012-02-12 3:08* by Alan Baljeu
+  - Last Activity: *2012-02-13 23:50*
+  - Replies: 3
+- [[General Forum/Block Time Wasting Websites or Programs|Block Time Wasting Websites or Programs]]
+  - Created: *2012-02-6 11:44* by FocusMe
+  - Last Activity: *2012-02-13 20:55*
+  - Replies: 1
+- [[General Forum/The result of evolution on My System DWM2 w minor tweak|The result of evolution on My System: DWM2 w/ minor tweak]]
+  - Created: *2011-12-16 3:23* by nuntym
+  - Last Activity: *2012-02-11 22:36*
+  - Replies: 6
+- [[General Forum/Do you keep work and home separate|Do you keep work and home separate?]]
+  - Created: *2012-01-31 15:07* by Alison Reeves
+  - Last Activity: *2012-02-10 16:08*
+  - Replies: 23
+- [[General Forum/Checklists  Procedures|Checklists / Procedures]]
+  - Created: *2012-02-1 12:46* by Alison Reeves
+  - Last Activity: *2012-02-10 13:08*
+  - Replies: 18
+- [[General Forum/plus ça change, plus c'est la même chose|plus ça change, plus c'est la même chose]]
+  - Created: *2012-02-8 15:26* by Alan Baljeu
+  - Last Activity: *2012-02-8 18:21*
+  - Replies: 1
+- [[General Forum/Doing, and Stilling - the Tao of time management|Doing, and "Stilling" - the Tao of time management]]
+  - Created: *2012-02-2 22:07* by michael
+  - Last Activity: *2012-02-8 15:19*
+  - Replies: 24
+- [[General Forum/DWMAF4R Hybrid|DWM/AF4R Hybrid]]
+  - Created: *2011-10-28 3:58* by Ryan Freckleton
+  - Last Activity: *2012-02-7 15:34*
+  - Replies: 4
+- [[General Forum/New styling|New styling]]
+  - Created: *2012-01-17 16:42* by Alan Baljeu
+  - Last Activity: *2012-02-6 12:50*
+  - Replies: 16
+- [[General Forum/Work too fast-pacedfor AF|Work too fast-pacedfor AF]]
+  - Created: *2012-01-31 11:24* by Donald
+  - Last Activity: *2012-02-3 12:49*
+  - Replies: 6
+- [[General Forum/Scheduling time to feel balanced and centered|Scheduling time to feel balanced and centered]]
+  - Created: *2012-01-31 17:53* by michael
+  - Last Activity: *2012-02-2 16:55*
+  - Replies: 2
+- [[General Forum/Prime and Ripe|Prime and Ripe]]
+  - Created: *2012-01-30 4:54* by ubi
+  - Last Activity: *2012-01-31 22:58*
+  - Replies: 12
+- [[General Forum/Tag Cloud for task readiness|Tag Cloud for task readiness]]
+  - Created: *2012-01-31 18:04* by Seraphim
+  - Last Activity: *2012-01-31 21:53*
+  - Replies: 3
+- [[General Forum/Testing a Simplified AF|Testing a Simplified AF]]
+  - Created: *2012-01-9 17:46* by Gerry
+  - Last Activity: *2012-01-31 10:25*
+  - Replies: 23
+- [[General Forum/What really works with AF and SF|What really works with AF and SF]]
+  - Created: *2012-01-30 17:00* by FocusGuy.
+  - Last Activity: *2012-01-30 17:00*
+  - Replies: 0
+- [[General Forum/The current fad...|The current fad...]]
+  - Created: *2012-01-26 15:46* by jFenter
+  - Last Activity: *2012-01-27 2:23*
+  - Replies: 6
+- [[General Forum/Simple Electronic AF1 Implementation|Simple Electronic AF1 Implementation]]
+  - Created: *2012-01-16 18:12* by JeffVC
+  - Last Activity: *2012-01-27 23:27*
+  - Replies: 8
+- [[General Forum/Above GTD - interesting inspiration|Above GTD - interesting inspiration]]
+  - Created: *2012-01-23 12:09* by Daneb
+  - Last Activity: *2012-01-27 15:09*
+  - Replies: 5
+- [[General Forum/Distraction Blocker for websites or programs|Distraction Blocker for websites or programs]]
+  - Created: *2012-01-24 19:55* by FocusMe
+  - Last Activity: *2012-01-26 19:54*
+  - Replies: 7
+- [[General Forum/Item 4000 just entered in my AFSF list|Item 4000 just entered in my AF/SF list]]
+  - Created: *2011-10-24 12:55* by Marc (from Brussels)
+  - Last Activity: *2012-01-25 23:39*
+  - Replies: 15
+- [[General Forum/Just read the list!|Just read the list!]]
+  - Created: *2012-01-20 21:22* by Alan Baljeu
+  - Last Activity: *2012-01-23 6:36*
+  - Replies: 3
+- [[General Forum/Roll the Dice|Roll the Dice]]
+  - Created: *2012-01-17 21:37* by Cricket
+  - Last Activity: *2012-01-20 15:28*
+  - Replies: 4
+- [[General Forum/Basic System for commercial activities|Basic System for commercial activities]]
+  - Created: *2012-01-17 21:43* by FocusGuy.
+  - Last Activity: *2012-01-19 17:56*
+  - Replies: 6
+- [[General Forum/My Uncle's Advice Old-Style|My Uncle's Advice: Old-Style]]
+  - Created: *2012-01-13 18:31* by Cricket
+  - Last Activity: *2012-01-17 23:19*
+  - Replies: 7
+- [[General Forum/Project focus all in one book system|Project focus all in one book system]]
+  - Created: *2011-10-31 23:32* by Chris L
+  - Last Activity: *2012-01-17 21:14*
+  - Replies: 11
+- [[General Forum/Free Mindmap Software|Free Mindmap Software?]]
+  - Created: *2012-01-16 5:46* by TK
+  - Last Activity: *2012-01-16 20:13*
+  - Replies: 7
+- [[General Forum/Lifehacker does it again...|Lifehacker does it again...]]
+  - Created: *2011-01-27 15:15* by Sarah
+  - Last Activity: *2012-01-15 3:10*
+  - Replies: 2
+- [[General Forum/AF 1 Improvement even more continued|AF 1 Improvement even more continued]]
+  - Created: *2012-01-12 2:22* by Sarah
+  - Last Activity: *2012-01-15 14:13*
+  - Replies: 40
+- [[General Forum/The Counter-Intuitive Benefits of Small Time Blocks|The Counter-Intuitive Benefits of Small Time Blocks]]
+  - Created: *2012-01-13 22:02* by Zane
+  - Last Activity: *2012-01-14 9:49*
+  - Replies: 3
+- [[General Forum/Rules and Daily Starting Point for DWM2|Rules and Daily Starting Point for DWM2]]
+  - Created: *2012-01-13 8:49* by paco_pepe
+  - Last Activity: *2012-01-14 9:18*
+  - Replies: 7
+- [[General Forum/(AutoDIT) vs (AF1 starting today at yesterday's first page)|(AutoDIT) vs (AF1 starting today at yesterday's first page)]]
+  - Created: *2012-01-12 21:57* by Seraphim
+  - Last Activity: *2012-01-14 0:45*
+  - Replies: 6
+- [[General Forum/A new way of working|A new way of working]]
+  - Created: *2012-01-12 21:25* by FocusGuy.
+  - Last Activity: *2012-01-13 21:38*
+  - Replies: 6
+- [[General Forum/AF 1 improvement continued|AF 1 improvement continued]]
+  - Created: *2012-01-6 2:05* by Paul MacNeil
+  - Last Activity: *2012-01-11 21:19*
+  - Replies: 49
+- [[General Forum/Four D System|Four D System]]
+  - Created: *2012-01-7 0:15* by ubi
+  - Last Activity: *2012-01-10 12:17*
+  - Replies: 24
+- [[General Forum/discretionary dismissal|discretionary dismissal]]
+  - Created: *2012-01-6 18:59* by Seraphim
+  - Last Activity: *2012-01-7 4:08*
+  - Replies: 5
+- [[General Forum/Excursions into AF1|Excursions into AF1]]
+  - Created: *2012-01-4 19:06* by Seraphim
+  - Last Activity: *2012-01-7 15:47*
+  - Replies: 14
+- [[General Forum/Testing AF1 vs AutoDIT|Testing AF1 vs AutoDIT]]
+  - Created: *2012-01-5 22:03* by Seraphim
+  - Last Activity: *2012-01-6 2:49*
+  - Replies: 5
+- [[General Forum/Dismissing the Dismissal Rule|Dismissing the Dismissal Rule]]
+  - Created: *2012-01-6 2:47* by Wooba
+  - Last Activity: *2012-01-6 17:16*
+  - Replies: 14
+- [[General Forum/DWM.xls by Walter|DWM.xls by Walter]]
+  - Created: *2011-12-7 0:53* by Greenchutney
+  - Last Activity: *2012-01-6 15:46*
+  - Replies: 5
+- [[General Forum/AF1 Improvement|AF1 Improvement]]
+  - Created: *2012-01-2 23:42* by Mark Forster
+  - Last Activity: *2012-01-6 0:57*
+  - Replies: 59
+- [[General Forum/Influencing what stands out|Influencing what stands out ?]]
+  - Created: *2009-02-22 18:57* by wowi
+  - Last Activity: *2012-01-5 21:12*
+  - Replies: 32
+- [[General Forum/Moleskine 2012 Project Planner|Moleskine 2012 Project Planner]]
+  - Created: *2012-01-1 18:36* by markhedm
+  - Last Activity: *2012-01-5 13:21*
+  - Replies: 7
+- [[General Forum/With all your heart|With all your heart]]
+  - Created: *2012-01-3 13:03* by Alan Baljeu
+  - Last Activity: *2012-01-4 1:23*
+  - Replies: 2
+- [[General Forum/The Path not Taken|The Path not Taken]]
+  - Created: *2012-01-4 16:54* by michael
+  - Last Activity: *2012-01-4 19:43*
+  - Replies: 3
+- [[General Forum/Seth Godin Why productivity improvements don't work|Seth Godin: Why productivity improvements don't work]]
+  - Created: *2012-01-1 23:58* by avrum
+  - Last Activity: *2012-01-3 16:38*
+  - Replies: 24
+- [[General Forum/Best wishes and wishes for 2012|Best wishes and wishes for 2012]]
+  - Created: *2012-01-2 16:41* by FocusGuy.
+  - Last Activity: *2012-01-3 10:45*
+  - Replies: 7
+- [[General Forum/SF3 Alternative|SF3 Alternative]]
+  - Created: *2011-03-3 4:20* by 2mc
+  - Last Activity: *2012-01-2 3:23*
+  - Replies: 16
+- [[General Forum/af1 with flags|af1 with flags?]]
+  - Created: *2012-01-1 23:10* by brettypooh
+  - Last Activity: *2012-01-2 2:57*
+  - Replies: 2
+- [[General Forum/AutoDIT, revision 2|"AutoDIT", revision 2]]
+  - Created: *2012-01-1 5:01* by Seraphim
+  - Last Activity: *2012-01-2 21:42*
+  - Replies: 49
+- [[General Forum/Productivity is more than quantity, isn't it|Productivity is more than quantity, isn't it?]]
+  - Created: *2012-01-2 13:53* by michael
+  - Last Activity: *2012-01-2 19:29*
+  - Replies: 8
+- [[General Forum/Them on, ahem, us|"Them" on, ahem, "us"?]]
+  - Created: *2012-01-2 6:35* by nuntym
+  - Last Activity: *2012-01-2 15:05*
+  - Replies: 2
+- [[General Forum/AutoDIT|"AutoDIT"]]
+  - Created: *2011-12-28 6:40* by Seraphim
+  - Last Activity: *2012-01-1 6:42*
+  - Replies: 50
+- [[General Forum/Planning tools update (2012 Edition)|Planning tools update (2012 Edition)]]
+  - Created: *2012-01-1 5:22* by avrum
+  - Last Activity: *2012-01-1 17:55*
+  - Replies: 1
+- [[General Forum/Does SuperFocus follow Autofocus principles|Does SuperFocus follow Autofocus principles?]]
+  - Created: *2011-12-20 22:01* by Deven
+  - Last Activity: *2011-12-31 8:59*
+  - Replies: 32
+- [[General Forum/4T|4T]]
+  - Created: *2011-12-30 1:55* by DS
+  - Last Activity: *2011-12-30 18:38*
+  - Replies: 5
+- [[General Forum/AutoDIT versus DIT + AF1 backlog|"AutoDIT" versus "DIT + AF1 backlog"]]
+  - Created: *2011-12-30 4:56* by Seraphim
+  - Last Activity: *2011-12-30 15:21*
+  - Replies: 2
+- [[General Forum/Hi, I'm new here...|Hi, I'm new here...]]
+  - Created: *2011-12-15 19:38* by Deven
+  - Last Activity: *2011-12-27 17:28*
+  - Replies: 22
+- [[General Forum/Post - EXPAND YOUR IDEAS THE EASY WAY|Post - EXPAND YOUR IDEAS THE EASY WAY]]
+  - Created: *2011-12-27 4:05* by Seraphim
+  - Last Activity: *2011-12-27 13:42*
+  - Replies: 6
+- [[General Forum/Merlin Mann on, ahem, us|Merlin Mann on, ahem, us?]]
+  - Created: *2010-04-21 16:06* by Avrum
+  - Last Activity: *2011-12-26 15:33*
+  - Replies: 34
+- [[General Forum/Pen or pencil|Pen or pencil?]]
+  - Created: *2011-12-23 2:02* by brettypooh
+  - Last Activity: *2011-12-24 4:56*
+  - Replies: 5
+- [[General Forum/Celebration Time best 10 posts (blog or forum) of all time|Celebration Time: best 10 posts (blog or forum) of all time]]
+  - Created: *2011-12-18 11:30* by michael
+  - Last Activity: *2011-12-23 21:54*
+  - Replies: 7
+- [[General Forum/AF1 plus-or-minus|AF1 plus-or-minus]]
+  - Created: *2011-12-16 0:03* by ubi
+  - Last Activity: *2011-12-22 14:36*
+  - Replies: 4
+- [[General Forum/How do you quantifyqualify a day well lived|How do you quantify/qualify a day "well lived"?]]
+  - Created: *2011-12-18 21:00* by avrum
+  - Last Activity: *2011-12-21 14:27*
+  - Replies: 17
+- [[General Forum/SF inversion of colums|SF inversion of colums]]
+  - Created: *2011-12-17 13:29* by FocusGuy.
+  - Last Activity: *2011-12-20 10:28*
+  - Replies: 6
+- [[General Forum/Old forgotten tips for breaking through resistance|Old forgotten tips for breaking through resistance]]
+  - Created: *2011-12-15 19:28* by ubi
+  - Last Activity: *2011-12-18 9:24*
+  - Replies: 14
+- [[General Forum/Poll - how many active tasks do you have|Poll - how many active tasks do you have?]]
+  - Created: *2011-12-5 8:17* by Daneb
+  - Last Activity: *2011-12-17 21:29*
+  - Replies: 40
+- [[General Forum/DWM2 and workflow|DWM2 and workflow]]
+  - Created: *2011-12-1 8:09* by brettypooh
+  - Last Activity: *2011-12-16 4:54*
+  - Replies: 10
+- [[General Forum/When it worked very well - what was it|When it worked very well - what was it?]]
+  - Created: *2011-12-16 7:31* by Daneb
+  - Last Activity: *2011-12-16 16:45*
+  - Replies: 3
+- [[General Forum/Electronic Task Lists|Electronic Task Lists]]
+  - Created: *2011-12-9 23:25* by Alison Reeves
+  - Last Activity: *2011-12-15 16:15*
+  - Replies: 15
+- [[General Forum/Quick DWM clarification...|Quick DWM clarification...]]
+  - Created: *2011-12-15 4:05* by avrum
+  - Last Activity: *2011-12-15 13:33*
+  - Replies: 4
+- [[General Forum/DWM vs SF putting time in the picture|DWM vs SF: putting time in the picture]]
+  - Created: *2011-10-28 14:41* by paco_pepe
+  - Last Activity: *2011-12-15 10:19*
+  - Replies: 10
+- [[General Forum/Dreams - Identifying the green light|Dreams - Identifying the "green light"?]]
+  - Created: *2011-12-8 0:02* by MHW
+  - Last Activity: *2011-12-11 21:20*
+  - Replies: 8
+- [[General Forum/Resistance-- task size and list length|Resistance-- task size and list length]]
+  - Created: *2011-12-8 15:52* by silviastraka
+  - Last Activity: *2011-12-11 15:03*
+  - Replies: 8
+- [[General Forum/Update on status of your new system|Update on status of your new system?]]
+  - Created: *2011-12-8 16:37* by David Drake
+  - Last Activity: *2011-12-11 14:52*
+  - Replies: 6
+- [[General Forum/Diary|Diary]]
+  - Created: *2011-12-7 23:43* by Alison Reeves
+  - Last Activity: *2011-12-10 21:49*
+  - Replies: 10
+- [[General Forum/Question about AF1 and organization.|Question about AF1 and organization.]]
+  - Created: *2011-12-7 10:51* by FocusGuy.
+  - Last Activity: *2011-12-8 7:26*
+  - Replies: 6
+- [[General Forum/pocket books|pocket books]]
+  - Created: *2011-11-7 22:16* by Alan Baljeu
+  - Last Activity: *2011-12-8 22:09*
+  - Replies: 32
+- [[General Forum/Free-Form Book Update|Free-Form Book Update]]
+  - Created: *2011-11-11 20:31* by Sarah
+  - Last Activity: *2011-12-7 0:55*
+  - Replies: 31
+- [[General Forum/Carpe Diem|Carpe Diem]]
+  - Created: *2011-12-6 22:15* by michael
+  - Last Activity: *2011-12-6 22:15*
+  - Replies: 0
+- [[General Forum/HELP! - Oliver Burkeman|HELP! - Oliver Burkeman]]
+  - Created: *2011-12-4 15:05* by therevisionguy
+  - Last Activity: *2011-12-6 21:18*
+  - Replies: 1
+- [[General Forum/Welcome back, Mark!|Welcome back, Mark!]]
+  - Created: *2011-11-29 5:19* by Bernie
+  - Last Activity: *2011-12-3 9:48*
+  - Replies: 10
+- [[General Forum/Project Focus|Project Focus]]
+  - Created: *2009-03-20 19:36* by Gerry
+  - Last Activity: *2011-12-2 2:11*
+  - Replies: 40
+- [[General Forum/Kiss your list|Kiss your list]]
+  - Created: *2011-11-24 23:59* by Alan Baljeu
+  - Last Activity: *2011-12-1 22:34*
+  - Replies: 10
+- [[General Forum/How to make better visions to achieve Pull Mode|How to make better visions to achieve Pull Mode?]]
+  - Created: *2011-11-29 14:26* by MHW
+  - Last Activity: *2011-11-30 21:10*
+  - Replies: 7
+- [[General Forum/My system - combination of SF, daily tasks, ticklers (using Things)|My system - combination of SF, daily tasks, ticklers (using Things)]]
+  - Created: *2011-11-24 22:12* by Daneb
+  - Last Activity: *2011-11-25 8:32*
+  - Replies: 2
+- [[General Forum/Backlog management|Backlog management]]
+  - Created: *2011-11-14 23:56* by Alan Baljeu
+  - Last Activity: *2011-11-23 14:11*
+  - Replies: 16
+- [[General Forum/Goals and commitment contracts - stickk.com|Goals and "commitment contracts" - stickk.com]]
+  - Created: *2011-11-21 23:09* by michael
+  - Last Activity: *2011-11-22 18:45*
+  - Replies: 3
+- [[General Forum/If You're Busy You're Doing It Wrong|If You're Busy You're Doing It Wrong]]
+  - Created: *2011-11-11 5:18* by Ryan Freckleton
+  - Last Activity: *2011-11-14 9:22*
+  - Replies: 12
+- [[General Forum/Holiday|Holiday]]
+  - Created: *2011-11-13 20:05* by Mark Forster
+  - Last Activity: *2011-11-14 1:18*
+  - Replies: 1
+- [[General Forum/Follow Up Response|Follow Up Response]]
+  - Created: *2011-11-9 15:47* by Gerry
+  - Last Activity: *2011-11-14 17:39*
+  - Replies: 14
+- [[General Forum/Stationary at the stationery|Stationary at the stationery]]
+  - Created: *2011-11-13 13:45* by Chris L
+  - Last Activity: *2011-11-14 12:33*
+  - Replies: 3
+- [[General Forum/Ipad and Note taker|Ipad and Note taker]]
+  - Created: *2011-05-31 20:34* by FocusGuy.
+  - Last Activity: *2011-11-13 11:45*
+  - Replies: 6
+- [[General Forum/What MF system do you use for commercial activities|What MF system do you use for commercial activities]]
+  - Created: *2011-11-10 8:42* by FocusGuy.
+  - Last Activity: *2011-11-11 10:54*
+  - Replies: 8
+- [[General Forum/Combining GTD & (and of) Mark's systems|Combining GTD & (and of) Mark's systems]]
+  - Created: *2011-10-29 3:02* by avrum
+  - Last Activity: *2011-11-10 15:54*
+  - Replies: 24
+- [[General Forum/Very Busy|Very Busy]]
+  - Created: *2011-10-28 19:31* by Alan Baljeu
+  - Last Activity: *2011-11-10 13:20*
+  - Replies: 31
+- [[General Forum/How to Make Your Dreams Come True|How to Make Your Dreams Come True]]
+  - Created: *2011-09-30 19:02* by moises
+  - Last Activity: *2011-11-9 20:39*
+  - Replies: 17
+- [[General Forum/Coach Michael Neill's time management system|Coach Michael Neill's time management system]]
+  - Created: *2011-11-5 10:18* by michael
+  - Last Activity: *2011-11-9 1:09*
+  - Replies: 44
+- [[General Forum/The Results Curve|The Results Curve]]
+  - Created: *2011-11-7 5:22* by isd
+  - Last Activity: *2011-11-8 1:09*
+  - Replies: 2
+- [[General Forum/Potential Contributions from Org-Mode|Potential Contributions from Org-Mode]]
+  - Created: *2011-10-5 1:06* by James Levine
+  - Last Activity: *2011-11-3 21:41*
+  - Replies: 25
+- [[General Forum/Robert Fritz and Creativity|Robert Fritz and Creativity]]
+  - Created: *2011-11-2 16:23* by michael
+  - Last Activity: *2011-11-3 15:34*
+  - Replies: 1
+- [[General Forum/Here it is|Here it is]]
+  - Created: *2011-10-8 0:05* by Alan Baljeu
+  - Last Activity: *2011-10-31 12:56*
+  - Replies: 29
+- [[General Forum/Dreams Update|Dreams Update]]
+  - Created: *2011-10-27 3:36* by Ryan Freckleton
+  - Last Activity: *2011-10-30 5:02*
+  - Replies: 10
+- [[General Forum/Integrating goals|Integrating goals]]
+  - Created: *2011-10-24 18:34* by Alison Reeves
+  - Last Activity: *2011-10-27 17:13*
+  - Replies: 11
+- [[General Forum/Deadlock|Deadlock]]
+  - Created: *2011-10-22 11:42* by DavidC
+  - Last Activity: *2011-10-26 22:01*
+  - Replies: 14
+- [[General Forum/Scheduling Reminders|Scheduling Reminders]]
+  - Created: *2011-10-18 20:21* by Alan Baljeu
+  - Last Activity: *2011-10-24 18:55*
+  - Replies: 15
+- [[General Forum/Autofocus  Superfocus workbook|Autofocus / Superfocus workbook]]
+  - Created: *2011-10-24 18:29* by Alison Reeves
+  - Last Activity: *2011-10-24 18:37*
+  - Replies: 2
+- [[General Forum/Imperfectionism (continued)|Imperfectionism (continued)]]
+  - Created: *2011-10-14 23:06* by Mark Forster
+  - Last Activity: *2011-10-18 16:12*
+  - Replies: 24
+- [[General Forum/Apple crisp|Apple crisp]]
+  - Created: *2011-10-8 18:02* by Alan Baljeu
+  - Last Activity: *2011-10-17 10:43*
+  - Replies: 19
+- [[General Forum/Icloud for dummies -)|Icloud for dummies :-)]]
+  - Created: *2011-10-16 20:26* by FocusGuy.
+  - Last Activity: *2011-10-16 20:26*
+  - Replies: 0
+- [[General Forum/Imperfectionism|Imperfectionism]]
+  - Created: *2011-10-12 5:57* by Alan Baljeu
+  - Last Activity: *2011-10-14 22:57*
+  - Replies: 55
+- [[General Forum/Barbara Sher releases free (and cute) e-book How to get what you really want|Barbara Sher releases free (and cute) e-book: "How to get what you really want"]]
+  - Created: *2011-10-13 16:32* by avrum
+  - Last Activity: *2011-10-14 22:09*
+  - Replies: 11
+- [[General Forum/My current system|My current system]]
+  - Created: *2011-09-27 6:42* by nuntym
+  - Last Activity: *2011-10-14 11:37*
+  - Replies: 23
+- [[General Forum/My current variation of SuperFocus -- trying out something new|My current variation of SuperFocus -- trying out something new]]
+  - Created: *2011-09-23 10:31* by Marc (from Brussels)
+  - Last Activity: *2011-10-13 22:39*
+  - Replies: 23
+- [[General Forum/Very interesting new book by Michael Linenberger|Very interesting new book by Michael Linenberger]]
+  - Created: *2010-03-11 15:31* by David Drake
+  - Last Activity: *2011-10-13 17:19*
+  - Replies: 42
+- [[General Forum/Moodscope|Moodscope]]
+  - Created: *2011-09-29 20:26* by Martin
+  - Last Activity: *2011-10-12 21:31*
+  - Replies: 26
+- [[General Forum/Sailing the oceans vs Sail around the world solo|"Sailing the oceans" vs "Sail around the world solo"]]
+  - Created: *2011-10-3 23:23* by Seraphim
+  - Last Activity: *2011-10-11 22:41*
+  - Replies: 18
+- [[General Forum/Taskpaper & AF12|Taskpaper & AF1/2]]
+  - Created: *2009-07-28 2:19* by Avrum
+  - Last Activity: *2011-10-11 18:04*
+  - Replies: 7
+- [[General Forum/Lists as Worry Dolls|Lists as Worry Dolls]]
+  - Created: *2011-09-24 21:09* by Cricket
+  - Last Activity: *2011-10-9 10:51*
+  - Replies: 15
+- [[General Forum/Back to the fundamental. AF4 and Omnifocus|Back to the fundamental. AF4 and Omnifocus]]
+  - Created: *2011-10-6 18:45* by FocusGuy.
+  - Last Activity: *2011-10-8 18:35*
+  - Replies: 7
+- [[General Forum/AF4(R) and Dreams|AF4(R) and Dreams]]
+  - Created: *2011-10-7 20:09* by michael
+  - Last Activity: *2011-10-7 20:09*
+  - Replies: 0
+- [[General Forum/Success|Success]]
+  - Created: *2011-10-3 20:50* by Alan Baljeu
+  - Last Activity: *2011-10-7 18:58*
+  - Replies: 8
+- [[General Forum/markingskipping special pages in notebook|marking/skipping special pages in notebook]]
+  - Created: *2011-10-6 11:14* by Alys
+  - Last Activity: *2011-10-6 14:30*
+  - Replies: 2
+- [[General Forum/IMPORTANT NOTICE|IMPORTANT NOTICE]]
+  - Created: *2010-09-26 15:55* by Mark Forster
+  - Last Activity: *2011-10-5 18:04*
+  - Replies: 15
+- [[General Forum/Landing on the moon|Landing on the moon]]
+  - Created: *2011-10-2 18:09* by Alan Baljeu
+  - Last Activity: *2011-10-3 9:51*
+  - Replies: 4
+- [[General Forum/Emacs|Emacs]]
+  - Created: *2010-11-27 19:11* by sindikat
+  - Last Activity: *2011-10-3 18:50*
+  - Replies: 1
+- [[General Forum/It's not you ... it's me. (sabotaging time management systems)|It's not you ... it's me. (sabotaging time management systems)]]
+  - Created: *2011-09-13 18:49* by neumatist
+  - Last Activity: *2011-10-2 17:53*
+  - Replies: 43
+- [[General Forum/When S happens, I will R|When S happens, I will R]]
+  - Created: *2011-08-17 19:24* by Alan Baljeu
+  - Last Activity: *2011-10-2 14:49*
+  - Replies: 49
+- [[General Forum/AF4 with email|AF4 with email]]
+  - Created: *2011-09-19 16:28* by Henrik Ekenberg
+  - Last Activity: *2011-10-2 11:39*
+  - Replies: 1
+- [[General Forum/Learning how to drive - and maps vs GPS|Learning how to drive - and maps vs GPS]]
+  - Created: *2011-09-25 17:28* by Seraphim
+  - Last Activity: *2011-09-30 19:44*
+  - Replies: 21
+- [[General Forum/Paradoxical Future Visions|Paradoxical Future Visions]]
+  - Created: *2011-09-27 16:16* by michael
+  - Last Activity: *2011-09-29 16:04*
+  - Replies: 7
+- [[General Forum/How I got to be future me|How I got to be future me]]
+  - Created: *2011-08-21 12:02* by michael
+  - Last Activity: *2011-09-28 20:59*
+  - Replies: 17
+- [[General Forum/Capturing and deploying good ideas|Capturing and deploying good ideas]]
+  - Created: *2011-09-20 2:54* by Alan Baljeu
+  - Last Activity: *2011-09-27 9:19*
+  - Replies: 32
+- [[General Forum/My current method ...|My current method ...]]
+  - Created: *2011-09-20 1:20* by Seraphim
+  - Last Activity: *2011-09-27 8:59*
+  - Replies: 49
+- [[General Forum/Free-Form Notebook|Free-Form Notebook]]
+  - Created: *2011-09-22 17:57* by markhedm
+  - Last Activity: *2011-09-26 5:49*
+  - Replies: 5
+- [[General Forum/A possible culprit for procrastination too orderly, too neat|A possible culprit for procrastination: too orderly, too neat?]]
+  - Created: *2011-09-20 8:33* by nuntym
+  - Last Activity: *2011-09-22 10:30*
+  - Replies: 14
+- [[General Forum/Color contexts|Color contexts]]
+  - Created: *2011-09-19 19:15* by ubi
+  - Last Activity: *2011-09-21 3:10*
+  - Replies: 3
+- [[General Forum/Why My List Doesn't Expand|Why My List Doesn't Expand]]
+  - Created: *2011-09-20 13:05* by Alan Baljeu
+  - Last Activity: *2011-09-20 13:05*
+  - Replies: 0
+- [[General Forum/Final System Release Date - 27 Nov 2011|Final System Release Date - 27 Nov 2011 ?]]
+  - Created: *2011-09-14 23:19* by Seraphim
+  - Last Activity: *2011-09-20 12:41*
+  - Replies: 11
+- [[General Forum/Experimenting with Systems|Experimenting with Systems]]
+  - Created: *2011-08-27 1:48* by Zeloc
+  - Last Activity: *2011-09-19 3:51*
+  - Replies: 43
+- [[General Forum/Closing Threads|Closing Threads]]
+  - Created: *2011-09-18 9:54* by Mark Forster
+  - Last Activity: *2011-09-18 9:54*
+  - Replies: 0
+- [[General Forum/Free-Form Notebook|Free-Form Notebook]]
+  - Created: *2011-08-26 1:57* by markhedm
+  - Last Activity: *2011-09-18 3:17*
+  - Replies: 56
+- [[General Forum/Introducing AutoFocsed 1.0|Introducing AutoFocsed 1.0]]
+  - Created: *2011-09-15 17:52* by Tom Boyce
+  - Last Activity: *2011-09-16 8:07*
+  - Replies: 2
+- [[General Forum/My organization on iPad|My organization on iPad]]
+  - Created: *2011-09-6 21:31* by FocusGuy.
+  - Last Activity: *2011-09-14 9:29*
+  - Replies: 2
+- [[General Forum/Are Mark's books available as ebooks|Are Mark's books available as ebooks?]]
+  - Created: *2011-09-13 12:10* by Walter
+  - Last Activity: *2011-09-14 8:46*
+  - Replies: 4
+- [[General Forum/Components of Success|Components of Success]]
+  - Created: *2011-09-13 13:24* by Zeloc
+  - Last Activity: *2011-09-14 1:03*
+  - Replies: 5
+- [[General Forum/Work vs Personal and Mark's New System|Work vs Personal and Mark's New System]]
+  - Created: *2011-09-13 19:43* by Seraphim
+  - Last Activity: *2011-09-14 0:48*
+  - Replies: 2
+- [[General Forum/Favorite notational hacks|Favorite notational hacks]]
+  - Created: *2011-09-2 20:12* by ubi
+  - Last Activity: *2011-09-12 13:31*
+  - Replies: 12
+- [[General Forum/Toss Productivity Out|Toss Productivity Out]]
+  - Created: *2011-09-6 23:41* by Erik
+  - Last Activity: *2011-09-9 16:11*
+  - Replies: 56
+- [[General Forum/10-10-10|10-10-10]]
+  - Created: *2011-09-8 18:24* by Cricket
+  - Last Activity: *2011-09-8 18:24*
+  - Replies: 0
+- [[General Forum/18 Minutes Find Your Focus, Master Distraction, and Get the Right Things Done|18 Minutes: Find Your Focus, Master Distraction, and Get the Right Things Done]]
+  - Created: *2011-09-4 12:58* by avrum
+  - Last Activity: *2011-09-8 15:36*
+  - Replies: 12
+- [[General Forum/DIT app by Adylitica Inc.|DIT app by Adylitica Inc.]]
+  - Created: *2011-09-6 20:43* by ubi
+  - Last Activity: *2011-09-6 22:48*
+  - Replies: 2
+- [[General Forum/Nunc Coepi!|Nunc Coepi!]]
+  - Created: *2011-09-4 16:56* by nuntym
+  - Last Activity: *2011-09-6 16:20*
+  - Replies: 11
+- [[General Forum/Away for a few days|Away for a few days]]
+  - Created: *2011-08-31 21:00* by Mark Forster
+  - Last Activity: *2011-09-6 11:12*
+  - Replies: 10
+- [[General Forum/The Time Credit Card|The Time Credit Card]]
+  - Created: *2011-08-30 3:12* by Erik
+  - Last Activity: *2011-09-5 13:48*
+  - Replies: 58
+- [[General Forum/No-dismissal speculation|No-dismissal speculation]]
+  - Created: *2011-08-29 18:22* by ubi
+  - Last Activity: *2011-09-4 2:21*
+  - Replies: 11
+- [[General Forum/Online Collaboration & Project Management|Online Collaboration & Project Management]]
+  - Created: *2011-07-25 20:41* by Mandiana
+  - Last Activity: *2011-09-3 16:35*
+  - Replies: 8
+- [[General Forum/Rotating Lists for Recurring Tasks|Rotating Lists for Recurring Tasks]]
+  - Created: *2011-08-28 16:41* by Cricket
+  - Last Activity: *2011-09-1 13:01*
+  - Replies: 5
+- [[General Forum/Experimenting again|Experimenting again]]
+  - Created: *2011-08-19 13:37* by Mark Forster
+  - Last Activity: *2011-08-31 6:38*
+  - Replies: 63
+- [[General Forum/AF1  AF4R blend|AF1 / AF4R blend]]
+  - Created: *2011-08-24 13:12* by Alan Baljeu
+  - Last Activity: *2011-08-31 15:05*
+  - Replies: 7
+- [[General Forum/organizing your folders (folder naming  categories)|organizing your folders (folder naming / categories)]]
+  - Created: *2011-08-30 16:20* by Vaida Bogdan
+  - Last Activity: *2011-08-30 22:49*
+  - Replies: 4
+- [[General Forum/Free-form bound notebook|Free-form bound notebook]]
+  - Created: *2011-08-26 2:11* by ubi
+  - Last Activity: *2011-08-26 2:11*
+  - Replies: 0
+- [[General Forum/The name 1-2-6 and my current task management system|The name "1-2-6" and my current task management system]]
+  - Created: *2011-08-24 21:40* by nuntym
+  - Last Activity: *2011-08-26 21:33*
+  - Replies: 13
+- [[General Forum/Skypepodcast re; Using Af or Dreams or Both|Skype/podcast re; Using Af or Dreams or Both]]
+  - Created: *2011-07-26 16:58* by avrum
+  - Last Activity: *2011-08-26 15:52*
+  - Replies: 6
+- [[General Forum/Superfocus - online app|Superfocus - online app]]
+  - Created: *2011-08-1 13:12* by jasonk
+  - Last Activity: *2011-08-24 18:01*
+  - Replies: 2
+- [[General Forum/Meditation, Judaism and Getting (the right) Things Done|Meditation, Judaism and Getting (the right) Things Done]]
+  - Created: *2011-08-24 14:28* by avrum
+  - Last Activity: *2011-08-24 16:41*
+  - Replies: 2
+- [[General Forum/A critique of list-making systems i.e. GTD, AF|A critique of list-making systems i.e. GTD, AF]]
+  - Created: *2011-08-15 20:32* by avrum
+  - Last Activity: *2011-08-24 0:08*
+  - Replies: 31
+- [[General Forum/AKA Drift Mode|AKA Drift Mode?]]
+  - Created: *2011-08-22 4:14* by Seraphim
+  - Last Activity: *2011-08-23 5:12*
+  - Replies: 6
+- [[General Forum/Dreams Notebook|Dreams Notebook?]]
+  - Created: *2011-08-21 0:57* by Alan Baljeu
+  - Last Activity: *2011-08-23 3:32*
+  - Replies: 7
+- [[General Forum/AF5 Progress|AF5 Progress]]
+  - Created: *2011-07-19 8:21* by Mark Forster
+  - Last Activity: *2011-08-22 9:47*
+  - Replies: 58
+- [[General Forum/Which actions am I psychologically ready to do|"Which actions am I psychologically ready to do?"]]
+  - Created: *2011-08-20 12:06* by michael
+  - Last Activity: *2011-08-22 9:29*
+  - Replies: 6
+- [[General Forum/The DWM Game|The DWM Game]]
+  - Created: *2011-08-20 11:31* by Laurence
+  - Last Activity: *2011-08-21 21:37*
+  - Replies: 2
+- [[General Forum/AF1 Items Per Page, Pages Per Notebook|AF1: Items Per Page, Pages Per Notebook]]
+  - Created: *2011-08-17 18:25* by Seraphim
+  - Last Activity: *2011-08-20 0:15*
+  - Replies: 6
+- [[General Forum/General AutoFocus question|General AutoFocus question]]
+  - Created: *2011-08-18 21:57* by DS
+  - Last Activity: *2011-08-19 13:26*
+  - Replies: 4
+- [[General Forum/The Special Sauce According to Barbara Sher|The Special Sauce: According to Barbara Sher]]
+  - Created: *2011-08-16 14:17* by avrum
+  - Last Activity: *2011-08-18 18:30*
+  - Replies: 13
+- [[General Forum/My favorite thing about AF1...|My favorite thing about AF1...]]
+  - Created: *2011-08-17 2:36* by Seraphim
+  - Last Activity: *2011-08-17 20:07*
+  - Replies: 3
+- [[General Forum/On the eventual problem with AF1|On the eventual problem with AF1]]
+  - Created: *2011-08-14 18:01* by Alan Baljeu
+  - Last Activity: *2011-08-15 21:44*
+  - Replies: 10
+- [[General Forum/Keeping organized while pursuing Dreams|Keeping organized while pursuing "Dreams"]]
+  - Created: *2011-07-1 22:33* by Bernie
+  - Last Activity: *2011-08-14 2:20*
+  - Replies: 7
+- [[General Forum/There's no such thing as interruptions, only mismanaged inputs!|"There's no such thing as interruptions, only mismanaged inputs!"]]
+  - Created: *2011-08-9 22:51* by Seraphim
+  - Last Activity: *2011-08-12 18:42*
+  - Replies: 5
+- [[General Forum/Electronic Superfocus|Electronic Superfocus]]
+  - Created: *2011-08-9 20:56* by Paul MacNeil
+  - Last Activity: *2011-08-10 3:10*
+  - Replies: 2
+- [[General Forum/Lifeboat, rowboat, sailboat|Lifeboat, rowboat, sailboat]]
+  - Created: *2011-08-1 14:26* by Alan Baljeu
+  - Last Activity: *2011-08-9 15:51*
+  - Replies: 3
+- [[General Forum/How to plan your life|How to plan your life]]
+  - Created: *2011-07-30 2:10* by Alan Baljeu
+  - Last Activity: *2011-08-8 2:22*
+  - Replies: 33
+- [[General Forum/Dream Tweaks|Dream Tweaks]]
+  - Created: *2011-07-31 20:19* by avrum
+  - Last Activity: *2011-08-8 18:29*
+  - Replies: 8
+- [[General Forum/The ObitKit|The ObitKit]]
+  - Created: *2011-07-31 16:46* by bevp
+  - Last Activity: *2011-08-7 16:57*
+  - Replies: 6
+- [[General Forum/Midnight in Paris and future self conversations|Midnight in Paris and future self conversations]]
+  - Created: *2011-08-3 21:50* by matthewS
+  - Last Activity: *2011-08-4 22:49*
+  - Replies: 12
+- [[General Forum/AF for projects|AF for projects]]
+  - Created: *2011-08-3 14:17* by Alan Baljeu
+  - Last Activity: *2011-08-3 15:56*
+  - Replies: 3
+- [[General Forum/AF for a plannerdiary|AF for a planner/diary]]
+  - Created: *2011-06-25 16:42* by Alan Baljeu
+  - Last Activity: *2011-07-31 6:03*
+  - Replies: 40
+- [[General Forum/Scheduling things with yourself|Scheduling things with yourself]]
+  - Created: *2011-07-31 0:16* by Alan Baljeu
+  - Last Activity: *2011-07-31 19:06*
+  - Replies: 1
+- [[General Forum/Do it the day after tomorrow|Do it the day after tomorrow]]
+  - Created: *2011-07-27 22:37* by Alan Baljeu
+  - Last Activity: *2011-07-29 5:54*
+  - Replies: 3
+- [[General Forum/What is it about SuperFocus...|What is it about SuperFocus...]]
+  - Created: *2011-06-30 22:18* by Seraphim
+  - Last Activity: *2011-07-29 2:57*
+  - Replies: 51
+- [[General Forum/Overly precise feedback kills motivation|Overly precise feedback kills motivation]]
+  - Created: *2011-07-27 17:49* by Ryan Freckleton
+  - Last Activity: *2011-07-29 19:53*
+  - Replies: 13
+- [[General Forum/iPhone tickler system 'Due'|iPhone tickler system: 'Due']]
+  - Created: *2011-04-12 10:57* by Tijl Kindt
+  - Last Activity: *2011-07-28 22:06*
+  - Replies: 3
+- [[General Forum/Dreams and AF may be the flip sides of each other|"Dreams" and "AF" may be the flip sides of each other]]
+  - Created: *2011-07-21 23:12* by michael
+  - Last Activity: *2011-07-25 18:17*
+  - Replies: 9
+- [[General Forum/Taking advantage of the bladder in time management|Taking advantage of the bladder in time management]]
+  - Created: *2011-07-21 15:06* by DavidC
+  - Last Activity: *2011-07-25 13:33*
+  - Replies: 7
+- [[General Forum/Future Reality too long|Future Reality too long?]]
+  - Created: *2011-06-13 14:14* by silviastraka
+  - Last Activity: *2011-07-21 14:44*
+  - Replies: 8
+- [[General Forum/Balancing tasks|Balancing tasks]]
+  - Created: *2011-07-18 23:08* by Alan Baljeu
+  - Last Activity: *2011-07-20 17:43*
+  - Replies: 7
+- [[General Forum/Setting goals|Setting goals]]
+  - Created: *2011-07-7 15:15* by Alison Reeves
+  - Last Activity: *2011-07-20 16:56*
+  - Replies: 12
+- [[General Forum/Powerful daily question(s)|Powerful daily question(s)]]
+  - Created: *2011-07-17 21:58* by avrum
+  - Last Activity: *2011-07-19 13:33*
+  - Replies: 18
+- [[General Forum/Report your status|Report your status]]
+  - Created: *2011-07-14 14:01* by Alan Baljeu
+  - Last Activity: *2011-07-18 12:46*
+  - Replies: 17
+- [[General Forum/Dreams, Theme & Variations, Paradise Lost|"Dreams", Theme & Variations, "Paradise Lost"]]
+  - Created: *2011-07-18 3:39* by Mike Brown
+  - Last Activity: *2011-07-18 11:28*
+  - Replies: 3
+- [[General Forum/Cutting or folding pages|Cutting or folding pages]]
+  - Created: *2011-07-16 14:44* by Alan Baljeu
+  - Last Activity: *2011-07-17 18:26*
+  - Replies: 3
+- [[General Forum/Just finish the Dream book, obscurity!|Just finish the "Dream" book, obscurity!]]
+  - Created: *2011-07-13 12:43* by IL
+  - Last Activity: *2011-07-13 12:43*
+  - Replies: 0
+- [[General Forum/AF5 progress|AF5 progress?]]
+  - Created: *2011-07-9 16:32* by Seraphim
+  - Last Activity: *2011-07-12 20:30*
+  - Replies: 7
+- [[General Forum/What to do with Dismissed items which just refuse to die|What to do with Dismissed items which just refuse to die?]]
+  - Created: *2011-07-10 12:10* by Paul Taylor
+  - Last Activity: *2011-07-12 1:18*
+  - Replies: 5
+- [[General Forum/HELP for a Sales Professional!!|HELP for a Sales Professional!!]]
+  - Created: *2011-07-7 16:22* by mrlawrence
+  - Last Activity: *2011-07-12 1:08*
+  - Replies: 5
+- [[General Forum/Test about a new kind of AF|Test about a new kind of AF]]
+  - Created: *2011-07-4 21:43* by FocusGuy.
+  - Last Activity: *2011-07-12 17:25*
+  - Replies: 21
+- [[General Forum/Seraphim’s method|Seraphim’s method]]
+  - Created: *2011-07-4 4:52* by Greenchutney
+  - Last Activity: *2011-07-10 7:04*
+  - Replies: 4
+- [[General Forum/Ultradian cycles|Ultradian cycles]]
+  - Created: *2011-07-7 4:50* by Alan Baljeu
+  - Last Activity: *2011-07-7 9:27*
+  - Replies: 2
+- [[General Forum/Managing my stuff with Goals instead of List|Managing my stuff with Goals instead of List]]
+  - Created: *2011-07-2 21:45* by FocusGuy.
+  - Last Activity: *2011-07-7 7:03*
+  - Replies: 5
+- [[General Forum/How to get restarted after a break of several days|How to get restarted after a break of several days?]]
+  - Created: *2011-07-7 7:52* by Tijl Kindt
+  - Last Activity: *2011-07-7 14:03*
+  - Replies: 3
+- [[General Forum/Dreams Edition Context Auto Focus (DECAF)|Dreams Edition: Context Auto Focus (DECAF)]]
+  - Created: *2011-07-4 7:09* by nuntym
+  - Last Activity: *2011-07-4 7:09*
+  - Replies: 0
+- [[General Forum/What autofocuses lack|What autofocuses lack]]
+  - Created: *2011-06-27 14:21* by Alan Baljeu
+  - Last Activity: *2011-07-2 0:55*
+  - Replies: 17
+- [[General Forum/Who should use the Autofoci, and who should use Dreams|Who should use the Autofoci, and who should use Dreams?]]
+  - Created: *2011-06-30 23:04* by nuntym
+  - Last Activity: *2011-07-1 8:45*
+  - Replies: 2
+- [[General Forum/How To Build Your Own Time Management System|How To Build Your Own Time Management System]]
+  - Created: *2011-06-22 18:04* by nuntym
+  - Last Activity: *2011-07-1 22:53*
+  - Replies: 38
+- [[General Forum/One Place|One Place]]
+  - Created: *2011-06-29 23:53* by Gerry
+  - Last Activity: *2011-06-30 20:17*
+  - Replies: 7
+- [[General Forum/Book-, Food- and Wardrobe- Focus|Book-, Food- and Wardrobe- Focus]]
+  - Created: *2011-06-28 23:50* by Alan Baljeu
+  - Last Activity: *2011-06-30 18:43*
+  - Replies: 12
+- [[General Forum/Dreams Zooming in and out|Dreams: Zooming in and out]]
+  - Created: *2011-06-30 14:43* by silviastraka
+  - Last Activity: *2011-06-30 14:43*
+  - Replies: 0
+- [[General Forum/Switch off to stay focussed|Switch off to stay focussed]]
+  - Created: *2011-05-30 21:36* by ChrisL
+  - Last Activity: *2011-06-27 5:47*
+  - Replies: 3
+- [[General Forum/Cleaning the system|Cleaning the system]]
+  - Created: *2011-06-9 22:52* by Alan Baljeu
+  - Last Activity: *2011-06-27 19:00*
+  - Replies: 20
+- [[General Forum/My System Context Autofocus (CAF)|My System: Context Autofocus (CAF)]]
+  - Created: *2011-06-13 20:09* by nuntym
+  - Last Activity: *2011-06-26 19:30*
+  - Replies: 21
+- [[General Forum/What to expect initially from Dreams|What to expect initially from "Dreams"]]
+  - Created: *2011-05-30 16:36* by Mark Forster
+  - Last Activity: *2011-06-22 11:56*
+  - Replies: 90
+- [[General Forum/The Comparison Trap|The Comparison Trap]]
+  - Created: *2011-06-2 10:43* by BKK
+  - Last Activity: *2011-06-20 22:00*
+  - Replies: 13
+- [[General Forum/reQall|reQall]]
+  - Created: *2011-06-15 17:22* by jFenter
+  - Last Activity: *2011-06-18 0:52*
+  - Replies: 4
+- [[General Forum/Application Review Appigo's ToDo (iOS & Mac)|Application Review: Appigo's ToDo (iOS & Mac)]]
+  - Created: *2011-06-17 2:10* by Sarah
+  - Last Activity: *2011-06-17 21:23*
+  - Replies: 5
+- [[General Forum/iRT GTasks Outliner and Google Tasks for Superfocus|iRT GTasks Outliner and Google Tasks for Superfocus]]
+  - Created: *2011-06-6 8:01* by sabre23t
+  - Last Activity: *2011-06-15 9:32*
+  - Replies: 3
+- [[General Forum/Micro Goals|Micro Goals]]
+  - Created: *2010-11-11 15:53* by Alan Baljeu
+  - Last Activity: *2011-06-15 18:38*
+  - Replies: 11
+- [[General Forum/Desired Outcomes|Desired Outcomes]]
+  - Created: *2011-06-14 4:02* by Gerry
+  - Last Activity: *2011-06-14 23:09*
+  - Replies: 2
+- [[General Forum/Idea vs real self as seen on unclotter.com|Idea vs real self: as seen on unclotter.com]]
+  - Created: *2011-06-14 22:05* by avrum
+  - Last Activity: *2011-06-14 22:35*
+  - Replies: 1
+- [[General Forum/Getting things planned|Getting things planned]]
+  - Created: *2011-06-3 20:28* by Alan Baljeu
+  - Last Activity: *2011-06-12 12:29*
+  - Replies: 13
+- [[General Forum/Questions about Superfocus|Questions about Superfocus]]
+  - Created: *2011-06-10 16:16* by David Lewis
+  - Last Activity: *2011-06-12 12:09*
+  - Replies: 4
+- [[General Forum/Summary of Autofocus Variations|Summary of Autofocus Variations]]
+  - Created: *2011-06-8 21:31* by Jonathan
+  - Last Activity: *2011-06-9 9:37*
+  - Replies: 2
+- [[General Forum/My simple dismissed task management system|My simple dismissed task management system]]
+  - Created: *2011-06-4 9:38* by IL
+  - Last Activity: *2011-06-5 8:08*
+  - Replies: 6
+- [[General Forum/Living in PULL mode Are the risks worth it|Living in PULL mode: Are the risks worth it?]]
+  - Created: *2011-06-4 17:02* by avrum
+  - Last Activity: *2011-06-5 16:33*
+  - Replies: 8
+- [[General Forum/Affirmations and the threshold of believability|Affirmations and the threshold of believability]]
+  - Created: *2011-06-5 9:21* by michael
+  - Last Activity: *2011-06-5 14:34*
+  - Replies: 3
+- [[General Forum/Can anyone explain Dismissal for full page rule in SFv3|Can anyone explain Dismissal for full page rule in SFv3?]]
+  - Created: *2011-06-2 14:12* by IL
+  - Last Activity: *2011-06-4 9:08*
+  - Replies: 12
+- [[General Forum/There's only one Dream anyway|There's only one Dream anyway?]]
+  - Created: *2011-06-4 10:19* by michael
+  - Last Activity: *2011-06-4 12:22*
+  - Replies: 2
+- [[General Forum/Mention from Get-It-Done-Guy|Mention from Get-It-Done-Guy]]
+  - Created: *2011-06-1 20:18* by Cricket
+  - Last Activity: *2011-06-3 9:20*
+  - Replies: 1
+- [[General Forum/SuperFocus for Windows|SuperFocus for Windows]]
+  - Created: *2011-06-3 18:15* by Thomas
+  - Last Activity: *2011-06-3 18:15*
+  - Replies: 0
+- [[General Forum/Quoting Articles from Other Sites|Quoting Articles from Other Sites]]
+  - Created: *2011-06-2 11:25* by Mark Forster
+  - Last Activity: *2011-06-2 11:25*
+  - Replies: 0
+- [[General Forum/Personal experience with Mark's How to Make Your Dreams...|Personal experience with Mark's: How to Make Your Dreams...]]
+  - Created: *2011-05-1 3:59* by avrum
+  - Last Activity: *2011-05-30 16:34*
+  - Replies: 103
+- [[General Forum/Nice quote on productivity!|Nice quote on productivity!]]
+  - Created: *2011-05-25 13:06* by Erik
+  - Last Activity: *2011-05-30 15:27*
+  - Replies: 8
+- [[General Forum/Productive Procrastination (thanks to C2)|Productive Procrastination (thanks to C2)]]
+  - Created: *2011-05-22 22:45* by BG
+  - Last Activity: *2011-05-26 3:25*
+  - Replies: 6
+- [[General Forum/SF - So many pages how I take a head in my work|SF - So many pages how I take a head in my work]]
+  - Created: *2011-05-23 20:40* by FocusGuy.
+  - Last Activity: *2011-05-25 12:53*
+  - Replies: 14
+- [[General Forum/Antifragility and How To Make Your Dreams Come True|"Antifragility" and How To Make Your Dreams Come True]]
+  - Created: *2011-05-22 3:31* by Ryan Freckleton
+  - Last Activity: *2011-05-23 8:51*
+  - Replies: 3
+- [[General Forum/How to conciliate autofocus, SUPERFOCUS, omifocus on iPad.|How to conciliate autofocus, SUPERFOCUS, omifocus on iPad.]]
+  - Created: *2011-04-26 9:23* by FocusGuy.
+  - Last Activity: *2011-05-22 22:00*
+  - Replies: 14
+- [[General Forum/Stop Doing List|Stop Doing List]]
+  - Created: *2011-05-20 19:54* by Ryan Freckleton
+  - Last Activity: *2011-05-22 1:00*
+  - Replies: 5
+- [[General Forum/Prioritizing Projects with Super Focus|Prioritizing Projects with Super Focus]]
+  - Created: *2011-05-13 22:21* by Ryan Freckleton
+  - Last Activity: *2011-05-21 15:56*
+  - Replies: 3
+- [[General Forum/Only one page...|Only one page...]]
+  - Created: *2011-05-18 19:07* by jFenter
+  - Last Activity: *2011-05-19 13:51*
+  - Replies: 2
+- [[General Forum/audio vs written self-coachingjournaling|audio vs written self-coaching/journaling]]
+  - Created: *2011-05-17 23:19* by avrum
+  - Last Activity: *2011-05-18 23:08*
+  - Replies: 4
+- [[General Forum/Lots to do with Toodledo|Lots to do with Toodledo]]
+  - Created: *2011-05-13 11:40* by Roger J
+  - Last Activity: *2011-05-16 14:13*
+  - Replies: 4
+- [[General Forum/SuperFocus Variation Update|SuperFocus Variation Update]]
+  - Created: *2011-05-2 0:14* by Mark Forster
+  - Last Activity: *2011-05-15 10:18*
+  - Replies: 46
+- [[General Forum/Superfocus, ipad and taskpaper|Superfocus, ipad and taskpaper]]
+  - Created: *2011-05-5 18:17* by FocusGuy.
+  - Last Activity: *2011-05-14 11:06*
+  - Replies: 10
+- [[General Forum/Autofocus online implementation|Autofocus online implementation]]
+  - Created: *2011-05-12 14:04* by jasonk
+  - Last Activity: *2011-05-13 0:06*
+  - Replies: 2
+- [[General Forum/Finishing|Finishing]]
+  - Created: *2011-05-7 23:54* by Alan Baljeu
+  - Last Activity: *2011-05-12 7:39*
+  - Replies: 15
+- [[General Forum/How to continue SF into a new notebook|How to continue SF into a new notebook?]]
+  - Created: *2011-04-8 19:16* by ubi
+  - Last Activity: *2011-05-12 0:40*
+  - Replies: 10
+- [[General Forum/Things I'd Do Anyway|Things I'd Do Anyway]]
+  - Created: *2011-05-4 22:23* by moises
+  - Last Activity: *2011-05-9 0:51*
+  - Replies: 14
+- [[General Forum/Well, dismissed everything!|Well, dismissed everything!]]
+  - Created: *2011-04-22 19:52* by Alan Baljeu
+  - Last Activity: *2011-05-8 22:52*
+  - Replies: 15
+- [[General Forum/Cycling faster through the list|Cycling faster through the list]]
+  - Created: *2011-04-9 5:58* by Seraphim
+  - Last Activity: *2011-05-8 22:43*
+  - Replies: 51
+- [[General Forum/SF Dismiss|SF Dismiss]]
+  - Created: *2011-05-4 19:11* by FocusGuy.
+  - Last Activity: *2011-05-5 10:08*
+  - Replies: 5
+- [[General Forum/SF temptation of going backward|SF temptation of going backward]]
+  - Created: *2011-05-3 21:09* by FocusGuy.
+  - Last Activity: *2011-05-3 21:57*
+  - Replies: 1
+- [[General Forum/Food for thought|Food for thought]]
+  - Created: *2011-05-2 14:43* by DS
+  - Last Activity: *2011-05-2 22:36*
+  - Replies: 9
+- [[General Forum/SFC2 Quirk|SF/C2 Quirk]]
+  - Created: *2011-04-27 20:26* by Sarah
+  - Last Activity: *2011-04-29 9:59*
+  - Replies: 8
+- [[General Forum/Testing Yet Another Variation of SuperFocus|Testing Yet Another Variation of SuperFocus]]
+  - Created: *2011-04-4 12:22* by Mark Forster
+  - Last Activity: *2011-04-29 20:11*
+  - Replies: 48
+- [[General Forum/managing people with SF|managing people with SF]]
+  - Created: *2011-04-27 13:50* by Alan Baljeu
+  - Last Activity: *2011-04-28 17:35*
+  - Replies: 3
+- [[General Forum/Affirmations and mental programming in SuperFocus (experiment)|Affirmations and mental programming in SuperFocus (experiment)]]
+  - Created: *2011-04-7 2:21* by Bernie
+  - Last Activity: *2011-04-27 5:40*
+  - Replies: 11
+- [[General Forum/Trying to bring the feel and flow of AF1 back to SF|Trying to bring the feel and flow of AF1 back to SF]]
+  - Created: *2011-04-27 10:04* by Marc (from Brussels)
+  - Last Activity: *2011-04-27 18:29*
+  - Replies: 5
+- [[General Forum/Arrghhh|Arrghhh]]
+  - Created: *2011-04-22 9:01* by Tijl Kindt
+  - Last Activity: *2011-04-26 9:29*
+  - Replies: 3
+- [[General Forum/Name Super vs. Auto|Name: Super vs. Auto]]
+  - Created: *2011-04-25 14:55* by DS
+  - Last Activity: *2011-04-26 15:00*
+  - Replies: 2
+- [[General Forum/Toodledo Demo|Toodledo Demo]]
+  - Created: *2011-03-24 15:07* by Sarah
+  - Last Activity: *2011-04-22 8:18*
+  - Replies: 33
+- [[General Forum/Latest Variation|Latest Variation]]
+  - Created: *2011-04-11 22:48* by Mark Forster
+  - Last Activity: *2011-04-22 14:21*
+  - Replies: 38
+- [[General Forum/Many Month Projects|Many Month Projects]]
+  - Created: *2011-04-17 6:44* by Ryan Freckleton
+  - Last Activity: *2011-04-20 0:47*
+  - Replies: 2
+- [[General Forum/ticklersdmbwaitingdismissedcalendar|tickler/sdmb/waiting/dismissed/calendar]]
+  - Created: *2011-03-20 15:42* by malisa
+  - Last Activity: *2011-04-18 21:21*
+  - Replies: 16
+- [[General Forum/Daily reset to last page|Daily reset to last page?]]
+  - Created: *2011-04-15 19:18* by ubi
+  - Last Activity: *2011-04-18 21:14*
+  - Replies: 14
+- [[General Forum/Rarely using Column 2 these days|Rarely using Column 2 these days]]
+  - Created: *2011-04-14 21:03* by ubi
+  - Last Activity: *2011-04-17 9:48*
+  - Replies: 10
+- [[General Forum/Harvard Business Review Productivity Secrets of a Very Busy Man|Harvard Business Review: Productivity Secrets of a Very Busy Man]]
+  - Created: *2011-04-15 16:26* by Seraphim
+  - Last Activity: *2011-04-15 16:26*
+  - Replies: 0
+- [[General Forum/Accumulating Resistance|Accumulating Resistance]]
+  - Created: *2011-04-4 21:57* by Alan Baljeu
+  - Last Activity: *2011-04-15 14:01*
+  - Replies: 30
+- [[General Forum/These guys REALLY need SuperFocus|These guys REALLY need SuperFocus]]
+  - Created: *2011-04-10 19:37* by Seraphim
+  - Last Activity: *2011-04-12 2:36*
+  - Replies: 1
+- [[General Forum/The today list|The today list]]
+  - Created: *2011-03-12 15:55* by Alan Baljeu
+  - Last Activity: *2011-04-11 0:16*
+  - Replies: 35
+- [[General Forum/The Ipad 2 and the new Omnifocus|The Ipad 2 and the new Omnifocus]]
+  - Created: *2011-04-6 15:57* by FocusGuy.
+  - Last Activity: *2011-04-10 16:01*
+  - Replies: 11
+- [[General Forum/Using iPad|Using iPad]]
+  - Created: *2011-03-31 22:11* by 2mc
+  - Last Activity: *2011-04-8 3:41*
+  - Replies: 3
+- [[General Forum/Testing a Variation of SuperFocus|Testing a Variation of SuperFocus]]
+  - Created: *2011-03-23 15:17* by Mark Forster
+  - Last Activity: *2011-04-7 20:38*
+  - Replies: 31
+- [[General Forum/My Project System|My Project System]]
+  - Created: *2010-11-25 18:54* by Alan Baljeu
+  - Last Activity: *2011-04-6 16:45*
+  - Replies: 20
+- [[General Forum/Presentation and question on granularity|Presentation and question on granularity]]
+  - Created: *2011-04-4 23:34* by marioc
+  - Last Activity: *2011-04-5 4:18*
+  - Replies: 4
+- [[General Forum/3x3-S A (relatively) simple yet POWERFUL task management system|3x3-S: A (relatively) simple yet POWERFUL task management system]]
+  - Created: *2011-04-5 5:37* by nuntym
+  - Last Activity: *2011-04-5 20:53*
+  - Replies: 7
+- [[General Forum/GeeTeeDee Software|GeeTeeDee Software]]
+  - Created: *2011-04-4 9:55* by Jonathan Susara
+  - Last Activity: *2011-04-4 9:55*
+  - Replies: 0
+- [[General Forum/Highlighting and dismissal|Highlighting and dismissal]]
+  - Created: *2011-03-30 22:38* by malisa
+  - Last Activity: *2011-04-4 9:09*
+  - Replies: 24
+- [[General Forum/Things I Would Do Anyway|Things I Would Do Anyway]]
+  - Created: *2011-03-31 20:07* by moises
+  - Last Activity: *2011-04-1 0:56*
+  - Replies: 5
+- [[General Forum/Starting today with SF3T|Starting today with SF3T]]
+  - Created: *2011-03-23 13:53* by Marcelo
+  - Last Activity: *2011-03-31 15:11*
+  - Replies: 20
+- [[General Forum/A more efficient and environment friendly notation system for AnyFocus|A more efficient and environment friendly notation system for AnyFocus]]
+  - Created: *2011-03-24 18:51* by Marcelo
+  - Last Activity: *2011-03-30 2:45*
+  - Replies: 43
+- [[General Forum/A little light relief|A little light relief]]
+  - Created: *2011-03-28 17:51* by Roger J
+  - Last Activity: *2011-03-30 2:39*
+  - Replies: 2
+- [[General Forum/What is SF equivalent of GTD 50,000 ft (high level) view|What is SF equivalent of GTD 50,000 ft (high level) view?]]
+  - Created: *2011-03-29 19:43* by michael
+  - Last Activity: *2011-03-30 22:18*
+  - Replies: 18
+- [[General Forum/In the zone|In the zone]]
+  - Created: *2011-03-19 2:43* by Alan Baljeu
+  - Last Activity: *2011-03-28 8:14*
+  - Replies: 8
+- [[General Forum/SF, the Census and magic|SF, the Census and magic]]
+  - Created: *2011-03-27 8:40* by Robina
+  - Last Activity: *2011-03-28 4:26*
+  - Replies: 8
+- [[General Forum/Fifteen Q&As for reducing anxiety with SuperFocus|Fifteen Q&As for reducing anxiety with SuperFocus]]
+  - Created: *2011-03-25 22:30* by ubi
+  - Last Activity: *2011-03-28 0:39*
+  - Replies: 8
+- [[General Forum/Doodling your SF pages|Doodling your SF pages]]
+  - Created: *2011-03-25 20:31* by Bernie
+  - Last Activity: *2011-03-27 3:20*
+  - Replies: 7
+- [[General Forum/Organizing our digital lives, especially to support SF|Organizing our digital lives, especially to support SF]]
+  - Created: *2011-03-22 3:13* by Bernie
+  - Last Activity: *2011-03-25 8:19*
+  - Replies: 3
+- [[General Forum/Evernote|Evernote?]]
+  - Created: *2011-03-21 2:37* by malisa
+  - Last Activity: *2011-03-25 8:09*
+  - Replies: 8
+- [[General Forum/5 speeds|5 speeds]]
+  - Created: *2011-03-24 23:22* by Alan Baljeu
+  - Last Activity: *2011-03-25 20:05*
+  - Replies: 2
+- [[General Forum/Demo|"Demo"]]
+  - Created: *2011-02-28 15:35* by Sarah
+  - Last Activity: *2011-03-24 11:55*
+  - Replies: 20
+- [[General Forum/Article on Procrastination in the New Yorker|Article on Procrastination in the New Yorker]]
+  - Created: *2011-03-22 23:57* by Seraphim
+  - Last Activity: *2011-03-23 23:42*
+  - Replies: 6
+- [[General Forum/None of us are guilt of this, not at all...|None of us are guilt of this, not at all...]]
+  - Created: *2011-03-18 14:14* by Sarah
+  - Last Activity: *2011-03-22 20:54*
+  - Replies: 8
+- [[General Forum/Intro and question AF1 vs SF|Intro and question: AF1 vs SF]]
+  - Created: *2011-03-21 11:05* by Marcelo
+  - Last Activity: *2011-03-21 14:07*
+  - Replies: 5
+- [[General Forum/Why I Have Not Tried SF|Why I Have Not Tried SF]]
+  - Created: *2011-03-18 19:42* by moises
+  - Last Activity: *2011-03-20 3:50*
+  - Replies: 10
+- [[General Forum/Dismissal question|Dismissal question]]
+  - Created: *2011-03-19 18:52* by Greenchutney
+  - Last Activity: *2011-03-20 22:01*
+  - Replies: 8
+- [[General Forum/Carsten's Questions|Carsten's Questions]]
+  - Created: *2011-03-18 3:26* by Seraphim
+  - Last Activity: *2011-03-19 22:11*
+  - Replies: 12
+- [[General Forum/Where goes work|Where goes work]]
+  - Created: *2011-03-17 22:07* by Alan Baljeu
+  - Last Activity: *2011-03-19 20:38*
+  - Replies: 9
+- [[General Forum/Question for GTDers (current or former)|Question for GTDers (current or former)]]
+  - Created: *2011-03-16 23:37* by Seraphim
+  - Last Activity: *2011-03-19 1:32*
+  - Replies: 24
+- [[General Forum/Snippets of Material Referenced from SF|Snippets of Material Referenced from SF]]
+  - Created: *2011-03-16 23:57* by Seraphim
+  - Last Activity: *2011-03-17 4:54*
+  - Replies: 2
+- [[General Forum/Mark's Contest (Brain Power)|Mark's Contest ("Brain Power")]]
+  - Created: *2011-03-16 1:35* by Seraphim
+  - Last Activity: *2011-03-17 15:44*
+  - Replies: 7
+- [[General Forum/Varying Complexity of work|Varying Complexity of work]]
+  - Created: *2011-03-15 19:46* by Alan Baljeu
+  - Last Activity: *2011-03-17 15:11*
+  - Replies: 8
+- [[General Forum/Daily Check List = Current Page Bookmark|Daily Check List = Current Page Bookmark]]
+  - Created: *2011-03-13 11:42* by Tijl Kindt
+  - Last Activity: *2011-03-17 13:06*
+  - Replies: 13
+- [[General Forum/Super Focus Calendar|Super Focus Calendar]]
+  - Created: *2011-03-12 22:27* by Scott Hutchins
+  - Last Activity: *2011-03-16 20:55*
+  - Replies: 3
+- [[General Forum/Erik in Japan|Erik in Japan?]]
+  - Created: *2011-03-13 18:53* by Seraphim
+  - Last Activity: *2011-03-15 23:30*
+  - Replies: 7
+- [[General Forum/Only 3 hours to go|Only 3 hours to go]]
+  - Created: *2011-03-13 7:15* by Robina
+  - Last Activity: *2011-03-13 7:15*
+  - Replies: 0
+- [[General Forum/SFv3 Play Tag Hack|SFv3: "Play Tag" Hack]]
+  - Created: *2011-03-9 14:25* by weeblog
+  - Last Activity: *2011-03-13 4:05*
+  - Replies: 17
+- [[General Forum/Intense|Intense]]
+  - Created: *2011-03-11 14:52* by DavidC
+  - Last Activity: *2011-03-12 6:23*
+  - Replies: 8
+- [[General Forum/Best Task on my SFv3 list|Best Task on my SFv3 list]]
+  - Created: *2011-03-12 1:15* by Bob Pankratz
+  - Last Activity: *2011-03-12 20:06*
+  - Replies: 4
+- [[General Forum/Captcha Turned Off|Captcha Turned Off]]
+  - Created: *2011-03-10 11:31* by test
+  - Last Activity: *2011-03-11 1:41*
+  - Replies: 3
+- [[General Forum/Consolidated list|Consolidated list]]
+  - Created: *2011-03-9 5:46* by isd
+  - Last Activity: *2011-03-10 7:47*
+  - Replies: 6
+- [[General Forum/Question about reentry of tasks (SF)|Question about reentry of tasks (SF)]]
+  - Created: *2011-03-9 15:44* by Walter
+  - Last Activity: *2011-03-10 20:01*
+  - Replies: 8
+- [[General Forum/Can SF3 handle a two teams situation|Can SF3 handle a "two teams" situation?]]
+  - Created: *2011-03-8 12:03* by Marc (from Brussels)
+  - Last Activity: *2011-03-10 15:59*
+  - Replies: 12
+- [[General Forum/handling somedaymaybe or incubation lists|handling "someday/maybe" or incubation lists]]
+  - Created: *2011-03-7 17:39* by Scott M
+  - Last Activity: *2011-03-9 5:19*
+  - Replies: 17
+- [[General Forum/Survey What goes on your list|Survey: What goes on your list?]]
+  - Created: *2011-03-8 16:21* by Alan Baljeu
+  - Last Activity: *2011-03-9 20:52*
+  - Replies: 11
+- [[General Forum/Going too slow through the list|Going too slow through the list]]
+  - Created: *2011-03-2 2:19* by Seraphim
+  - Last Activity: *2011-03-9 19:15*
+  - Replies: 16
+- [[General Forum/SFv3 examining the mechanics|SFv3 examining the mechanics]]
+  - Created: *2011-03-4 4:14* by Bob Pankratz
+  - Last Activity: *2011-03-9 17:32*
+  - Replies: 17
+- [[General Forum/Does it really go on the next page|Does it really go on the next page?]]
+  - Created: *2011-03-3 16:52* by jFenter
+  - Last Activity: *2011-03-8 18:14*
+  - Replies: 25
+- [[General Forum/Superfocus3 electronic implementations|Superfocus3 electronic implementations?]]
+  - Created: *2011-02-12 4:09* by isd
+  - Last Activity: *2011-03-8 16:51*
+  - Replies: 42
+- [[General Forum/Best of the systems for IT work|Best of the systems for IT work?]]
+  - Created: *2011-03-7 13:56* by Derek
+  - Last Activity: *2011-03-8 16:47*
+  - Replies: 9
+- [[General Forum/Handling recurring non-scheduled activities|Handling recurring non-scheduled activities]]
+  - Created: *2011-03-6 12:27* by Chris Cooper
+  - Last Activity: *2011-03-8 14:59*
+  - Replies: 3
+- [[General Forum/The hm-effect|The "hm"-effect]]
+  - Created: *2011-03-7 16:20* by jens
+  - Last Activity: *2011-03-8 14:31*
+  - Replies: 13
+- [[General Forum/Lots of interruptions, little time again|Lots of interruptions, little time again]]
+  - Created: *2011-03-5 3:10* by Alan Baljeu
+  - Last Activity: *2011-03-8 11:05*
+  - Replies: 35
+- [[General Forum/SF Hacks to use the list|SF: Hacks to use the list]]
+  - Created: *2011-03-6 22:26* by avrum
+  - Last Activity: *2011-03-7 5:34*
+  - Replies: 4
+- [[General Forum/For the Covey7 habit fans (Mac only)|For the Covey/7 habit fans (Mac only)]]
+  - Created: *2011-03-7 16:51* by avrum
+  - Last Activity: *2011-03-7 20:50*
+  - Replies: 3
+- [[General Forum/Longest You have Stuck With a System|Longest You have Stuck With a System]]
+  - Created: *2011-03-3 17:51* by Gerry
+  - Last Activity: *2011-03-7 14:38*
+  - Replies: 22
+- [[General Forum/Confirm Post, and broken Revise feature|"Confirm Post", and broken Revise feature]]
+  - Created: *2011-03-5 16:08* by Seraphim
+  - Last Activity: *2011-03-5 17:29*
+  - Replies: 4
+- [[General Forum/SFv3  GTD|SFv3 / GTD]]
+  - Created: *2011-03-4 3:36* by Bob Pankratz
+  - Last Activity: *2011-03-5 15:32*
+  - Replies: 7
+- [[General Forum/Transitional tasks|Transitional tasks]]
+  - Created: *2011-03-4 2:56* by Alan Baljeu
+  - Last Activity: *2011-03-5 0:16*
+  - Replies: 7
+- [[General Forum/Sources Video Blog Website Updates|Sources Video Blog Website Updates]]
+  - Created: *2010-08-9 12:40* by Erik
+  - Last Activity: *2011-03-4 8:52*
+  - Replies: 64
+- [[General Forum/War and Peace - A Thought Experiment|War and Peace - A Thought Experiment]]
+  - Created: *2011-03-2 15:42* by Laurence
+  - Last Activity: *2011-03-4 2:36*
+  - Replies: 16
+- [[General Forum/Open letter to Mark|Open letter to Mark]]
+  - Created: *2011-02-28 12:39* by Tijl Kindt
+  - Last Activity: *2011-03-4 16:54*
+  - Replies: 29
+- [[General Forum/Recording time spent on projects for invoicing|Recording time spent on projects for invoicing]]
+  - Created: *2011-03-3 19:32* by Alison Reeves
+  - Last Activity: *2011-03-4 14:19*
+  - Replies: 12
+- [[General Forum/HomeOffice Mixed Lists - Dismissal and Column 2 Rules|Home/Office Mixed Lists - Dismissal and Column 2 Rules]]
+  - Created: *2011-02-20 12:40* by Christian G.
+  - Last Activity: *2011-03-3 8:39*
+  - Replies: 10
+- [[General Forum/Home & Work|Home & Work]]
+  - Created: *2011-03-1 14:31* by Scott Hutchins
+  - Last Activity: *2011-03-3 6:34*
+  - Replies: 7
+- [[General Forum/Self-Correcting vs Self-Perpetuating|Self-Correcting vs Self-Perpetuating]]
+  - Created: *2011-03-2 2:40* by Seraphim
+  - Last Activity: *2011-03-3 3:24*
+  - Replies: 27
+- [[General Forum/SUPERFOCUS AND PROJECT|SUPERFOCUS AND PROJECT]]
+  - Created: *2011-02-25 20:25* by FocusGuy.
+  - Last Activity: *2011-03-3 16:46*
+  - Replies: 8
+- [[General Forum/Lots of interruptions, little free time|Lots of interruptions, little free time]]
+  - Created: *2011-03-2 14:27* by Alan Baljeu
+  - Last Activity: *2011-03-3 14:48*
+  - Replies: 21
+- [[General Forum/DWM and 43 Folders|DWM and 43 Folders]]
+  - Created: *2011-03-1 15:39* by Laurence
+  - Last Activity: *2011-03-2 23:00*
+  - Replies: 2
+- [[General Forum/Finally on page two|Finally on page two]]
+  - Created: *2011-02-28 18:51* by jFenter
+  - Last Activity: *2011-03-2 12:17*
+  - Replies: 3
+- [[General Forum/Postponing a Column 2 Task|Postponing a Column 2 Task?]]
+  - Created: *2011-02-26 18:25* by Seraphim
+  - Last Activity: *2011-03-2 11:18*
+  - Replies: 18
+- [[General Forum/C2 for seriously considered tasks only|C2 for seriously considered tasks only]]
+  - Created: *2011-02-28 22:08* by ubi
+  - Last Activity: *2011-03-1 12:33*
+  - Replies: 4
+- [[General Forum/Suggested strategy for SF|Suggested strategy for SF]]
+  - Created: *2011-02-26 16:55* by Alan Baljeu
+  - Last Activity: *2011-02-28 13:12*
+  - Replies: 5
+- [[General Forum/Velocity through the pages and tracking bigger projects|Velocity through the pages and tracking bigger projects]]
+  - Created: *2011-02-25 2:54* by Bob Pankratz
+  - Last Activity: *2011-02-27 2:59*
+  - Replies: 15
+- [[General Forum/When things go weird|When things go weird]]
+  - Created: *2011-02-25 18:20* by Bob Pankratz
+  - Last Activity: *2011-02-27 14:28*
+  - Replies: 3
+- [[General Forum/Rewriting tasks - Autofocus vs Superfocus|Rewriting tasks - Autofocus vs Superfocus]]
+  - Created: *2011-02-25 23:20* by Seraphim
+  - Last Activity: *2011-02-26 18:34*
+  - Replies: 13
+- [[General Forum/Trans Task from C2 to C1|Trans Task from C2 to C1?]]
+  - Created: *2011-02-25 12:58* by jens
+  - Last Activity: *2011-02-26 0:41*
+  - Replies: 10
+- [[General Forum/Dated but not timed tasks|Dated but not timed tasks]]
+  - Created: *2011-02-25 17:54* by Alison Reeves
+  - Last Activity: *2011-02-25 23:10*
+  - Replies: 5
+- [[General Forum/SF3 Projects and Magic Paper|SF3 Projects and Magic Paper]]
+  - Created: *2011-02-23 21:49* by DarrenM
+  - Last Activity: *2011-02-25 21:50*
+  - Replies: 2
+- [[General Forum/Small items|Small items]]
+  - Created: *2011-02-25 10:34* by Juman
+  - Last Activity: *2011-02-25 21:28*
+  - Replies: 4
+- [[General Forum/SFv3 - Started the Day with Active Page full - Problem|SFv3 - Started the Day with Active Page full - Problem]]
+  - Created: *2011-02-24 21:45* by Spike
+  - Last Activity: *2011-02-25 21:21*
+  - Replies: 12
+- [[General Forum/How is your Current setup|How is your Current setup ?]]
+  - Created: *2011-02-22 9:45* by Henrik Ekenberg
+  - Last Activity: *2011-02-25 1:52*
+  - Replies: 23
+- [[General Forum/Waiting For Items|Waiting For Items?]]
+  - Created: *2011-02-23 20:27* by drummergirl
+  - Last Activity: *2011-02-24 23:05*
+  - Replies: 4
+- [[General Forum/Using Column 2 with a ReminderAlarm|Using Column 2 with a Reminder/Alarm]]
+  - Created: *2011-02-24 5:30* by Seraphim
+  - Last Activity: *2011-02-24 19:54*
+  - Replies: 2
+- [[General Forum/SuperFocus - Forthcoming 3rd Revision|SuperFocus - Forthcoming 3rd Revision]]
+  - Created: *2011-01-22 10:57* by Mark Forster
+  - Last Activity: *2011-02-24 18:14*
+  - Replies: 160
+- [[General Forum/The Meaning of Urgent|The Meaning of Urgent]]
+  - Created: *2011-02-24 13:27* by Mark Forster
+  - Last Activity: *2011-02-24 18:02*
+  - Replies: 6
+- [[General Forum/A great tool for timed burstspomodoro technique|A great tool for timed bursts/pomodoro technique?]]
+  - Created: *2011-02-24 15:59* by Daouda
+  - Last Activity: *2011-02-24 15:59*
+  - Replies: 0
+- [[General Forum/How to handle context issues in SF3|How to handle context issues in SF3]]
+  - Created: *2011-02-23 23:46* by David Drake
+  - Last Activity: *2011-02-24 12:17*
+  - Replies: 5
+- [[General Forum/New parents, erratic schedules and SF|New parents, erratic schedules and SF]]
+  - Created: *2011-02-21 16:55* by avrum
+  - Last Activity: *2011-02-24 12:03*
+  - Replies: 18
+- [[General Forum/Toodledo and SFv3 ...|Toodledo and SFv3 ...]]
+  - Created: *2011-02-17 15:55* by sabre23t
+  - Last Activity: *2011-02-23 4:47*
+  - Replies: 6
+- [[General Forum/clogged up column2 creates resistance to the system|clogged up column2 creates resistance to the system?]]
+  - Created: *2011-02-16 23:22* by Seraphim
+  - Last Activity: *2011-02-23 20:23*
+  - Replies: 11
+- [[General Forum/SF helped me get more done...|SF helped me get more done...]]
+  - Created: *2011-02-21 19:38* by malisa
+  - Last Activity: *2011-02-23 12:32*
+  - Replies: 10
+- [[General Forum/Filtering, Urgency and Creativity|Filtering, Urgency and Creativity]]
+  - Created: *2011-02-14 7:00* by Laurence
+  - Last Activity: *2011-02-22 1:29*
+  - Replies: 25
+- [[General Forum/Nice Videos about Time management|Nice Videos about Time management]]
+  - Created: *2011-02-22 18:39* by Henrik Ekenberg
+  - Last Activity: *2011-02-22 19:38*
+  - Replies: 1
+- [[General Forum/Trying to make this work but...|Trying to make this work but...]]
+  - Created: *2011-02-21 18:14* by Bliss149
+  - Last Activity: *2011-02-22 18:08*
+  - Replies: 11
+- [[General Forum/Lefty Focus|Lefty Focus]]
+  - Created: *2011-02-18 15:46* by Alan Baljeu
+  - Last Activity: *2011-02-22 16:30*
+  - Replies: 5
+- [[General Forum/Delete a task anytime|Delete a task anytime]]
+  - Created: *2011-02-17 14:29* by ubi
+  - Last Activity: *2011-02-22 0:30*
+  - Replies: 3
+- [[General Forum/Handling tasks embedded in email|Handling tasks embedded in email]]
+  - Created: *2011-02-17 5:38* by Seraphim
+  - Last Activity: *2011-02-21 16:54*
+  - Replies: 21
+- [[General Forum/The effects of page length|The effects of page length]]
+  - Created: *2011-02-17 23:30* by jFenter
+  - Last Activity: *2011-02-21 15:11*
+  - Replies: 9
+- [[General Forum/at least one pass through the list a day|"at least one pass through the list a day"]]
+  - Created: *2011-02-16 23:32* by Seraphim
+  - Last Activity: *2011-02-18 21:10*
+  - Replies: 18
+- [[General Forum/Treating projects like Superfocus V3|Treating projects like Superfocus V3]]
+  - Created: *2011-02-18 12:47* by FocusGuy.
+  - Last Activity: *2011-02-18 12:58*
+  - Replies: 1
+- [[General Forum/Dismissal when sick - new insight from Mark|Dismissal when sick - new insight from Mark]]
+  - Created: *2011-02-17 17:33* by Seraphim
+  - Last Activity: *2011-02-17 17:33*
+  - Replies: 0
+- [[General Forum/must be actioned (SAFv3 rule 2)|"*must* be actioned" (SAFv3 rule #2)]]
+  - Created: *2011-02-10 5:30* by Seraphim
+  - Last Activity: *2011-02-17 0:28*
+  - Replies: 9
+- [[General Forum/Reconciling Project vs Programme and Organizational vs Continuous|Reconciling Project vs Programme and Organizational vs Continuous]]
+  - Created: *2011-02-15 14:56* by James Levine
+  - Last Activity: *2011-02-16 8:03*
+  - Replies: 7
+- [[General Forum/More columns|More columns]]
+  - Created: *2011-02-15 10:57* by DavidC
+  - Last Activity: *2011-02-16 23:56*
+  - Replies: 3
+- [[General Forum/Free of Backlogs|"Free of Backlogs"]]
+  - Created: *2011-02-16 22:54* by Seraphim
+  - Last Activity: *2011-02-16 22:54*
+  - Replies: 0
+- [[General Forum/Liquid thinking|Liquid thinking]]
+  - Created: *2011-02-14 2:33* by Alan Baljeu
+  - Last Activity: *2011-02-16 16:14*
+  - Replies: 7
+- [[General Forum/What do you put on your list|What do you put on your list?]]
+  - Created: *2011-02-11 12:11* by jens
+  - Last Activity: *2011-02-15 2:27*
+  - Replies: 11
+- [[General Forum/Variation Urgent Tasks on Next Page of SF|Variation: Urgent Tasks on Next Page of SF?]]
+  - Created: *2011-02-12 10:25* by Mark Forster
+  - Last Activity: *2011-02-15 20:39*
+  - Replies: 32
+- [[General Forum/Trying not to tweak...can't help it! Superfocus structure tweak.|Trying not to tweak...can't help it! Superfocus structure tweak.]]
+  - Created: *2011-02-14 10:01* by leon
+  - Last Activity: *2011-02-15 10:48*
+  - Replies: 4
+- [[General Forum/Time blocking or continuous work on AF lists|Time blocking or continuous work on AF lists?]]
+  - Created: *2011-02-13 7:41* by isd
+  - Last Activity: *2011-02-14 1:02*
+  - Replies: 8
+- [[General Forum/Two Lists|Two Lists]]
+  - Created: *2011-02-11 22:43* by Scott Hutchins
+  - Last Activity: *2011-02-14 16:57*
+  - Replies: 3
+- [[General Forum/The beauty of overloading Column 2|The beauty of overloading Column 2]]
+  - Created: *2011-02-10 23:24* by Seraphim
+  - Last Activity: *2011-02-12 8:02*
+  - Replies: 11
+- [[General Forum/Toodledo and DWM ...|Toodledo and DWM ...]]
+  - Created: *2010-12-28 10:00* by sabre23t
+  - Last Activity: *2011-02-12 4:54*
+  - Replies: 5
+- [[General Forum/Where to put unfinished tasks if Column 2 is full|Where to put unfinished tasks if Column 2 is full?]]
+  - Created: *2011-02-10 23:36* by Seraphim
+  - Last Activity: *2011-02-12 3:21*
+  - Replies: 11
+- [[General Forum/SFv3 - What Happens if column 1 is totally done|SFv3 - What Happens if column 1 is totally done?]]
+  - Created: *2011-02-12 1:23* by Erik
+  - Last Activity: *2011-02-12 3:11*
+  - Replies: 2
+- [[General Forum/Startup confusion|Startup confusion]]
+  - Created: *2011-02-12 15:40* by Alan Baljeu
+  - Last Activity: *2011-02-12 21:10*
+  - Replies: 3
+- [[General Forum/SF3 Dismissal Confusion|SF3 Dismissal Confusion]]
+  - Created: *2011-02-12 6:55* by ubi
+  - Last Activity: *2011-02-12 15:53*
+  - Replies: 3
+- [[General Forum/Transition to SF v3|Transition to SF v3]]
+  - Created: *2011-02-8 18:16* by Alan Baljeu
+  - Last Activity: *2011-02-12 14:39*
+  - Replies: 34
+- [[General Forum/AFSF Development & Profiling|AF/SF Development & Profiling]]
+  - Created: *2011-02-9 20:32* by neumatist
+  - Last Activity: *2011-02-10 9:29*
+  - Replies: 11
+- [[General Forum/By George, I think he's done it!|By George, I think he's done it!]]
+  - Created: *2011-02-9 3:46* by Alan Baljeu
+  - Last Activity: *2011-02-10 4:38*
+  - Replies: 7
+- [[General Forum/Whither AF Advance|Whither AF Advance]]
+  - Created: *2011-02-10 11:54* by Marcus
+  - Last Activity: *2011-02-10 12:30*
+  - Replies: 1
+- [[General Forum/DWM extra column|DWM extra column]]
+  - Created: *2011-02-10 11:57* by Laurence
+  - Last Activity: *2011-02-10 12:24*
+  - Replies: 2
+- [[General Forum/Just completed Get Everything Done|Just completed "Get Everything Done"]]
+  - Created: *2011-02-9 9:34* by TK
+  - Last Activity: *2011-02-9 9:34*
+  - Replies: 0
+- [[General Forum/Calendar as Sacred Space|Calendar as Sacred Space?]]
+  - Created: *2011-02-7 21:35* by James Levine
+  - Last Activity: *2011-02-9 6:20*
+  - Replies: 10
+- [[General Forum/AF1 - Moving to the next page and dismissing items|AF1 - Moving to the next page and dismissing items?]]
+  - Created: *2011-02-9 12:26* by Greg
+  - Last Activity: *2011-02-9 13:56*
+  - Replies: 1
+- [[General Forum/Quick 'Kanbanesque' Tweak|Quick 'Kanbanesque' Tweak]]
+  - Created: *2011-02-7 10:43* by Roger J
+  - Last Activity: *2011-02-8 4:44*
+  - Replies: 4
+- [[General Forum/Autofocus Advance|Autofocus Advance]]
+  - Created: *2011-02-6 14:55* by Marcus
+  - Last Activity: *2011-02-8 23:17*
+  - Replies: 22
+- [[General Forum/Reviewing dismissed items|Reviewing dismissed items]]
+  - Created: *2011-02-8 16:09* by Alan Baljeu
+  - Last Activity: *2011-02-8 20:51*
+  - Replies: 3
+- [[General Forum/Appointments into AutoFocus|Appointments into AutoFocus]]
+  - Created: *2011-02-7 22:39* by Mark S
+  - Last Activity: *2011-02-8 0:31*
+  - Replies: 4
+- [[General Forum/Waiting for items in SF3|Waiting for items in SF3?]]
+  - Created: *2011-02-7 22:33* by David Drake
+  - Last Activity: *2011-02-7 22:51*
+  - Replies: 1
+- [[General Forum/Consolidated SF Instructions|Consolidated SF Instructions]]
+  - Created: *2010-11-30 0:37* by ubi
+  - Last Activity: *2011-02-7 22:47*
+  - Replies: 12
+- [[General Forum/Of Tasks and Project Management|Of Tasks and Project Management]]
+  - Created: *2011-02-6 22:43* by Gerry
+  - Last Activity: *2011-02-7 22:46*
+  - Replies: 10
+- [[General Forum/New SAFv3 instructions!|New SAFv3 instructions!]]
+  - Created: *2011-02-7 16:48* by Seraphim
+  - Last Activity: *2011-02-7 22:36*
+  - Replies: 1
+- [[General Forum/DWM.xls - New Version 1.10|DWM.xls - New Version 1.10]]
+  - Created: *2010-07-12 9:58* by Walter
+  - Last Activity: *2011-02-6 14:35*
+  - Replies: 57
+- [[General Forum/Any chance for letting us Beta-test SF3|Any chance for letting us Beta-test SF3?]]
+  - Created: *2011-02-4 18:59* by David Drake
+  - Last Activity: *2011-02-6 11:23*
+  - Replies: 9
+- [[General Forum/Superfocus methodology analysis.|Superfocus methodology analysis.]]
+  - Created: *2011-02-5 14:09* by FocusGuy.
+  - Last Activity: *2011-02-5 14:51*
+  - Replies: 1
+- [[General Forum/What System do you Use right now|What System do you Use right now?]]
+  - Created: *2011-02-1 11:52* by Erik
+  - Last Activity: *2011-02-5 13:45*
+  - Replies: 31
+- [[General Forum/How to Make Your Dreams Come True|How to Make Your Dreams Come True]]
+  - Created: *2011-02-5 4:23* by Ruth Capers
+  - Last Activity: *2011-02-5 11:30*
+  - Replies: 1
+- [[General Forum/Question for Mark, re older booksmaterials|Question for Mark, re: older books/materials]]
+  - Created: *2011-02-1 17:50* by TK
+  - Last Activity: *2011-02-4 17:11*
+  - Replies: 5
+- [[General Forum/Have you ever lost an organizer before|Have you ever lost an organizer before?]]
+  - Created: *2011-01-27 5:21* by nuntym
+  - Last Activity: *2011-02-3 9:38*
+  - Replies: 14
+- [[General Forum/Ideas for Mark to Stress Test SFv3|Ideas for Mark to Stress Test SFv3]]
+  - Created: *2011-02-3 15:39* by Seraphim
+  - Last Activity: *2011-02-3 23:36*
+  - Replies: 11
+- [[General Forum/Auditing commitments|Auditing commitments]]
+  - Created: *2011-02-3 21:36* by Alan Baljeu
+  - Last Activity: *2011-02-3 23:06*
+  - Replies: 2
+- [[General Forum/Paypal Donations!|Paypal Donations!]]
+  - Created: *2011-02-3 18:40* by Seraphim
+  - Last Activity: *2011-02-3 19:00*
+  - Replies: 2
+- [[General Forum/Suddenly have urge to buy a red sweater...|Suddenly have urge to buy a red sweater...]]
+  - Created: *2011-02-3 15:03* by David Drake
+  - Last Activity: *2011-02-3 18:41*
+  - Replies: 7
+- [[General Forum/New System to Eliminate Rewriting|New System to Eliminate Rewriting]]
+  - Created: *2011-02-2 14:15* by 2mc
+  - Last Activity: *2011-02-3 17:38*
+  - Replies: 8
+- [[General Forum/Rules for SuperFocus - 2nd Revision|Rules for SuperFocus - 2nd Revision]]
+  - Created: *2010-11-25 15:55* by Mark Forster
+  - Last Activity: *2011-02-3 15:02*
+  - Replies: 16
+- [[General Forum/Combining DIT and DWM|Combining DIT and DWM]]
+  - Created: *2011-01-18 19:43* by Alex W.
+  - Last Activity: *2011-02-1 23:48*
+  - Replies: 24
+- [[General Forum/Am so excited about the pending release of Superfocus version 3!|Am so excited about the pending release of Superfocus version 3!]]
+  - Created: *2011-01-30 18:48* by David Drake
+  - Last Activity: *2011-02-1 16:14*
+  - Replies: 17
+- [[General Forum/Looking for efficiency - Is it worth to divide the AF list|Looking for efficiency - Is it worth to divide the AF list ?]]
+  - Created: *2011-01-29 9:00* by FocusGuy.
+  - Last Activity: *2011-01-31 20:31*
+  - Replies: 9
+- [[General Forum/Where are AF4R rules|Where are AF4R rules?]]
+  - Created: *2011-01-20 18:49* by Alison Reeves
+  - Last Activity: *2011-01-31 1:21*
+  - Replies: 5
+- [[General Forum/Gatekeeper Goals Forcing oneself to do little and often|Gatekeeper Goals: Forcing oneself to do little and often]]
+  - Created: *2011-01-26 19:24* by nuntym
+  - Last Activity: *2011-01-30 20:08*
+  - Replies: 4
+- [[General Forum/Dealing with addictive distractions|Dealing with addictive distractions?]]
+  - Created: *2011-01-26 15:25* by Tijl Kindt
+  - Last Activity: *2011-01-30 17:38*
+  - Replies: 9
+- [[General Forum/Confused|Confused]]
+  - Created: *2011-01-28 7:24* by TK
+  - Last Activity: *2011-01-29 11:15*
+  - Replies: 15
+- [[General Forum/DWM for Google Spreadsheets|DWM for Google Spreadsheets]]
+  - Created: *2011-01-25 14:56* by Walter
+  - Last Activity: *2011-01-25 22:28*
+  - Replies: 2
+- [[General Forum/Little-and-Often helps with task blindness|Little-and-Often helps with "task blindness"]]
+  - Created: *2011-01-24 15:08* by 2mc
+  - Last Activity: *2011-01-25 20:48*
+  - Replies: 1
+- [[General Forum/AF1 online software|AF1 online software]]
+  - Created: *2011-01-25 1:23* by Rodrigo Juarez
+  - Last Activity: *2011-01-25 1:23*
+  - Replies: 0
+- [[General Forum/The Psychology of Simplicity|The Psychology of Simplicity]]
+  - Created: *2011-01-25 17:05* by jFenter
+  - Last Activity: *2011-01-25 19:13*
+  - Replies: 2
+- [[General Forum/I Took Out the Folder, Now What|I Took Out the Folder, Now What?]]
+  - Created: *2011-01-21 13:57* by Cricket
+  - Last Activity: *2011-01-25 15:48*
+  - Replies: 14
+- [[General Forum/I'm going to experiment with fewer Flags|I'm going to experiment with fewer Flags]]
+  - Created: *2011-01-23 2:34* by 2mc
+  - Last Activity: *2011-01-25 0:54*
+  - Replies: 9
+- [[General Forum/Systems are losing simplicity|Systems are losing simplicity]]
+  - Created: *2011-01-3 17:10* by 2mc
+  - Last Activity: *2011-01-24 3:32*
+  - Replies: 43
+- [[General Forum/Software for any flavor AF|Software for any flavor AF]]
+  - Created: *2011-01-11 14:49* by 2mc
+  - Last Activity: *2011-01-24 13:51*
+  - Replies: 7
+- [[General Forum/Good enough (take 2)|Good enough (take 2)]]
+  - Created: *2011-01-22 14:56* by Alan Baljeu
+  - Last Activity: *2011-01-23 8:39*
+  - Replies: 4
+- [[General Forum/Why isn't dismissal done by intuition|Why isn't dismissal done by intuition?]]
+  - Created: *2011-01-17 23:09* by 2mc
+  - Last Activity: *2011-01-23 2:24*
+  - Replies: 28
+- [[General Forum/AF and DWM (et al.) as techniques, not systems|AF and DWM (et al.) as techniques, not systems]]
+  - Created: *2011-01-22 0:04* by Seraphim
+  - Last Activity: *2011-01-23 1:54*
+  - Replies: 4
+- [[General Forum/For you iPhone users with MS Office . . . .|For you iPhone users with MS Office . . . .]]
+  - Created: *2011-01-18 19:42* by Roger J
+  - Last Activity: *2011-01-22 8:28*
+  - Replies: 6
+- [[General Forum/AF1 & AF4 following active and unfinished tasks|AF1 & AF4 following active and unfinished tasks]]
+  - Created: *2011-01-18 18:22* by FocusGuy.
+  - Last Activity: *2011-01-21 18:04*
+  - Replies: 1
+- [[General Forum/Mark's updated pages|Mark's updated pages]]
+  - Created: *2011-01-17 15:00* by Alan Baljeu
+  - Last Activity: *2011-01-21 16:07*
+  - Replies: 5
+- [[General Forum/Any changes forthcoming for AF4R|Any changes forthcoming for AF4R?]]
+  - Created: *2011-01-20 18:50* by David Drake
+  - Last Activity: *2011-01-20 22:05*
+  - Replies: 2
+- [[General Forum/Apparent Sensibility|Apparent Sensibility]]
+  - Created: *2011-01-17 23:23* by Alan Baljeu
+  - Last Activity: *2011-01-20 17:18*
+  - Replies: 7
+- [[General Forum/Not much more to say|Not much more to say]]
+  - Created: *2011-01-13 14:17* by Alan Baljeu
+  - Last Activity: *2011-01-18 20:11*
+  - Replies: 35
+- [[General Forum/Envisioning the imminent|Envisioning the imminent]]
+  - Created: *2011-01-13 2:17* by nuntym
+  - Last Activity: *2011-01-18 16:17*
+  - Replies: 8
+- [[General Forum/Back to DWM|Back to DWM]]
+  - Created: *2011-01-14 13:10* by Sarah
+  - Last Activity: *2011-01-18 15:09*
+  - Replies: 13
+- [[General Forum/My Paper System|My Paper System]]
+  - Created: *2011-01-7 8:48* by Pascal
+  - Last Activity: *2011-01-17 17:00*
+  - Replies: 15
+- [[General Forum/Autofocus Application|Autofocus Application]]
+  - Created: *2011-01-14 10:56* by Thomas
+  - Last Activity: *2011-01-15 2:52*
+  - Replies: 2
+- [[General Forum/Accepting what is|Accepting what is]]
+  - Created: *2011-01-13 11:42* by Chris Cooper
+  - Last Activity: *2011-01-13 11:42*
+  - Replies: 0
+- [[General Forum/Joyexcitement is the next thing to do|Joy/excitement is the next thing to do]]
+  - Created: *2010-12-30 20:39* by michael
+  - Last Activity: *2011-01-12 10:49*
+  - Replies: 3
+- [[General Forum/AF and Omnifocus - digital solution|AF and Omnifocus - digital solution]]
+  - Created: *2011-01-1 14:58* by FocusGuy.
+  - Last Activity: *2011-01-10 19:01*
+  - Replies: 10
+- [[General Forum/An AF1-like Calendar|An AF1-like Calendar]]
+  - Created: *2011-01-3 19:35* by 2mc
+  - Last Activity: *2011-01-7 18:25*
+  - Replies: 4
+- [[General Forum/Delegation...|Delegation...]]
+  - Created: *2011-01-5 18:15* by jFenter
+  - Last Activity: *2011-01-5 23:05*
+  - Replies: 7
+- [[General Forum/Projects in AF4R|Projects in AF4R?]]
+  - Created: *2010-12-26 15:37* by Tijl Kindt
+  - Last Activity: *2011-01-4 15:52*
+  - Replies: 9
+- [[General Forum/iPad for Christmas!|iPad for Christmas!]]
+  - Created: *2010-12-14 22:11* by ElynnWQ
+  - Last Activity: *2011-01-3 20:18*
+  - Replies: 15
+- [[General Forum/Sorting project pages by date and by name|Sorting project pages by date and by name]]
+  - Created: *2011-01-3 18:43* by Alan Baljeu
+  - Last Activity: *2011-01-3 18:43*
+  - Replies: 0
+- [[General Forum/Essential focus|Essential focus]]
+  - Created: *2011-01-2 0:54* by Alan Baljeu
+  - Last Activity: *2011-01-3 10:26*
+  - Replies: 3
+- [[General Forum/Develop software|Develop software]]
+  - Created: *2011-01-2 14:02* by Rodrigo Juarez
+  - Last Activity: *2011-01-2 22:58*
+  - Replies: 1
+- [[General Forum/My Autofocus Setup with Virtual.nu|My Autofocus Setup with Virtual.nu]]
+  - Created: *2011-01-2 16:07* by Henrik Ekenberg
+  - Last Activity: *2011-01-2 16:07*
+  - Replies: 0
+- [[General Forum/Happy New Year!|Happy New Year!]]
+  - Created: *2011-01-1 5:46* by Seraphim
+  - Last Activity: *2011-01-1 13:42*
+  - Replies: 4
+- [[General Forum/My current task management system AF4R+3TS (sorta)|My current task management system: AF4R+3TS (sorta)]]
+  - Created: *2010-12-28 0:14* by nuntym
+  - Last Activity: *2010-12-28 2:31*
+  - Replies: 1
+- [[General Forum/How to Handle Recurring Tasks and Delegation in 3-T AF4 and Variants|How to Handle Recurring Tasks and Delegation in 3-T AF4 and Variants]]
+  - Created: *2010-12-27 5:44* by Christoph Dollis
+  - Last Activity: *2010-12-28 23:59*
+  - Replies: 2
+- [[General Forum/A Wish of Nice Holidays!|A Wish of Nice Holidays!]]
+  - Created: *2010-12-25 14:37* by Erik
+  - Last Activity: *2010-12-26 18:06*
+  - Replies: 3
+- [[General Forum/AF4R-2|AF4R-2 ?]]
+  - Created: *2010-12-23 18:15* by FocusGuy.
+  - Last Activity: *2010-12-24 9:04*
+  - Replies: 5
+- [[General Forum/Two dismissals in a row...|Two dismissals in a row...]]
+  - Created: *2010-12-21 2:26* by Sarah
+  - Last Activity: *2010-12-21 2:26*
+  - Replies: 0
+- [[General Forum/From the beginning...|From the beginning...]]
+  - Created: *2010-12-20 16:17* by jFenter
+  - Last Activity: *2010-12-21 21:58*
+  - Replies: 9
+- [[General Forum/Task Management vs. Project Management|Task Management vs. Project Management]]
+  - Created: *2010-12-21 16:49* by jFenter
+  - Last Activity: *2010-12-21 20:51*
+  - Replies: 2
+- [[General Forum/The Billionaire Productivity Secret|The Billionaire Productivity Secret]]
+  - Created: *2010-12-14 16:26* by Seraphim
+  - Last Activity: *2010-12-20 13:54*
+  - Replies: 8
+- [[General Forum/AF and intuition, urgent and unfinished tasks|AF and intuition, urgent and unfinished tasks]]
+  - Created: *2010-12-16 14:12* by FocusGuy.
+  - Last Activity: *2010-12-18 1:57*
+  - Replies: 3
+- [[General Forum/Why Systems Breakdown|Why Systems Breakdown]]
+  - Created: *2010-12-14 18:52* by Gerry
+  - Last Activity: *2010-12-16 7:35*
+  - Replies: 10
+- [[General Forum/Life post-AFDWM... my new workflow with DIY sheet on plannerisms.com|Life post-AF/DWM... my new workflow with DIY sheet on plannerisms.com]]
+  - Created: *2010-12-14 22:07* by avrum
+  - Last Activity: *2010-12-15 17:35*
+  - Replies: 4
+- [[General Forum/AF4R, Superfocus, and changing priorities|AF4R, Superfocus, and changing priorities]]
+  - Created: *2010-12-13 22:13* by David Drake
+  - Last Activity: *2010-12-15 14:42*
+  - Replies: 3
+- [[General Forum/Triple Task|Triple Task]]
+  - Created: *2010-11-16 16:23* by Gerry
+  - Last Activity: *2010-12-15 0:17*
+  - Replies: 36
+- [[General Forum/PC Discipline|PC Discipline]]
+  - Created: *2010-12-14 15:37* by Kudos
+  - Last Activity: *2010-12-14 15:37*
+  - Replies: 0
+- [[General Forum/AF4R after one dismissal|AF4R after one dismissal]]
+  - Created: *2010-12-9 13:52* by Sarah
+  - Last Activity: *2010-12-13 2:20*
+  - Replies: 18
+- [[General Forum/AF- Tips for 2011|AF- Tips for 2011]]
+  - Created: *2010-12-13 12:16* by FocusGuy.
+  - Last Activity: *2010-12-13 12:16*
+  - Replies: 0
+- [[General Forum/DMW.xls - New Version 1.1.2|DMW.xls - New Version 1.1.2]]
+  - Created: *2010-12-6 15:32* by Walter
+  - Last Activity: *2010-12-12 1:04*
+  - Replies: 4
+- [[General Forum/Promised AF4 Revision|Promised AF4 Revision]]
+  - Created: *2010-12-3 8:37* by Mark Forster
+  - Last Activity: *2010-12-11 22:51*
+  - Replies: 108
+- [[General Forum/AF1 with New (N) Recurring (R) Unfinished (U)|AF1 with New (N) Recurring (R) Unfinished (U)]]
+  - Created: *2010-12-10 12:50* by leon
+  - Last Activity: *2010-12-11 22:22*
+  - Replies: 10
+- [[General Forum/3 modes of self management|3 modes of self management?]]
+  - Created: *2010-12-10 13:00* by leon
+  - Last Activity: *2010-12-10 17:47*
+  - Replies: 4
+- [[General Forum/DWM revision|DWM revision]]
+  - Created: *2010-12-8 22:16* by DavidC
+  - Last Activity: *2010-12-9 8:37*
+  - Replies: 2
+- [[General Forum/Eriksss|Eriksss]]
+  - Created: *2010-12-7 23:51* by Erik
+  - Last Activity: *2010-12-9 16:30*
+  - Replies: 13
+- [[General Forum/Some AF4r Questions|Some AF4r Questions]]
+  - Created: *2010-12-7 18:51* by ErikMN
+  - Last Activity: *2010-12-8 19:02*
+  - Replies: 3
+- [[General Forum/AF4 Revised (AF4R) on Excel.|AF4 Revised (AF4R) on Excel.]]
+  - Created: *2010-12-7 13:17* by FocusGuy.
+  - Last Activity: *2010-12-7 15:29*
+  - Replies: 1
+- [[General Forum/SUPER FOCUS & AF4 -  = SUPER AUTO FOCUS 4|SUPER FOCUS & AF4 - > = SUPER AUTO FOCUS 4]]
+  - Created: *2010-12-4 7:57* by FocusGuy.
+  - Last Activity: *2010-12-6 8:47*
+  - Replies: 6
+- [[General Forum/Super DWM|Super DWM]]
+  - Created: *2010-11-15 6:46* by Laurence
+  - Last Activity: *2010-12-6 5:12*
+  - Replies: 17
+- [[General Forum/Revised AF4 with FocusPad|Revised AF4 with FocusPad]]
+  - Created: *2010-12-5 17:32* by Tijl Kindt
+  - Last Activity: *2010-12-6 3:24*
+  - Replies: 1
+- [[General Forum/Quick Question|Quick Question]]
+  - Created: *2010-12-4 16:34* by BryanR
+  - Last Activity: *2010-12-6 21:01*
+  - Replies: 8
+- [[General Forum/Task-onomy|Task-onomy]]
+  - Created: *2010-12-3 15:12* by RogerL
+  - Last Activity: *2010-12-6 14:19*
+  - Replies: 7
+- [[General Forum/Differences between SAF and AF4 Revised|Differences between SAF and AF4 Revised]]
+  - Created: *2010-12-4 7:08* by Erik
+  - Last Activity: *2010-12-5 13:50*
+  - Replies: 5
+- [[General Forum/Electronic SuperFocus|Electronic SuperFocus]]
+  - Created: *2010-11-17 13:53* by Frank
+  - Last Activity: *2010-12-3 22:23*
+  - Replies: 12
+- [[General Forum/Tips for using my project system|Tips for using my project system]]
+  - Created: *2010-11-27 17:55* by Alan Baljeu
+  - Last Activity: *2010-12-3 16:32*
+  - Replies: 14
+- [[General Forum/Umberto Eco on lists|Umberto Eco on lists]]
+  - Created: *2010-11-30 15:27* by Vegheadjones
+  - Last Activity: *2010-12-3 14:18*
+  - Replies: 10
+- [[General Forum/DWM2 Doing Days vs. Non-Doing Days|DWM2: Doing Days vs. Non-Doing Days]]
+  - Created: *2010-12-2 16:59* by Kiwi Erik
+  - Last Activity: *2010-12-2 20:46*
+  - Replies: 2
+- [[General Forum/Dismissal question using SAF|Dismissal question using SAF]]
+  - Created: *2010-11-30 20:27* by Vegheadjones
+  - Last Activity: *2010-12-1 14:11*
+  - Replies: 5
+- [[General Forum/Now Habit by Neil Fiore|Now Habit by Neil Fiore]]
+  - Created: *2010-07-1 10:38* by Simon H
+  - Last Activity: *2010-11-30 14:46*
+  - Replies: 12
+- [[General Forum/My project system for DWMAF|My project system for DWM/AF]]
+  - Created: *2010-11-27 17:18* by Alan Baljeu
+  - Last Activity: *2010-11-30 13:47*
+  - Replies: 11
+- [[General Forum/Super Auto 'Doom' Focus Everything Tomorrow|Super Auto 'Doom' Focus Everything Tomorrow]]
+  - Created: *2010-11-23 15:20* by Alan Baljeu
+  - Last Activity: *2010-11-29 13:33*
+  - Replies: 23
+- [[General Forum/OpenID simplify registration on the forum|OpenID: simplify registration on the forum]]
+  - Created: *2010-11-27 19:19* by sindikat
+  - Last Activity: *2010-11-28 10:04*
+  - Replies: 4
+- [[General Forum/Procrastination not confined to unpleasant tasks|Procrastination not confined to unpleasant tasks]]
+  - Created: *2010-11-24 8:58* by DavidC
+  - Last Activity: *2010-11-26 20:58*
+  - Replies: 5
+- [[General Forum/Revised Rules for SuperFocus|Revised Rules for SuperFocus]]
+  - Created: *2010-11-14 17:13* by Mark Forster
+  - Last Activity: *2010-11-26 0:41*
+  - Replies: 43
+- [[General Forum/'Completed in a day' AF4|'Completed in a day' AF4]]
+  - Created: *2010-11-23 14:35* by leon
+  - Last Activity: *2010-11-24 23:59*
+  - Replies: 15
+- [[General Forum/At last, I am at peace...for the moment ;)|At last, I am at peace...for the moment ;)]]
+  - Created: *2010-11-19 18:21* by nuntym
+  - Last Activity: *2010-11-24 17:33*
+  - Replies: 19
+- [[General Forum/AF4 for Android devices|AF4 for Android devices]]
+  - Created: *2010-11-22 4:16* by Shawn
+  - Last Activity: *2010-11-22 4:16*
+  - Replies: 0
+- [[General Forum/Useful MF forum feature|Useful MF forum feature]]
+  - Created: *2010-11-22 14:13* by DS
+  - Last Activity: *2010-11-22 23:39*
+  - Replies: 1
+- [[General Forum/Can I Pro-Actively Declare the Coming Week a Backlog|Can I Pro-Actively Declare the Coming Week a Backlog?]]
+  - Created: *2010-11-22 17:30* by Cricket
+  - Last Activity: *2010-11-22 21:54*
+  - Replies: 4
+- [[General Forum/Which system should I use considering my challenge|Which system should I use considering my challenge]]
+  - Created: *2010-11-17 21:20* by Gadgety
+  - Last Activity: *2010-11-22 17:48*
+  - Replies: 14
+- [[General Forum/SuperFocus gives you control|SuperFocus gives you control]]
+  - Created: *2010-11-21 18:30* by Alan Baljeu
+  - Last Activity: *2010-11-22 14:11*
+  - Replies: 2
+- [[General Forum/My system lot of GTD, Little of AF1|My system lot of GTD, Little of AF1]]
+  - Created: *2010-11-20 13:36* by FocusGuy.
+  - Last Activity: *2010-11-21 18:21*
+  - Replies: 7
+- [[General Forum/Know any tenors|Know any tenors?]]
+  - Created: *2010-11-20 7:59* by Laurence
+  - Last Activity: *2010-11-20 7:59*
+  - Replies: 0
+- [[General Forum/DWM 2|DWM 2]]
+  - Created: *2010-11-20 17:58* by leon
+  - Last Activity: *2010-11-20 19:31*
+  - Replies: 2
+- [[General Forum/How little, how often, and how many|How little, how often, and how many?]]
+  - Created: *2010-11-17 18:55* by Alan Baljeu
+  - Last Activity: *2010-11-18 9:32*
+  - Replies: 5
+- [[General Forum/Away until Sunday Evening|Away until Sunday Evening]]
+  - Created: *2010-11-18 9:13* by Mark Forster
+  - Last Activity: *2010-11-18 9:13*
+  - Replies: 0
+- [[General Forum/Thoroughly Confused|Thoroughly Confused]]
+  - Created: *2010-11-18 2:47* by Mark T
+  - Last Activity: *2010-11-18 18:02*
+  - Replies: 3
+- [[General Forum/They're Making Good Paper Products Again. Yay!|They're Making Good Paper Products Again. Yay!]]
+  - Created: *2010-11-6 22:15* by Cricket
+  - Last Activity: *2010-11-17 7:17*
+  - Replies: 11
+- [[General Forum/Tools of the trade|Tools of the trade]]
+  - Created: *2010-11-14 21:56* by Alison Reeves
+  - Last Activity: *2010-11-17 13:04*
+  - Replies: 23
+- [[General Forum/Does anyone else have this problem|Does anyone else have this problem?]]
+  - Created: *2010-11-15 16:35* by Alison Reeves
+  - Last Activity: *2010-11-16 7:04*
+  - Replies: 12
+- [[General Forum/Was it Here If so, exactly where|Was it Here? If so, exactly where?]]
+  - Created: *2010-11-16 1:13* by Cricket
+  - Last Activity: *2010-11-16 1:13*
+  - Replies: 0
+- [[General Forum/Tricking myself to ignore the trivia|Tricking myself to ignore the trivia]]
+  - Created: *2010-11-15 22:21* by Seraphim
+  - Last Activity: *2010-11-16 14:08*
+  - Replies: 4
+- [[General Forum/Time based systems (DWM vs. DWM2)|Time based systems (DWM vs. DWM2)]]
+  - Created: *2010-11-3 10:31* by paco_pepe
+  - Last Activity: *2010-11-15 18:11*
+  - Replies: 32
+- [[General Forum/Consolidated SAF Instructions|Consolidated SAF Instructions]]
+  - Created: *2010-11-13 22:42* by ubi
+  - Last Activity: *2010-11-15 17:34*
+  - Replies: 20
+- [[General Forum/How big is your list|How big is your list?]]
+  - Created: *2010-11-15 0:00* by Alan Baljeu
+  - Last Activity: *2010-11-15 14:43*
+  - Replies: 12
+- [[General Forum/Rules for Super AutoFocus|Rules for Super AutoFocus]]
+  - Created: *2010-11-12 19:37* by Mark Forster
+  - Last Activity: *2010-11-14 11:41*
+  - Replies: 31
+- [[General Forum/My System|My System]]
+  - Created: *2010-11-3 17:21* by Alan Baljeu
+  - Last Activity: *2010-11-13 22:26*
+  - Replies: 36
+- [[General Forum/Can my favourite TM system be improved|Can my favourite TM system be improved?]]
+  - Created: *2010-11-9 15:46* by Mark Forster
+  - Last Activity: *2010-11-12 2:38*
+  - Replies: 14
+- [[General Forum/Super AF1 Objectives|Super AF1 Objectives]]
+  - Created: *2010-11-12 8:23* by Mark Forster
+  - Last Activity: *2010-11-12 19:33*
+  - Replies: 14
+- [[General Forum/Discovering one's own goals|Discovering one's own goals]]
+  - Created: *2010-10-10 8:17* by Chris Cooper
+  - Last Activity: *2010-11-11 11:58*
+  - Replies: 35
+- [[General Forum/The 1 Item List|The 1 Item List]]
+  - Created: *2010-11-10 2:48* by ElynnWQ
+  - Last Activity: *2010-11-10 11:56*
+  - Replies: 3
+- [[General Forum/Triple task system....a question|Triple task system....a question]]
+  - Created: *2010-11-3 13:00* by David Drake
+  - Last Activity: *2010-11-10 0:27*
+  - Replies: 50
+- [[General Forum/A digitalanalog hybrid DWM & ZTD using Daylite & a Moleskine journal|A digital/analog hybrid: DWM & ZTD using Daylite & a Moleskine journal]]
+  - Created: *2010-10-31 21:14* by avrum
+  - Last Activity: *2010-11-5 20:11*
+  - Replies: 4
+- [[General Forum/Mark's new DWM scheme (DWM2)|Mark's new DWM scheme (DWM2?)]]
+  - Created: *2010-10-28 19:44* by nuntym
+  - Last Activity: *2010-11-3 17:19*
+  - Replies: 44
+- [[General Forum/Mark's favorite system, and ours|Mark's favorite system, and ours]]
+  - Created: *2010-10-25 20:13* by ubi
+  - Last Activity: *2010-11-1 7:22*
+  - Replies: 19
+- [[General Forum/AutofocusGtd with Omnifocus - go on a digital system|Autofocus/Gtd with Omnifocus - go on a digital system]]
+  - Created: *2010-11-1 14:01* by FocusGuy.
+  - Last Activity: *2010-11-1 17:05*
+  - Replies: 2
+- [[General Forum/Autofocus on CC Things|Autofocus on CC Things]]
+  - Created: *2010-10-27 9:30* by richard
+  - Last Activity: *2010-10-31 13:35*
+  - Replies: 4
+- [[General Forum/Up, Down, or Out|Up, Down, or Out]]
+  - Created: *2010-10-26 14:44* by Alan Baljeu
+  - Last Activity: *2010-10-29 15:48*
+  - Replies: 4
+- [[General Forum/DWM when you just can't keep up|DWM when you just can't keep up]]
+  - Created: *2010-10-27 17:05* by Sarah
+  - Last Activity: *2010-10-28 13:05*
+  - Replies: 4
+- [[General Forum/An attempt to use resistance as a guide in AF|An attempt to use resistance as a guide in AF]]
+  - Created: *2010-10-21 20:54* by nuntym
+  - Last Activity: *2010-10-26 4:04*
+  - Replies: 10
+- [[General Forum/Team Focus|Team Focus?]]
+  - Created: *2010-10-14 18:54* by Alan Baljeu
+  - Last Activity: *2010-10-26 0:53*
+  - Replies: 10
+- [[General Forum/Some encouragement and inspirations for those who need them...|Some encouragement and inspirations for those who need them...]]
+  - Created: *2010-10-12 6:25* by nuntym
+  - Last Activity: *2010-10-19 4:37*
+  - Replies: 11
+- [[General Forum/My AF4 Tweak; or, How I Decluttered My AF4|My AF4 Tweak; or, How I Decluttered My AF4]]
+  - Created: *2010-10-1 18:14* by nuntym
+  - Last Activity: *2010-10-18 19:23*
+  - Replies: 25
+- [[General Forum/Mark's New System|Mark's New System]]
+  - Created: *2010-10-16 13:24* by Erik
+  - Last Activity: *2010-10-18 11:20*
+  - Replies: 7
+- [[General Forum/AF digital - Test on .page (=word)|AF digital - Test on .page (=word)]]
+  - Created: *2010-10-9 7:34* by FocusGuy.
+  - Last Activity: *2010-10-16 2:02*
+  - Replies: 18
+- [[General Forum/AF & projects; or, throw away your project lists and fully trust AF!|AF & projects; or, throw away your project lists and fully trust AF!]]
+  - Created: *2010-10-6 17:47* by nuntym
+  - Last Activity: *2010-10-15 5:54*
+  - Replies: 18
+- [[General Forum/Digital or Paper, or both|Digital or Paper, or both?]]
+  - Created: *2010-10-15 11:16* by Roger J
+  - Last Activity: *2010-10-15 19:42*
+  - Replies: 4
+- [[General Forum/Checklist concise and meaningful|Checklist: concise and meaningful]]
+  - Created: *2010-10-13 10:55* by Roger J
+  - Last Activity: *2010-10-13 18:37*
+  - Replies: 4
+- [[General Forum/One at a time, or little and often|One at a time, or little and often?]]
+  - Created: *2010-10-9 14:13* by Alan Baljeu
+  - Last Activity: *2010-10-13 12:33*
+  - Replies: 10
+- [[General Forum/Using hungers to overcome resistence|Using "hungers" to overcome resistence]]
+  - Created: *2010-10-4 11:54* by Alan Baljeu
+  - Last Activity: *2010-10-13 0:18*
+  - Replies: 6
+- [[General Forum/Realization Even if it wasn't a good 15 minutes, it's over|Realization: Even if it wasn't a good 15 minutes, it's over]]
+  - Created: *2010-10-8 18:45* by Cricket
+  - Last Activity: *2010-10-9 7:14*
+  - Replies: 3
+- [[General Forum/How do you track your productivity|How do you track your productivity?]]
+  - Created: *2010-09-15 23:31* by TK
+  - Last Activity: *2010-10-9 3:33*
+  - Replies: 39
+- [[General Forum/AF4 and IPad|AF4 and IPad]]
+  - Created: *2010-09-30 16:56* by John Savage
+  - Last Activity: *2010-10-9 14:20*
+  - Replies: 15
+- [[General Forum/AF4 how does it work for you|AF4 how does it work for you ?]]
+  - Created: *2010-09-23 13:50* by Jupiter
+  - Last Activity: *2010-10-9 10:10*
+  - Replies: 22
+- [[General Forum/DWM with the 13 Month Calendar|DWM with the 13 Month Calendar]]
+  - Created: *2010-10-3 13:49* by Erik
+  - Last Activity: *2010-10-7 23:36*
+  - Replies: 3
+- [[General Forum/DWM within a small moleskine notebook|DWM within a small moleskine notebook]]
+  - Created: *2010-10-3 12:26* by wowi
+  - Last Activity: *2010-10-6 7:45*
+  - Replies: 8
+- [[General Forum/Trying to adapt DWM (AF5) as AF4 - Following project digital|Trying to adapt DWM (AF5) as AF4 - Following project digital]]
+  - Created: *2010-10-6 7:29* by FocusGuy.
+  - Last Activity: *2010-10-6 18:01*
+  - Replies: 3
+- [[General Forum/Thanks for the Membership!|Thanks for the Membership!]]
+  - Created: *2010-09-27 13:28* by Erik
+  - Last Activity: *2010-10-4 0:11*
+  - Replies: 10
+- [[General Forum/Mark - What system are you using nowadays|Mark - What system are you using nowadays?]]
+  - Created: *2010-10-2 5:07* by Seraphim
+  - Last Activity: *2010-10-2 5:07*
+  - Replies: 0
+- [[General Forum/My house as a closed list|My house as a closed list]]
+  - Created: *2010-09-25 22:47* by Alan Baljeu
+  - Last Activity: *2010-10-1 20:17*
+  - Replies: 8
+- [[General Forum/Projects binder, and tickler hack|Projects binder, and tickler hack]]
+  - Created: *2010-09-21 18:08* by Alan Baljeu
+  - Last Activity: *2010-10-1 17:48*
+  - Replies: 5
+- [[General Forum/The Essence of DWM and AutoFocus|The Essence of DWM and AutoFocus]]
+  - Created: *2010-09-25 15:37* by Alan Baljeu
+  - Last Activity: *2010-10-1 17:33*
+  - Replies: 18
+- [[General Forum/Delete 80% of your list|Delete 80% of your list?]]
+  - Created: *2010-09-28 21:58* by Alan Baljeu
+  - Last Activity: *2010-09-30 16:40*
+  - Replies: 6
+- [[General Forum/Understanding work|Understanding work]]
+  - Created: *2010-09-16 22:40* by Alan Baljeu
+  - Last Activity: *2010-09-27 11:04*
+  - Replies: 21
+- [[General Forum/iPhone apps for AF|iPhone apps for AF]]
+  - Created: *2010-09-22 10:31* by acedia
+  - Last Activity: *2010-09-24 9:57*
+  - Replies: 6
+- [[General Forum/Free Ebooks|Free Ebooks]]
+  - Created: *2010-09-20 15:49* by Gerry
+  - Last Activity: *2010-09-24 3:59*
+  - Replies: 7
+- [[General Forum/Mark gets top billing at unclutterer!|Mark gets top billing at unclutterer!]]
+  - Created: *2010-09-23 13:09* by Sarah
+  - Last Activity: *2010-09-24 2:48*
+  - Replies: 4
+- [[General Forum/Systematically paying attention to the part of ourself that has the wisdom to make the best choice|Systematically paying attention to the part of ourself that has the wisdom to make the best choice]]
+  - Created: *2010-05-5 20:22* by Seraphim
+  - Last Activity: *2010-09-22 9:59*
+  - Replies: 13
+- [[General Forum/I'm back!|I'm back!]]
+  - Created: *2010-09-14 15:22* by Mark Forster
+  - Last Activity: *2010-09-22 21:53*
+  - Replies: 27
+- [[General Forum/NewSpam Responses to Old TopicsThreads|New/Spam Responses to Old Topics/Threads]]
+  - Created: *2010-09-22 10:07* by Roger J
+  - Last Activity: *2010-09-22 12:54*
+  - Replies: 2
+- [[General Forum/AutofocusAHK - A Quick'n'Dirty AF application|AutofocusAHK - A Quick'n'Dirty AF application]]
+  - Created: *2009-08-21 1:57* by Andreas Hofmann
+  - Last Activity: *2010-09-20 16:46*
+  - Replies: 74
+- [[General Forum/The best book on motivation|The best book on motivation]]
+  - Created: *2010-01-20 8:33* by Eugene
+  - Last Activity: *2010-09-20 16:33*
+  - Replies: 5
+- [[General Forum/Trouble shooting|Trouble shooting]]
+  - Created: *2010-09-16 3:44* by Alan Baljeu
+  - Last Activity: *2010-09-20 16:25*
+  - Replies: 4
+- [[General Forum/My Tweak - or Unicycles and Tandems!|My Tweak - or Unicycles and Tandems!]]
+  - Created: *2009-05-4 16:58* by Christine B
+  - Last Activity: *2010-09-19 6:47*
+  - Replies: 38
+- [[General Forum/If I'm Going to Work on it Anyways|If I'm Going to Work on it Anyways]]
+  - Created: *2010-09-17 20:53* by Cricket
+  - Last Activity: *2010-09-17 20:53*
+  - Replies: 0
+- [[General Forum/Spam|Spam]]
+  - Created: *2010-08-20 9:32* by Mark Forster
+  - Last Activity: *2010-09-16 9:48*
+  - Replies: 12
+- [[General Forum/Re-Entry of Recurring Tasks in DWM|Re-Entry of Recurring Tasks in DWM]]
+  - Created: *2010-08-29 22:48* by Seraphim
+  - Last Activity: *2010-09-15 22:14*
+  - Replies: 19
+- [[General Forum/Single Professional mom -- any suggestions with time|Single Professional mom -- any suggestions with time?]]
+  - Created: *2010-09-9 22:00* by Wendy Sue Noah
+  - Last Activity: *2010-09-14 22:35*
+  - Replies: 2
+- [[General Forum/Desired Outcomes Implementation Technology (Do It) with Do It Tommorow Principles.|Desired Outcomes Implementation Technology (Do It) with Do It Tommorow Principles.]]
+  - Created: *2010-09-11 22:35* by Leon
+  - Last Activity: *2010-09-14 19:46*
+  - Replies: 2
+- [[General Forum/Too much Spam!|Too much Spam!]]
+  - Created: *2010-09-11 14:33* by smileypete
+  - Last Activity: *2010-09-12 6:03*
+  - Replies: 5
+- [[General Forum/New version of the Action Machine|New version of the Action Machine]]
+  - Created: *2009-05-20 19:58* by David Drake
+  - Last Activity: *2010-09-12 18:50*
+  - Replies: 16
+- [[General Forum/Happy birthday AF4!|Happy birthday AF4!]]
+  - Created: *2010-09-4 21:57* by Alan Baljeu
+  - Last Activity: *2010-09-10 17:49*
+  - Replies: 14
+- [[General Forum/DWM - I return|DWM - I return]]
+  - Created: *2010-09-5 15:55* by Avrum
+  - Last Activity: *2010-09-8 16:10*
+  - Replies: 7
+- [[General Forum/treasure hunting  why time management will never work|treasure hunting / why time management will never work]]
+  - Created: *2010-09-3 4:28* by Alan Baljeu
+  - Last Activity: *2010-09-3 21:00*
+  - Replies: 3
+- [[General Forum/Discipline vs Motivation|Discipline vs Motivation]]
+  - Created: *2010-08-31 21:19* by Hindsight
+  - Last Activity: *2010-09-1 17:09*
+  - Replies: 3
+- [[General Forum/Focused reading|Focused reading]]
+  - Created: *2010-08-30 3:25* by Alan Baljeu
+  - Last Activity: *2010-08-31 18:31*
+  - Replies: 7
+- [[General Forum/DWM Newbie|DWM Newbie]]
+  - Created: *2010-08-30 19:14* by Ephi
+  - Last Activity: *2010-08-31 14:35*
+  - Replies: 4
+- [[General Forum/Treacle Theory|Treacle Theory]]
+  - Created: *2010-08-28 2:22* by Alan Baljeu
+  - Last Activity: *2010-08-30 5:51*
+  - Replies: 4
+- [[General Forum/Leupold|Leupold]]
+  - Created: *2010-08-27 7:21* by LeupoldEst
+  - Last Activity: *2010-08-27 7:21*
+  - Replies: 0
+- [[General Forum/When is it Appropriate to Extend the Deadline to Make a Decsion|When is it Appropriate to Extend the Deadline to Make a Decsion?]]
+  - Created: *2010-08-18 2:21* by Mark T
+  - Last Activity: *2010-08-27 5:24*
+  - Replies: 9
+- [[General Forum/Productivity in 11 Words|"Productivity in 11 Words"]]
+  - Created: *2010-01-28 19:39* by Sarah
+  - Last Activity: *2010-08-27 17:13*
+  - Replies: 23
+- [[General Forum/Forced back from AF1 to DIT by Lean|Forced back from AF1 to DIT by Lean]]
+  - Created: *2010-08-20 13:06* by Marc (from Brussels)
+  - Last Activity: *2010-08-26 16:47*
+  - Replies: 7
+- [[General Forum/Notetaking with cintanotes|Notetaking with cintanotes]]
+  - Created: *2010-08-21 10:55* by Jens
+  - Last Activity: *2010-08-26 16:45*
+  - Replies: 3
+- [[General Forum/DWM Reviewing dismissed tasks|DWM: Reviewing dismissed tasks]]
+  - Created: *2010-08-22 13:59* by Walter
+  - Last Activity: *2010-08-26 14:13*
+  - Replies: 5
+- [[General Forum/Time Management System - Instructions on a Post It Note|Time Management System - Instructions on a Post It Note]]
+  - Created: *2010-08-24 16:31* by Gerry
+  - Last Activity: *2010-08-24 18:58*
+  - Replies: 1
+- [[General Forum/Nice Email reminder service|Nice Email reminder service]]
+  - Created: *2010-08-18 16:14* by Steve S
+  - Last Activity: *2010-08-23 16:05*
+  - Replies: 5
+- [[General Forum/Spiral Notebooks at Staples for $0.01|Spiral Notebooks at Staples for $0.01]]
+  - Created: *2010-08-19 4:41* by MartyH
+  - Last Activity: *2010-08-20 18:08*
+  - Replies: 1
+- [[General Forum/Are you using DWM on a 247 basis|Are you using DWM on a 24/7 basis?]]
+  - Created: *2010-07-28 22:15* by Margaret1
+  - Last Activity: *2010-08-20 15:32*
+  - Replies: 26
+- [[General Forum/Excessive procrastination as a consequence of neural re-wiring|Excessive procrastination as a consequence of neural re-wiring]]
+  - Created: *2010-05-20 0:12* by James R
+  - Last Activity: *2010-08-19 14:25*
+  - Replies: 10
+- [[General Forum/Desired Outcomes - Beta Test Wrap Up|Desired Outcomes - Beta Test Wrap Up]]
+  - Created: *2010-08-10 17:41* by Gerry
+  - Last Activity: *2010-08-15 20:56*
+  - Replies: 10
+- [[General Forum/Feedback on iSources websitevideos, energy|Feedback on iSources website/videos, energy]]
+  - Created: *2010-08-9 10:56* by smileypete
+  - Last Activity: *2010-08-15 16:44*
+  - Replies: 9
+- [[General Forum/Bigger projects|Bigger projects]]
+  - Created: *2010-07-25 22:03* by Renfrew
+  - Last Activity: *2010-08-14 21:48*
+  - Replies: 13
+- [[General Forum/Beta Test|Beta Test?]]
+  - Created: *2010-06-23 15:55* by Gerry
+  - Last Activity: *2010-08-9 2:31*
+  - Replies: 42
+- [[General Forum/Sources Video Blog Website Updates|Sources Video Blog Website Updates]]
+  - Created: *2010-08-9 12:32* by Erik
+  - Last Activity: *2010-08-9 12:35*
+  - Replies: 1
+- [[General Forum/What Are the Effects of Focusing on Few Goals|What Are the Effects of Focusing on Few Goals?]]
+  - Created: *2010-08-8 2:56* by Mark T
+  - Last Activity: *2010-08-8 23:20*
+  - Replies: 6
+- [[General Forum/Sequencing projects in Autofocus|Sequencing projects in Autofocus]]
+  - Created: *2010-06-14 13:56* by David Drake
+  - Last Activity: *2010-08-8 11:57*
+  - Replies: 121
+- [[General Forum/DIT revisited...|DIT revisited...]]
+  - Created: *2010-08-3 14:44* by Jason
+  - Last Activity: *2010-08-7 22:56*
+  - Replies: 3
+- [[General Forum/How to set up DWM in Outlook 2007|How to set up DWM in Outlook 2007]]
+  - Created: *2010-08-6 14:45* by Ryan
+  - Last Activity: *2010-08-6 21:50*
+  - Replies: 1
+- [[General Forum/Action Machine v. 2.3|Action Machine v. 2.3]]
+  - Created: *2009-05-30 9:22* by Mark Forster
+  - Last Activity: *2010-08-5 1:06*
+  - Replies: 30
+- [[General Forum/Keeping bases|Keeping bases]]
+  - Created: *2010-07-31 0:00* by Erik
+  - Last Activity: *2010-08-5 0:56*
+  - Replies: 16
+- [[General Forum/autofocus.cc - Open Source|autofocus.cc - Open Source]]
+  - Created: *2009-07-7 9:27* by Andreas Hofmann
+  - Last Activity: *2010-07-30 7:20*
+  - Replies: 21
+- [[General Forum/Do you agree with this list|Do you agree with this list?]]
+  - Created: *2010-07-27 1:30* by sapphire
+  - Last Activity: *2010-07-29 11:50*
+  - Replies: 8
+- [[General Forum/Time tracking iPhone app for time management|Time tracking iPhone app for time management]]
+  - Created: *2010-07-28 5:31* by Jerry
+  - Last Activity: *2010-07-28 5:31*
+  - Replies: 0
+- [[General Forum/Dropbox enhancementshortcut|Dropbox enhancement/shortcut]]
+  - Created: *2010-07-26 14:21* by Roger J
+  - Last Activity: *2010-07-27 1:22*
+  - Replies: 1
+- [[General Forum/Myers-Briggs  AF Personality Type Survey...Part Deux|Myers-Briggs / AF Personality Type Survey...Part Deux]]
+  - Created: *2010-06-9 9:03* by nuntym
+  - Last Activity: *2010-07-21 23:54*
+  - Replies: 10
+- [[General Forum/A Couple More IPhone options|A Couple More IPhone options]]
+  - Created: *2009-01-17 4:55* by Mel
+  - Last Activity: *2010-07-21 0:54*
+  - Replies: 23
+- [[General Forum/How to combine the benefits of an electronic app AND paper's speed, simplicity for Autofocus bliss|How to combine the benefits of an electronic app AND paper's speed, simplicity for Autofocus bliss]]
+  - Created: *2010-05-20 20:47* by Christoph Dollis
+  - Last Activity: *2010-07-21 0:52*
+  - Replies: 5
+- [[General Forum/Poll on what systems you are using...and DIT users -- are you still there|Poll on what systems you are using...and DIT users -- are you still there?]]
+  - Created: *2010-06-8 21:05* by David Drake
+  - Last Activity: *2010-07-20 0:19*
+  - Replies: 109
+- [[General Forum/Will I|Will I?]]
+  - Created: *2010-07-16 22:14* by Natalia
+  - Last Activity: *2010-07-19 23:06*
+  - Replies: 13
+- [[General Forum/Marcus Buckingham|Marcus Buckingham?]]
+  - Created: *2010-07-18 0:03* by Steve
+  - Last Activity: *2010-07-19 16:03*
+  - Replies: 6
+- [[General Forum/Online Document Storage - any tips|Online Document Storage - any tips?]]
+  - Created: *2010-07-15 12:27* by Leon
+  - Last Activity: *2010-07-18 23:56*
+  - Replies: 7
+- [[General Forum/My virtual vacation|My virtual vacation]]
+  - Created: *2010-07-16 1:24* by Alan Baljeu
+  - Last Activity: *2010-07-17 16:14*
+  - Replies: 3
+- [[General Forum/Opening the list at home, for digital implementations|Opening the list at home, for digital implementations]]
+  - Created: *2010-07-1 8:50* by Walter
+  - Last Activity: *2010-07-17 13:41*
+  - Replies: 2
+- [[General Forum/... OK, the problem is 'overwhelm'!|... OK, the problem is 'overwhelm'!]]
+  - Created: *2010-06-22 16:03* by Tim C
+  - Last Activity: *2010-07-16 21:46*
+  - Replies: 4
+- [[General Forum/How's it going|How's it going?]]
+  - Created: *2010-06-28 19:16* by Alan Baljeu
+  - Last Activity: *2010-07-15 23:51*
+  - Replies: 27
+- [[General Forum/For those using Dropbox . . . .|For those using Dropbox . . . .]]
+  - Created: *2010-07-9 15:31* by Roger J
+  - Last Activity: *2010-07-15 20:07*
+  - Replies: 2
+- [[General Forum/Shortened Version of DWM|Shortened Version of DWM]]
+  - Created: *2010-07-9 17:26* by Gordon
+  - Last Activity: *2010-07-14 4:39*
+  - Replies: 6
+- [[General Forum/Help organising my lists please|Help organising my lists please]]
+  - Created: *2010-07-6 17:09* by Holly Young
+  - Last Activity: *2010-07-14 17:54*
+  - Replies: 13
+- [[General Forum/Pomodoro Technique|Pomodoro Technique]]
+  - Created: *2010-07-11 18:44* by Lefty
+  - Last Activity: *2010-07-13 14:39*
+  - Replies: 5
+- [[General Forum/AF4 on android|AF4 on android]]
+  - Created: *2010-01-22 13:30* by isd
+  - Last Activity: *2010-07-12 22:53*
+  - Replies: 1
+- [[General Forum/Why I trust Autofocus to work for me|Why I trust Autofocus to work for me]]
+  - Created: *2009-02-27 4:46* by Almond
+  - Last Activity: *2010-07-12 20:30*
+  - Replies: 22
+- [[General Forum/Avoiding the list|Avoiding the list]]
+  - Created: *2010-07-6 17:17* by Nuje
+  - Last Activity: *2010-07-12 15:24*
+  - Replies: 14
+- [[General Forum/New iPhone app to-do list game|New iPhone app to-do list game]]
+  - Created: *2010-07-12 1:02* by Avrum
+  - Last Activity: *2010-07-12 10:50*
+  - Replies: 1
+- [[General Forum/Mark, are you still using DWM|Mark, are you still using DWM?]]
+  - Created: *2010-06-24 14:46* by David Drake
+  - Last Activity: *2010-07-11 23:07*
+  - Replies: 6
+- [[General Forum/Omnifocus for DWM on iPhone|Omnifocus for DWM on iPhone]]
+  - Created: *2010-06-25 10:10* by Nicole
+  - Last Activity: *2010-07-11 20:30*
+  - Replies: 3
+- [[General Forum/AFTM NOTEBOOK|AFTM NOTEBOOK]]
+  - Created: *2009-01-9 9:22* by Roger J
+  - Last Activity: *2010-07-10 21:28*
+  - Replies: 3
+- [[General Forum/AF4 and Contexts|AF4 and Contexts]]
+  - Created: *2009-11-29 19:50* by David Drake
+  - Last Activity: *2010-07-9 18:05*
+  - Replies: 23
+- [[General Forum/Struggling with the new system|Struggling with the new system]]
+  - Created: *2009-01-9 11:57* by Andy
+  - Last Activity: *2010-07-1 17:03*
+  - Replies: 22
+- [[General Forum/Myers-Briggs  Autofocus Personality Type Survey|Myers-Briggs / Autofocus Personality Type Survey]]
+  - Created: *2009-01-11 19:20* by Frank
+  - Last Activity: *2010-07-1 0:34*
+  - Replies: 96
+- [[General Forum/Going to All Free TIme Management Content|Going to All Free TIme Management Content]]
+  - Created: *2010-06-19 18:39* by Gerry
+  - Last Activity: *2010-06-22 13:20*
+  - Replies: 6
+- [[General Forum/This is Why I'll Never be an Adult|This is Why I'll Never be an Adult]]
+  - Created: *2010-06-18 11:06* by Hindsight
+  - Last Activity: *2010-06-21 17:43*
+  - Replies: 5
+- [[General Forum/Going digital!|Going digital!]]
+  - Created: *2010-06-18 21:27* by Sarah
+  - Last Activity: *2010-06-20 1:09*
+  - Replies: 6
+- [[General Forum/Simple implementation of AF in OneNote|Simple implementation of AF in OneNote]]
+  - Created: *2010-06-16 13:22* by Veslavvv
+  - Last Activity: *2010-06-17 22:28*
+  - Replies: 5
+- [[General Forum/Congratulations on a great community!|Congratulations on a great community!]]
+  - Created: *2010-06-14 11:10* by Erik
+  - Last Activity: *2010-06-14 12:36*
+  - Replies: 1
+- [[General Forum/The Power of Lists|The Power of Lists]]
+  - Created: *2010-06-9 8:38* by JR
+  - Last Activity: *2010-06-10 0:57*
+  - Replies: 2
+- [[General Forum/Sid Savara's Simple System|Sid Savara's Simple System]]
+  - Created: *2010-05-31 3:55* by Alan Baljeu
+  - Last Activity: *2010-06-9 11:25*
+  - Replies: 10
+- [[General Forum/finally getting DWM|finally "getting" DWM]]
+  - Created: *2010-06-8 15:26* by Nicole
+  - Last Activity: *2010-06-8 22:40*
+  - Replies: 1
+- [[General Forum/Rediscovering AF1|Rediscovering AF1]]
+  - Created: *2010-05-10 20:45* by nuntym
+  - Last Activity: *2010-06-7 5:54*
+  - Replies: 34
+- [[General Forum/Cross Breeding AF4 and DWM|Cross Breeding AF4 and DWM]]
+  - Created: *2010-06-1 21:13* by Alan Baljeu
+  - Last Activity: *2010-06-5 17:33*
+  - Replies: 5
+- [[General Forum/New Levenger Notebook for AF ()|New Levenger Notebook for AF (?)]]
+  - Created: *2010-06-4 1:24* by Bev
+  - Last Activity: *2010-06-4 1:24*
+  - Replies: 0
+- [[General Forum/DWM.xls - New version|DWM.xls - New version]]
+  - Created: *2010-04-28 14:46* by Walter
+  - Last Activity: *2010-06-2 15:05*
+  - Replies: 20
+- [[General Forum/Starting from scratch|Starting from scratch]]
+  - Created: *2010-05-26 22:02* by Donna Whitehouse
+  - Last Activity: *2010-06-2 0:08*
+  - Replies: 7
+- [[General Forum/Multi-cause procrastination|Multi-cause procrastination]]
+  - Created: *2010-05-26 10:18* by Daniel
+  - Last Activity: *2010-05-30 6:16*
+  - Replies: 10
+- [[General Forum/call girl|call girl]]
+  - Created: *2010-05-26 15:11* by GloriyaZenski
+  - Last Activity: *2010-05-26 15:11*
+  - Replies: 0
+- [[General Forum/escorte girls|escorte girls]]
+  - Created: *2010-05-26 15:10* by GloriyaZenski
+  - Last Activity: *2010-05-26 15:10*
+  - Replies: 0
+- [[General Forum/Away for a Week|Away for a Week]]
+  - Created: *2010-05-24 0:27* by Mark Forster
+  - Last Activity: *2010-05-24 14:44*
+  - Replies: 1
+- [[General Forum/Do you know 25 Concept|Do you know 25 Concept ?]]
+  - Created: *2010-05-22 12:39* by Henrik E.
+  - Last Activity: *2010-05-23 11:28*
+  - Replies: 4
+- [[General Forum/AutofocusAHK 0.9.5 release|AutofocusAHK 0.9.5 release]]
+  - Created: *2010-02-16 21:22* by Andreas Hofmann
+  - Last Activity: *2010-05-23 0:15*
+  - Replies: 43
+- [[General Forum/Desired Outcomes Implementation Technology Excerpts|Desired Outcomes Implementation Technology Excerpts]]
+  - Created: *2010-05-22 17:35* by Gerry
+  - Last Activity: *2010-05-22 17:35*
+  - Replies: 0
+- [[General Forum/Disastrous experience|Disastrous experience]]
+  - Created: *2010-05-19 20:06* by Seraphim
+  - Last Activity: *2010-05-22 0:08*
+  - Replies: 8
+- [[General Forum/Nomenclature Suggested Improvement on ClosedOpen or BacklogActive List Names|Nomenclature: Suggested Improvement on "Closed/Open" or "Backlog/Active" List Names]]
+  - Created: *2010-05-21 2:38* by Christoph Dollis
+  - Last Activity: *2010-05-21 22:50*
+  - Replies: 3
+- [[General Forum/Constructive Living and AF|Constructive Living and AF?]]
+  - Created: *2010-03-30 16:49* by Jacqueline
+  - Last Activity: *2010-05-20 10:45*
+  - Replies: 25
+- [[General Forum/New System|New System]]
+  - Created: *2010-05-10 5:10* by Gerry
+  - Last Activity: *2010-05-19 23:30*
+  - Replies: 15
+- [[General Forum/Hybrid Systems Post your theory and tools|Hybrid Systems: Post your theory and tools]]
+  - Created: *2010-05-10 21:32* by Avrum
+  - Last Activity: *2010-05-18 21:12*
+  - Replies: 12
+- [[General Forum/Reoccuring and Daily Tasks|Reoccuring and Daily Tasks]]
+  - Created: *2010-02-15 21:32* by Tucker
+  - Last Activity: *2010-05-17 15:42*
+  - Replies: 13
+- [[General Forum/Staying focused|Staying focused]]
+  - Created: *2010-05-2 10:59* by smileypete
+  - Last Activity: *2010-05-15 15:10*
+  - Replies: 15
+- [[General Forum/Managing paperwork|Managing paperwork]]
+  - Created: *2010-05-12 19:52* by Alison R
+  - Last Activity: *2010-05-13 13:44*
+  - Replies: 4
+- [[General Forum/altering the DWM dating algorithm|altering the DWM dating algorithm]]
+  - Created: *2010-05-12 18:29* by Seraphim
+  - Last Activity: *2010-05-13 0:32*
+  - Replies: 2
+- [[General Forum/Slashing my DWM list|Slashing my DWM list]]
+  - Created: *2010-05-7 9:16* by Chris Cooper
+  - Last Activity: *2010-05-11 7:12*
+  - Replies: 12
+- [[General Forum/Does size count, fancy a date|Does size count, fancy a date?]]
+  - Created: *2010-05-3 8:50* by RogerJ
+  - Last Activity: *2010-05-10 2:35*
+  - Replies: 16
+- [[General Forum/Best Calendar for DWM|Best Calendar for DWM?]]
+  - Created: *2010-05-9 15:34* by Mark T.
+  - Last Activity: *2010-05-10 13:58*
+  - Replies: 4
+- [[General Forum/Getting the best from AF and DIT combined|Getting the best from AF and DIT combined]]
+  - Created: *2010-05-5 11:42* by Linda
+  - Last Activity: *2010-05-9 8:21*
+  - Replies: 5
+- [[General Forum/Poll|Poll]]
+  - Created: *2010-05-2 5:31* by TK
+  - Last Activity: *2010-05-8 13:39*
+  - Replies: 33
+- [[General Forum/Holiday|Holiday]]
+  - Created: *2010-05-8 12:21* by Mark Forster
+  - Last Activity: *2010-05-8 12:52*
+  - Replies: 1
+- [[General Forum/Long Unexpected time off my DWM list = Confidence|Long Unexpected time off my DWM list = Confidence]]
+  - Created: *2010-05-7 4:20* by MartyH
+  - Last Activity: *2010-05-7 19:11*
+  - Replies: 1
+- [[General Forum/Comparison of AF, DIT and DWM|Comparison of AF, DIT and DWM]]
+  - Created: *2010-05-5 8:43* by Veslavvv
+  - Last Activity: *2010-05-5 8:43*
+  - Replies: 0
+- [[General Forum/Adapting from the written world to the electronic world|Adapting from the written world to the electronic world]]
+  - Created: *2010-05-5 5:45* by TK
+  - Last Activity: *2010-05-5 22:29*
+  - Replies: 5
+- [[General Forum/Anthony Robbins - Your thoughts...|Anthony Robbins - Your thoughts...]]
+  - Created: *2010-04-28 15:19* by Avrum
+  - Last Activity: *2010-05-5 11:54*
+  - Replies: 60
+- [[General Forum/My trial of a really weird TM|My trial of a really weird TM]]
+  - Created: *2010-05-2 19:07* by nuntym
+  - Last Activity: *2010-05-4 22:38*
+  - Replies: 5
+- [[General Forum/Computer Timer Needed|Computer Timer Needed]]
+  - Created: *2010-04-27 21:53* by Mark T.
+  - Last Activity: *2010-05-4 16:49*
+  - Replies: 8
+- [[General Forum/Time management for Munchkins|Time management for Munchkins]]
+  - Created: *2010-05-1 23:34* by Beth L
+  - Last Activity: *2010-05-3 4:13*
+  - Replies: 21
+- [[General Forum/The sin of prioritisaiton|The sin of prioritisaiton]]
+  - Created: *2010-05-2 14:50* by David C
+  - Last Activity: *2010-05-3 3:53*
+  - Replies: 2
+- [[General Forum/Just open the darned thang!|Just open the darned thang!]]
+  - Created: *2010-05-1 17:53* by Wooba
+  - Last Activity: *2010-05-3 21:38*
+  - Replies: 4
+- [[General Forum/Projects|Projects]]
+  - Created: *2009-01-10 9:59* by SteveH
+  - Last Activity: *2010-05-3 12:45*
+  - Replies: 15
+- [[General Forum/How to leave a room the right way|How to leave a room the right way]]
+  - Created: *2010-04-29 18:51* by Norman U.
+  - Last Activity: *2010-05-1 0:38*
+  - Replies: 12
+- [[General Forum/Are you getting things done|Are you getting things done?]]
+  - Created: *2010-04-29 18:27* by Alan Baljeu
+  - Last Activity: *2010-04-30 1:24*
+  - Replies: 9
+- [[General Forum/DropBox|DropBox]]
+  - Created: *2010-03-8 21:44* by RogerJ
+  - Last Activity: *2010-04-30 11:36*
+  - Replies: 26
+- [[General Forum/Unique Ability|Unique Ability]]
+  - Created: *2010-04-28 21:42* by Jacqueline
+  - Last Activity: *2010-04-29 2:27*
+  - Replies: 1
+- [[General Forum/BackTo The FutureBasics|BackTo The Future/Basics]]
+  - Created: *2010-04-28 20:55* by Roger J
+  - Last Activity: *2010-04-29 21:01*
+  - Replies: 10
+- [[General Forum/Off Topic FIGMENT|Off Topic: FIGMENT]]
+  - Created: *2010-04-29 17:19* by Seraphim
+  - Last Activity: *2010-04-29 19:53*
+  - Replies: 3
+- [[General Forum/The Power of Belief|The Power of Belief]]
+  - Created: *2010-04-28 3:45* by Mel
+  - Last Activity: *2010-04-29 18:22*
+  - Replies: 51
+- [[General Forum/Help wanted by Peripatetic Roger J in Damascus|Help wanted by Peripatetic Roger J in Damascus]]
+  - Created: *2010-04-27 7:49* by RogerJ
+  - Last Activity: *2010-04-28 8:57*
+  - Replies: 6
+- [[General Forum/Shared book of correspondence|Shared book of correspondence?]]
+  - Created: *2010-04-26 5:42* by Norman U.
+  - Last Activity: *2010-04-28 6:01*
+  - Replies: 18
+- [[General Forum/How many angels can dance on the point of a pin|How many angels can dance on the point of a pin?]]
+  - Created: *2010-04-28 4:03* by MartyH
+  - Last Activity: *2010-04-28 20:58*
+  - Replies: 4
+- [[General Forum/Very difficult decision....but going back to AF4|Very difficult decision....but going back to AF4]]
+  - Created: *2010-02-8 20:55* by David Drake
+  - Last Activity: *2010-04-28 18:29*
+  - Replies: 39
+- [[General Forum/Good article by Steven Pressfield|Good article by Steven Pressfield]]
+  - Created: *2010-04-27 2:33* by Jacqueline
+  - Last Activity: *2010-04-28 17:33*
+  - Replies: 15
+- [[General Forum/What would Fluffy want|What would Fluffy want?]]
+  - Created: *2010-04-28 15:23* by Jacqueline
+  - Last Activity: *2010-04-28 15:23*
+  - Replies: 0
+- [[General Forum/iPhone reading app Mark's idea|iPhone reading app: Mark's idea?]]
+  - Created: *2010-04-28 4:20* by Avrum
+  - Last Activity: *2010-04-28 15:11*
+  - Replies: 5
+- [[General Forum/Closed list and open list aspects of AF|Closed list and open list aspects of AF]]
+  - Created: *2009-01-26 16:42* by Mark Forster
+  - Last Activity: *2010-04-28 11:46*
+  - Replies: 21
+- [[General Forum/Where to start working the DWM list|Where to start working the DWM list?]]
+  - Created: *2010-04-27 10:11* by Chris Cooper
+  - Last Activity: *2010-04-28 11:09*
+  - Replies: 12
+- [[General Forum/Which AF version to use|Which AF version to use?]]
+  - Created: *2010-04-26 17:19* by Ionyth
+  - Last Activity: *2010-04-27 7:11*
+  - Replies: 4
+- [[General Forum/Choosing what to do|Choosing what to do]]
+  - Created: *2010-04-24 7:56* by Warren Peece
+  - Last Activity: *2010-04-27 22:35*
+  - Replies: 104
+- [[General Forum/PLEASE do not comment on spam threads|PLEASE do not comment on spam threads]]
+  - Created: *2009-04-5 14:31* by Mark Forster
+  - Last Activity: *2010-04-26 13:02*
+  - Replies: 6
+- [[General Forum/What you can do without trying|What you can do without trying?]]
+  - Created: *2010-04-18 7:15* by Norman U.
+  - Last Activity: *2010-04-24 23:18*
+  - Replies: 56
+- [[General Forum/Application Free Digital Autofocus AfxDwm on the file system|Application Free Digital Autofocus: AfxDwm on the file system]]
+  - Created: *2010-04-23 13:22* by JR
+  - Last Activity: *2010-04-24 22:55*
+  - Replies: 2
+- [[General Forum/Robert Fritz on Time Management|Robert Fritz on Time Management]]
+  - Created: *2010-04-18 23:30* by Gerry
+  - Last Activity: *2010-04-24 11:13*
+  - Replies: 71
+- [[General Forum/The Twitter effect|The Twitter effect]]
+  - Created: *2010-04-23 8:39* by Laurence
+  - Last Activity: *2010-04-23 9:32*
+  - Replies: 1
+- [[General Forum/GroupFocus|GroupFocus?]]
+  - Created: *2010-04-19 18:01* by Alan Baljeu
+  - Last Activity: *2010-04-23 22:07*
+  - Replies: 23
+- [[General Forum/feedback on DWM web app|feedback on DWM web app]]
+  - Created: *2010-04-23 11:01* by James R
+  - Last Activity: *2010-04-23 17:01*
+  - Replies: 5
+- [[General Forum/Discussion Forum|Discussion Forum]]
+  - Created: *2010-04-21 20:58* by moises
+  - Last Activity: *2010-04-22 11:38*
+  - Replies: 5
+- [[General Forum/Things to come|Things to come]]
+  - Created: *2010-04-21 12:35* by Chris Cooper
+  - Last Activity: *2010-04-21 16:59*
+  - Replies: 3
+- [[General Forum/DWM for Excel|DWM for Excel]]
+  - Created: *2010-03-24 23:30* by Ben
+  - Last Activity: *2010-04-21 16:09*
+  - Replies: 48
+- [[General Forum/Forum Management|Forum Management]]
+  - Created: *2010-04-9 13:44* by Mark Forster
+  - Last Activity: *2010-04-21 15:50*
+  - Replies: 4
+- [[General Forum/Seth Godin|Seth Godin]]
+  - Created: *2010-04-9 4:10* by Steve
+  - Last Activity: *2010-04-21 15:04*
+  - Replies: 11
+- [[General Forum/To Do Lists — How we hate them! This MF article has always confused me. -(|To Do Lists — How we hate them! This MF article has always confused me. :-(]]
+  - Created: *2010-04-20 18:21* by Jacqueline
+  - Last Activity: *2010-04-21 11:39*
+  - Replies: 10
+- [[General Forum/DWM - Theory good, practice not so good|DWM - Theory good, practice not so good]]
+  - Created: *2010-04-13 19:30* by RF
+  - Last Activity: *2010-04-19 9:49*
+  - Replies: 21
+- [[General Forum/New Ebook|New Ebook]]
+  - Created: *2010-04-9 6:51* by Gerry
+  - Last Activity: *2010-04-19 8:43*
+  - Replies: 44
+- [[General Forum/Mark, Did you mention an amended DWM system incorporating DIT|Mark, Did you mention an amended DWM system incorporating DIT?]]
+  - Created: *2010-04-19 22:01* by Margaret1
+  - Last Activity: *2010-04-19 22:33*
+  - Replies: 1
+- [[General Forum/The Road FROM Damascus|The Road FROM Damascus]]
+  - Created: *2010-04-18 9:34* by RogerJ
+  - Last Activity: *2010-04-19 15:09*
+  - Replies: 11
+- [[General Forum/DWM Animation|DWM Animation]]
+  - Created: *2010-03-31 17:01* by Sarah
+  - Last Activity: *2010-04-19 14:22*
+  - Replies: 11
+- [[General Forum/Taking Action workshop|Taking Action workshop]]
+  - Created: *2010-04-18 15:53* by Jacqueline
+  - Last Activity: *2010-04-18 19:58*
+  - Replies: 2
+- [[General Forum/What Version are we up to now Best Practices 4 each version|What Version are we up to now? Best Practices 4 each version?]]
+  - Created: *2010-04-15 5:41* by Bob
+  - Last Activity: *2010-04-16 17:37*
+  - Replies: 4
+- [[General Forum/Old Envelopes as a productivity aid|Old Envelopes as a productivity aid]]
+  - Created: *2010-04-9 14:13* by Dave
+  - Last Activity: *2010-04-15 20:57*
+  - Replies: 10
+- [[General Forum/AF Clarification please....|AF Clarification please....]]
+  - Created: *2010-04-7 21:26* by Erik
+  - Last Activity: *2010-04-14 16:56*
+  - Replies: 18
+- [[General Forum/DWM feedback|DWM feedback]]
+  - Created: *2010-04-13 11:11* by Laurence
+  - Last Activity: *2010-04-14 12:41*
+  - Replies: 2
+- [[General Forum/Q what is the key to movement in AF1|Q: what is the key to movement in AF1?]]
+  - Created: *2010-04-12 16:35* by Erik
+  - Last Activity: *2010-04-13 22:09*
+  - Replies: 5
+- [[General Forum/Norman Moving|Norman Moving?]]
+  - Created: *2010-04-2 17:16* by Mike
+  - Last Activity: *2010-04-12 20:18*
+  - Replies: 9
+- [[General Forum/Autofocus & The Power of Full Engagement|Autofocus & The Power of Full Engagement]]
+  - Created: *2010-04-6 5:23* by Bruce Schol
+  - Last Activity: *2010-04-11 21:00*
+  - Replies: 28
+- [[General Forum/Charm the Crowd With Modern Wedding Dress Styles|Charm the Crowd With Modern Wedding Dress Styles]]
+  - Created: *2010-04-10 21:53* by Malkavexell
+  - Last Activity: *2010-04-10 21:53*
+  - Replies: 0
+- [[General Forum/FocusPad for iPhone 1.2.2 released, with multiple pads and ticklers|FocusPad for iPhone 1.2.2 released, with multiple pads and ticklers]]
+  - Created: *2010-04-8 17:04* by Tony
+  - Last Activity: *2010-04-10 21:43*
+  - Replies: 1
+- [[General Forum/OmniFocus Users|OmniFocus Users]]
+  - Created: *2010-04-10 20:18* by ds
+  - Last Activity: *2010-04-10 20:18*
+  - Replies: 0
+- [[General Forum/What does Getting Everything Done mean|What does "Getting Everything Done" mean?]]
+  - Created: *2010-04-7 7:25* by Norman U.
+  - Last Activity: *2010-04-10 1:57*
+  - Replies: 11
+- [[General Forum/Dealing with People who Think they are Important|Dealing with People who Think they are Important]]
+  - Created: *2010-03-19 22:30* by Norman U.
+  - Last Activity: *2010-04-9 14:03*
+  - Replies: 28
+- [[General Forum/Rework on Lists|Rework on Lists]]
+  - Created: *2010-04-7 14:52* by RogerJ
+  - Last Activity: *2010-04-9 12:56*
+  - Replies: 2
+- [[General Forum/Review of AF app for iPhone|Review of AF app for iPhone]]
+  - Created: *2010-02-12 12:00* by Fil Salustri
+  - Last Activity: *2010-04-8 23:29*
+  - Replies: 11
+- [[General Forum/Stand Up For AF|Stand Up For AF?]]
+  - Created: *2009-10-13 9:00* by Roger J
+  - Last Activity: *2010-04-8 21:11*
+  - Replies: 44
+- [[General Forum/AF - more than one and projects|AF - more than one and projects?]]
+  - Created: *2010-04-8 18:30* by Alison R
+  - Last Activity: *2010-04-8 21:09*
+  - Replies: 5
+- [[General Forum/Anyone read 'Do More Great Work' by Michael Bungay Stannier|Anyone read 'Do More Great Work' by Michael Bungay Stannier?]]
+  - Created: *2010-04-1 15:58* by Leon
+  - Last Activity: *2010-04-8 15:49*
+  - Replies: 3
+- [[General Forum/Please review posts before creating|Please review posts before creating]]
+  - Created: *2010-04-2 10:42* by Chris Cooper
+  - Last Activity: *2010-04-8 13:54*
+  - Replies: 70
+- [[General Forum/Can anyone provide a review of Help Yourself Get Everything Done  and Still Have Time to Play|Can anyone provide a review of "Help Yourself Get Everything Done : and Still Have Time to Play "?]]
+  - Created: *2010-04-7 8:03* by TK
+  - Last Activity: *2010-04-7 9:46*
+  - Replies: 1
+- [[General Forum/Routines|Routines]]
+  - Created: *2010-04-3 14:57* by Alan Baljeu
+  - Last Activity: *2010-04-7 21:37*
+  - Replies: 33
+- [[General Forum/Transitioning from GTD to AF1|Transitioning from GTD to AF1]]
+  - Created: *2010-04-4 19:53* by Erik
+  - Last Activity: *2010-04-7 18:44*
+  - Replies: 12
+- [[General Forum/Inspiration in the list|Inspiration in the list]]
+  - Created: *2010-04-4 18:45* by Alan Baljeu
+  - Last Activity: *2010-04-6 8:01*
+  - Replies: 4
+- [[General Forum/Here briefly to wish everyone a Happy Easter|Here briefly to wish everyone a Happy Easter]]
+  - Created: *2010-04-3 19:34* by David Drake
+  - Last Activity: *2010-04-6 17:28*
+  - Replies: 6
+- [[General Forum/GTD & AF4 How they works together|GTD & AF4 How they works together ?]]
+  - Created: *2010-04-1 13:23* by Jupiter
+  - Last Activity: *2010-04-3 6:40*
+  - Replies: 6
+- [[General Forum/CREATED, PREVIEWED, NOW POSTED Back to the Future|CREATED, PREVIEWED, NOW POSTED: Back to the Future]]
+  - Created: *2010-04-3 15:17* by Roger J
+  - Last Activity: *2010-04-3 21:20*
+  - Replies: 7
+- [[General Forum/Autofocus or DWM... Who are the digital to paper switchers|Autofocus or DWM... Who are the digital to paper switchers?]]
+  - Created: *2010-03-24 13:47* by DianeM
+  - Last Activity: *2010-04-2 11:59*
+  - Replies: 9
+- [[General Forum/Can AF cure...|Can AF cure...]]
+  - Created: *2010-03-26 19:39* by Alan Baljeu
+  - Last Activity: *2010-04-1 9:37*
+  - Replies: 58
+- [[General Forum/View on DWM|View on DWM]]
+  - Created: *2010-03-19 22:57* by Man of Kent
+  - Last Activity: *2010-04-1 21:59*
+  - Replies: 20
+- [[General Forum/Forum Management|Forum Management]]
+  - Created: *2010-04-1 12:11* by Mark Forster
+  - Last Activity: *2010-04-1 12:11*
+  - Replies: 0
+- [[General Forum/Forum issues|Forum issues]]
+  - Created: *2010-03-26 13:55* by Jacqueline
+  - Last Activity: *2010-04-1 12:00*
+  - Replies: 104
+- [[General Forum/Cultural Implications of Mark's Systems|Cultural Implications of Mark's Systems]]
+  - Created: *2010-03-30 17:45* by TK
+  - Last Activity: *2010-03-30 22:53*
+  - Replies: 1
+- [[General Forum/So how would DWM cope with this|So how would DWM cope with this?]]
+  - Created: *2010-03-29 9:37* by Gary P
+  - Last Activity: *2010-03-30 15:40*
+  - Replies: 14
+- [[General Forum/How would you define 'Time Management'|How would you define 'Time Management'?]]
+  - Created: *2010-03-29 8:17* by Rainer
+  - Last Activity: *2010-03-29 12:21*
+  - Replies: 3
+- [[General Forum/Resistance ahead|Resistance ahead]]
+  - Created: *2010-03-23 12:09* by Tuck
+  - Last Activity: *2010-03-28 5:03*
+  - Replies: 30
+- [[General Forum/So how is DWM a closed list|So how is DWM a closed list?]]
+  - Created: *2010-03-26 14:23* by Gary P
+  - Last Activity: *2010-03-28 12:44*
+  - Replies: 12
+- [[General Forum/Has anyone read The Three Laws of Performance by Steve Zaffron|Has anyone read "The Three Laws of Performance" by Steve Zaffron?]]
+  - Created: *2010-03-18 22:33* by Mark T
+  - Last Activity: *2010-03-27 21:47*
+  - Replies: 2
+- [[General Forum/Electronic DWMAF screenshots|Electronic DWM/AF screenshots]]
+  - Created: *2010-03-23 17:22* by nuntym
+  - Last Activity: *2010-03-27 19:54*
+  - Replies: 21
+- [[General Forum/Best system for visual people|Best system for visual people]]
+  - Created: *2010-03-25 20:53* by Alison R
+  - Last Activity: *2010-03-26 8:14*
+  - Replies: 5
+- [[General Forum/If anyone can offer me any help I would really appreciate it!|If anyone can offer me any help I would really appreciate it!]]
+  - Created: *2010-03-21 8:20* by Simon H
+  - Last Activity: *2010-03-26 23:43*
+  - Replies: 66
+- [[General Forum/DWM & Backlog Questions|DWM & Backlog Questions]]
+  - Created: *2010-03-26 10:52* by Gary P
+  - Last Activity: *2010-03-26 21:25*
+  - Replies: 3
+- [[General Forum/Mark's Latest Post|Mark's Latest Post]]
+  - Created: *2010-03-25 18:50* by Norman U.
+  - Last Activity: *2010-03-26 20:15*
+  - Replies: 4
+- [[General Forum/Any good quotes|Any good quotes?]]
+  - Created: *2009-06-23 21:07* by Jacqueline
+  - Last Activity: *2010-03-26 10:14*
+  - Replies: 83
+- [[General Forum/A working model of DWM|A working model of DWM?]]
+  - Created: *2010-03-23 10:54* by clara
+  - Last Activity: *2010-03-25 9:38*
+  - Replies: 9
+- [[General Forum/Read it Swap it|Read it Swap it]]
+  - Created: *2010-03-22 14:08* by Alison R
+  - Last Activity: *2010-03-24 17:44*
+  - Replies: 9
+- [[General Forum/Shalom, L'hitraot... (but not to DWM)|Shalom, L'hitraot... (but not to DWM)]]
+  - Created: *2010-03-22 19:21* by avrum
+  - Last Activity: *2010-03-24 0:22*
+  - Replies: 9
+- [[General Forum/Useful Blog List|Useful Blog List]]
+  - Created: *2010-03-19 23:17* by Man of Kent
+  - Last Activity: *2010-03-23 4:02*
+  - Replies: 7
+- [[General Forum/DIT - Feeling good|DIT - Feeling good]]
+  - Created: *2010-03-21 20:57* by Avrum
+  - Last Activity: *2010-03-23 3:52*
+  - Replies: 12
+- [[General Forum/Anxiety and procrastination|Anxiety and procrastination]]
+  - Created: *2010-03-16 14:01* by Daniel
+  - Last Activity: *2010-03-23 17:40*
+  - Replies: 59
+- [[General Forum/How are you, Mark|How are you, Mark?]]
+  - Created: *2010-03-22 13:00* by David Drake
+  - Last Activity: *2010-03-23 10:30*
+  - Replies: 28
+- [[General Forum/Creating scaffolding to estabish a habit (Looking for suggestions)|Creating scaffolding to estabish a habit (Looking for suggestions)]]
+  - Created: *2010-03-18 20:34* by Avrum
+  - Last Activity: *2010-03-21 18:20*
+  - Replies: 32
+- [[General Forum/No priority feeling when in doing mode|No priority feeling when in doing mode]]
+  - Created: *2010-03-14 18:15* by Eugene
+  - Last Activity: *2010-03-19 16:07*
+  - Replies: 28
+- [[General Forum/Little & Often - Suggestions for creating that mindset|Little & Often - Suggestions for creating that mindset?]]
+  - Created: *2010-03-18 1:34* by Tony
+  - Last Activity: *2010-03-19 15:50*
+  - Replies: 9
+- [[General Forum/The Closed List effect elsewhere|The Closed List effect elsewhere]]
+  - Created: *2010-02-8 1:11* by Alan Baljeu
+  - Last Activity: *2010-03-19 11:54*
+  - Replies: 8
+- [[General Forum/Spam|Spam]]
+  - Created: *2010-03-18 2:44* by TK
+  - Last Activity: *2010-03-18 9:23*
+  - Replies: 2
+- [[General Forum/DWM for Excel|DWM for Excel]]
+  - Created: *2010-02-24 10:39* by Walter
+  - Last Activity: *2010-03-18 19:36*
+  - Replies: 58
+- [[General Forum/Loving the Auto Delete!|Loving the Auto Delete!]]
+  - Created: *2010-03-17 1:53* by ds
+  - Last Activity: *2010-03-17 7:57*
+  - Replies: 2
+- [[General Forum/DIT in other languages|DIT in other languages?]]
+  - Created: *2010-03-16 19:11* by David Drake
+  - Last Activity: *2010-03-17 21:23*
+  - Replies: 2
+- [[General Forum/Little & Often approach on Windows Mobile|Little & Often approach on Windows Mobile]]
+  - Created: *2010-03-15 15:48* by Eugene
+  - Last Activity: *2010-03-17 15:26*
+  - Replies: 8
+- [[General Forum/How to clear a pile|How to clear a pile?]]
+  - Created: *2010-03-13 1:38* by Alan Baljeu
+  - Last Activity: *2010-03-16 16:00*
+  - Replies: 30
+- [[General Forum/Standing FOR attention|Standing FOR attention]]
+  - Created: *2010-03-13 23:52* by RogerJ
+  - Last Activity: *2010-03-16 12:37*
+  - Replies: 10
+- [[General Forum/how often to re-enter in DWM|how often to re-enter in DWM]]
+  - Created: *2010-03-15 19:19* by Wally
+  - Last Activity: *2010-03-15 21:55*
+  - Replies: 2
+- [[General Forum/Tricks to go paper Autofocus in digital world|Tricks to go paper Autofocus in digital world]]
+  - Created: *2010-03-12 9:41* by George
+  - Last Activity: *2010-03-15 15:39*
+  - Replies: 3
+- [[General Forum/PING-PONG-AF My ultimate tweak!|PING-PONG-AF: My ultimate tweak!]]
+  - Created: *2010-01-17 13:04* by AndreasE
+  - Last Activity: *2010-03-15 12:05*
+  - Replies: 14
+- [[General Forum/If I came from zero, how can I apply DWM|If I came from zero, how can I apply DWM?]]
+  - Created: *2010-02-5 16:21* by CDY
+  - Last Activity: *2010-03-14 21:54*
+  - Replies: 11
+- [[General Forum/Procrastination blog post|Procrastination blog post]]
+  - Created: *2010-03-14 20:30* by Mel
+  - Last Activity: *2010-03-14 20:30*
+  - Replies: 0
+- [[General Forum/What I miss in AF|What I miss in AF]]
+  - Created: *2010-03-13 10:47* by Eugene
+  - Last Activity: *2010-03-14 18:11*
+  - Replies: 16
+- [[General Forum/DIT question - any avid DIT users still out there|DIT question - any avid DIT users still out there?]]
+  - Created: *2010-02-24 20:13* by David Drake
+  - Last Activity: *2010-03-14 16:05*
+  - Replies: 46
+- [[General Forum/Doing only plesant tasks|Doing only plesant tasks]]
+  - Created: *2010-03-14 9:07* by Eugene
+  - Last Activity: *2010-03-14 12:58*
+  - Replies: 3
+- [[General Forum/Autofocus your webbrowsing|Autofocus your webbrowsing]]
+  - Created: *2010-03-11 21:17* by Alan Baljeu
+  - Last Activity: *2010-03-12 14:51*
+  - Replies: 6
+- [[General Forum/Focus and Awareness|Focus and Awareness]]
+  - Created: *2010-03-7 13:30* by Alan Baljeu
+  - Last Activity: *2010-03-12 0:15*
+  - Replies: 37
+- [[General Forum/Autofocus options for the IPhone|Autofocus options for the IPhone]]
+  - Created: *2009-01-6 5:01* by Mel
+  - Last Activity: *2010-03-11 9:28*
+  - Replies: 8
+- [[General Forum/What Do You Want From Your System|What Do You Want From Your System?]]
+  - Created: *2010-03-11 18:48* by moises
+  - Last Activity: *2010-03-11 23:50*
+  - Replies: 5
+- [[General Forum/GooToDo|GooToDo]]
+  - Created: *2010-02-1 4:35* by Mel
+  - Last Activity: *2010-03-11 1:13*
+  - Replies: 5
+- [[General Forum/Userscript Highlight topics with new posts|Userscript: Highlight topics with new posts]]
+  - Created: *2010-02-8 21:49* by Andreas Hofmann
+  - Last Activity: *2010-03-10 2:22*
+  - Replies: 41
+- [[General Forum/For the first time, my list has stopped growing!|For the first time, my list has stopped growing!]]
+  - Created: *2010-03-10 21:53* by Laurence
+  - Last Activity: *2010-03-10 23:09*
+  - Replies: 2
+- [[General Forum/It's been a month... how do you feel|It's been a month... how do you feel?]]
+  - Created: *2010-03-6 22:15* by Alan Baljeu
+  - Last Activity: *2010-03-9 15:11*
+  - Replies: 14
+- [[General Forum/Ms Golang Raditsela|Ms Golang Raditsela]]
+  - Created: *2010-03-9 13:16* by Student teacher
+  - Last Activity: *2010-03-9 13:16*
+  - Replies: 0
+- [[General Forum/Courier, Microsoft's digital notebook|Courier, Microsoft's digital notebook]]
+  - Created: *2010-03-5 23:37* by Peter Knight
+  - Last Activity: *2010-03-8 19:47*
+  - Replies: 10
+- [[General Forum/Oct 28 2009 The secret to feeling peaceful even when you have a million things to do|Oct 28 2009 The secret to feeling peaceful even when you have a million things to do]]
+  - Created: *2010-03-8 18:13* by Rob Rawson
+  - Last Activity: *2010-03-8 18:47*
+  - Replies: 1
+- [[General Forum/My new time management setup....|My new time management setup....]]
+  - Created: *2010-03-7 3:14* by David Drake
+  - Last Activity: *2010-03-8 14:14*
+  - Replies: 34
+- [[General Forum/So, what is going on, Mark|So, what is going on, Mark?]]
+  - Created: *2010-03-5 18:33* by David Drake
+  - Last Activity: *2010-03-7 21:08*
+  - Replies: 31
+- [[General Forum/DWM Electronically -- the K.I.S.S. approach|DWM Electronically -- the K.I.S.S. approach]]
+  - Created: *2010-02-16 23:28* by Erik
+  - Last Activity: *2010-03-7 17:50*
+  - Replies: 12
+- [[General Forum/A Slice of Action|A Slice of Action]]
+  - Created: *2010-03-7 13:09* by RogerJ
+  - Last Activity: *2010-03-7 13:09*
+  - Replies: 0
+- [[General Forum/Setting a deadline as a dismissal date|Setting a deadline as a dismissal date]]
+  - Created: *2010-03-6 16:28* by Chris Cooperocation
+  - Last Activity: *2010-03-6 19:55*
+  - Replies: 2
+- [[General Forum/DWM Are 30 days too much time|DWM: Are 30 days too much time?]]
+  - Created: *2010-02-28 20:09* by Walter
+  - Last Activity: *2010-03-5 6:43*
+  - Replies: 60
+- [[General Forum/Dropping the D|Dropping the D]]
+  - Created: *2010-02-27 0:49* by Alan Baljeu
+  - Last Activity: *2010-03-5 21:08*
+  - Replies: 17
+- [[General Forum/Have returned to Autofocus 1 -- the original!|Have returned to Autofocus 1 -- the original!]]
+  - Created: *2010-03-1 14:34* by David Drake
+  - Last Activity: *2010-03-5 16:48*
+  - Replies: 16
+- [[General Forum/The Big Crunch|The Big Crunch]]
+  - Created: *2010-03-1 15:44* by Chris Cooper
+  - Last Activity: *2010-03-4 19:53*
+  - Replies: 26
+- [[General Forum/43 Folders online|43 Folders online?]]
+  - Created: *2010-03-2 9:21* by Annette
+  - Last Activity: *2010-03-3 12:14*
+  - Replies: 5
+- [[General Forum/Latest Changes|Latest Changes]]
+  - Created: *2010-02-27 21:36* by Mark Forster
+  - Last Activity: *2010-03-2 14:32*
+  - Replies: 27
+- [[General Forum/Some basic questions about DWM|Some basic questions about DWM]]
+  - Created: *2010-03-1 5:53* by Larry G.
+  - Last Activity: *2010-03-2 12:51*
+  - Replies: 7
+- [[General Forum/Any tips to track down delegated tasks|Any tips to track down delegated tasks?]]
+  - Created: *2010-02-27 18:51* by mit
+  - Last Activity: *2010-03-1 18:51*
+  - Replies: 13
+- [[General Forum/Light Bulb Moment Crossing DWM with AF|Light Bulb Moment Crossing DWM with AF]]
+  - Created: *2010-02-24 16:14* by Gretchen
+  - Last Activity: *2010-03-1 16:24*
+  - Replies: 2
+- [[General Forum/DWM on Palm Pilot|DWM on Palm Pilot]]
+  - Created: *2010-02-18 17:20* by Mark From Florida
+  - Last Activity: *2010-03-1 14:00*
+  - Replies: 6
+- [[General Forum/Missed days with DWM - a different approach|Missed days with DWM - a different approach]]
+  - Created: *2010-02-19 23:47* by Seraphim
+  - Last Activity: *2010-02-28 20:40*
+  - Replies: 15
+- [[General Forum/Notebook question for Paul  Zytex and others|Notebook question for Paul / Zytex and others]]
+  - Created: *2010-02-26 10:31* by Leon
+  - Last Activity: *2010-02-28 19:36*
+  - Replies: 5
+- [[General Forum/Project management, in the spirit of DWM|Project management, in the spirit of DWM]]
+  - Created: *2010-02-26 1:11* by Dan P.
+  - Last Activity: *2010-02-28 14:53*
+  - Replies: 4
+- [[General Forum/Omnifocus Help w DWM|Omnifocus Help w/ DWM]]
+  - Created: *2010-02-26 13:55* by Avrum
+  - Last Activity: *2010-02-27 3:55*
+  - Replies: 4
+- [[General Forum/What's your weirdest entry|What's your "weirdest" entry?]]
+  - Created: *2010-02-9 14:55* by Sarah
+  - Last Activity: *2010-02-26 4:18*
+  - Replies: 21
+- [[General Forum/Blast from the past|Blast from the past?]]
+  - Created: *2010-02-25 22:31* by Roger J
+  - Last Activity: *2010-02-26 19:09*
+  - Replies: 6
+- [[General Forum/input re DWM rules|input re DWM rules]]
+  - Created: *2010-02-26 5:00* by Lillian
+  - Last Activity: *2010-02-26 14:49*
+  - Replies: 1
+- [[General Forum/From OMNI- to AUTOFOCUS|From OMNI- to AUTOFOCUS]]
+  - Created: *2009-03-3 11:07* by AndreasE
+  - Last Activity: *2010-02-25 7:51*
+  - Replies: 8
+- [[General Forum/Mark, you are quiet these last few days....|Mark, you are quiet these last few days....]]
+  - Created: *2010-02-16 17:30* by David Drake
+  - Last Activity: *2010-02-25 21:51*
+  - Replies: 19
+- [[General Forum/Oh Boy, Mark has been quiet....must be a new system in the hopper|Oh Boy, Mark has been quiet....must be a new system in the hopper]]
+  - Created: *2010-02-25 21:46* by TK
+  - Last Activity: *2010-02-25 21:46*
+  - Replies: 0
+- [[General Forum/Using DWM as a future-date tickler|Using DWM as a future-date tickler?]]
+  - Created: *2010-02-23 18:37* by Lillian
+  - Last Activity: *2010-02-25 19:59*
+  - Replies: 25
+- [[General Forum/Hesitant to start on something - please help!|Hesitant to start on something - please help!]]
+  - Created: *2010-02-22 14:30* by Allison
+  - Last Activity: *2010-02-25 0:24*
+  - Replies: 27
+- [[General Forum/Forgot my notebook!|Forgot my notebook!]]
+  - Created: *2010-02-24 14:11* by Sarah
+  - Last Activity: *2010-02-24 20:18*
+  - Replies: 3
+- [[General Forum/DWM electronically – Things and The Hit List|DWM electronically – Things and The Hit List]]
+  - Created: *2010-02-16 16:59* by Martin
+  - Last Activity: *2010-02-24 19:07*
+  - Replies: 5
+- [[General Forum/Implementing Autofocus at Work and Home - My Experiences|Implementing Autofocus at Work and Home - My Experiences]]
+  - Created: *2010-02-24 15:37* by Stewart
+  - Last Activity: *2010-02-24 17:19*
+  - Replies: 2
+- [[General Forum/Support Mechanisms for DWM|Support Mechanisms for DWM]]
+  - Created: *2010-02-23 23:20* by Alison R
+  - Last Activity: *2010-02-24 14:07*
+  - Replies: 5
+- [[General Forum/DWM - I think this might be the system for me|DWM - I think this might be the system for me]]
+  - Created: *2010-02-20 11:38* by Annette
+  - Last Activity: *2010-02-22 8:23*
+  - Replies: 21
+- [[General Forum/100+ Webapps to Organize Your Life|100+ Webapps to Organize Your Life]]
+  - Created: *2010-02-22 3:51* by Mel
+  - Last Activity: *2010-02-22 6:33*
+  - Replies: 1
+- [[General Forum/DWM fear|DWM fear]]
+  - Created: *2010-02-13 15:53* by Alan Baljeu
+  - Last Activity: *2010-02-22 3:04*
+  - Replies: 47
+- [[General Forum/Keeping up with friends' blogs|Keeping up with friends' blogs]]
+  - Created: *2010-02-22 3:09* by Mel
+  - Last Activity: *2010-02-22 16:55*
+  - Replies: 9
+- [[General Forum/DWM not working the way I expected|DWM not working the way I expected]]
+  - Created: *2010-02-21 17:30* by acedia
+  - Last Activity: *2010-02-21 23:44*
+  - Replies: 5
+- [[General Forum/Diet & Exercise|Diet & Exercise]]
+  - Created: *2010-01-23 14:03* by Alison R
+  - Last Activity: *2010-02-21 16:26*
+  - Replies: 44
+- [[General Forum/DWM for the project-focused|DWM for the project-focused]]
+  - Created: *2010-02-18 21:45* by MattC
+  - Last Activity: *2010-02-21 13:14*
+  - Replies: 16
+- [[General Forum/Am trying DWM in a digital format|Am trying DWM in a digital format]]
+  - Created: *2010-02-15 20:45* by David Drake
+  - Last Activity: *2010-02-21 10:02*
+  - Replies: 31
+- [[General Forum/DWM Rules and Flows|DWM Rules and Flows]]
+  - Created: *2010-02-21 9:55* by Roger J
+  - Last Activity: *2010-02-21 10:01*
+  - Replies: 1
+- [[General Forum/Poll -- which of Mark's systems are you using|Poll -- which of Mark's systems are you using?]]
+  - Created: *2010-02-12 19:12* by David Drake
+  - Last Activity: *2010-02-20 8:45*
+  - Replies: 80
+- [[General Forum/Life Modification|Life Modification]]
+  - Created: *2010-01-28 18:45* by Roger
+  - Last Activity: *2010-02-19 17:32*
+  - Replies: 9
+- [[General Forum/Mixing DWM and actual calendar|Mixing DWM and actual calendar]]
+  - Created: *2010-02-18 22:17* by Artem MArchenko
+  - Last Activity: *2010-02-19 0:28*
+  - Replies: 2
+- [[General Forum/Using Weekend Days in Daily Diary for Home Tasks|Using Weekend Days in Daily Diary for Home Tasks]]
+  - Created: *2010-02-18 12:21* by Bev P
+  - Last Activity: *2010-02-18 13:05*
+  - Replies: 1
+- [[General Forum/qpwlwn|qpwlwn]]
+  - Created: *2010-02-18 11:39* by mwtzot
+  - Last Activity: *2010-02-18 11:39*
+  - Replies: 0
+- [[General Forum/AutofocusAHK 0.9.4 release|AutofocusAHK 0.9.4 release]]
+  - Created: *2010-02-10 3:48* by Andreas Hofmann
+  - Last Activity: *2010-02-17 3:40*
+  - Replies: 45
+- [[General Forum/DWM problem with missed days|DWM problem with missed days]]
+  - Created: *2010-02-16 4:19* by Seraphim
+  - Last Activity: *2010-02-17 16:44*
+  - Replies: 16
+- [[General Forum/What happens when the notebook runs out|What happens when the notebook runs out?]]
+  - Created: *2010-02-16 19:22* by Jessica
+  - Last Activity: *2010-02-17 16:30*
+  - Replies: 5
+- [[General Forum/Perfectionism...Any Strategies  Tactics to Eliminiate...|Perfectionism...Any Strategies / Tactics to Eliminiate...]]
+  - Created: *2009-11-23 14:29* by Roger
+  - Last Activity: *2010-02-16 20:06*
+  - Replies: 25
+- [[General Forum/Going electronic for AF5 or DIT2|Going electronic for AF5 or DIT2]]
+  - Created: *2010-02-1 19:53* by Avrum
+  - Last Activity: *2010-02-16 19:26*
+  - Replies: 85
+- [[General Forum/TaskPaper 4 iPhone - one possible route to go electronically|TaskPaper 4 iPhone - one possible route to go electronically]]
+  - Created: *2010-02-13 12:02* by Stefano F. Rausch
+  - Last Activity: *2010-02-16 18:24*
+  - Replies: 5
+- [[General Forum/What do you think about this DWMAF4 hybrid idea|What do you think about this DWM/AF4 hybrid idea?]]
+  - Created: *2010-02-14 19:16* by David
+  - Last Activity: *2010-02-15 23:47*
+  - Replies: 15
+- [[General Forum/Tips for DWM with Excel|Tips for DWM with Excel]]
+  - Created: *2010-02-15 10:41* by Man of Kent
+  - Last Activity: *2010-02-15 18:10*
+  - Replies: 2
+- [[General Forum/DWM equillibrium|DWM equillibrium]]
+  - Created: *2010-02-14 14:51* by Alan Baljeu
+  - Last Activity: *2010-02-15 13:49*
+  - Replies: 2
+- [[General Forum/AppleScripts for DWM in iCal|AppleScripts for DWM in iCal]]
+  - Created: *2010-02-13 6:58* by Michael Barber
+  - Last Activity: *2010-02-14 14:27*
+  - Replies: 3
+- [[General Forum/airline-tickets|airline-tickets]]
+  - Created: *2010-02-14 13:53* by edictoics
+  - Last Activity: *2010-02-14 13:53*
+  - Replies: 0
+- [[General Forum/Monthly Pocket Diary for DWM|Monthly Pocket Diary for DWM?]]
+  - Created: *2010-02-11 19:21* by ubi
+  - Last Activity: *2010-02-13 22:03*
+  - Replies: 3
+- [[General Forum/DWM after 10 days|DWM after 10 days]]
+  - Created: *2010-02-11 19:49* by Sarah
+  - Last Activity: *2010-02-12 22:09*
+  - Replies: 14
+- [[General Forum/DIT newbie question!|DIT newbie question!]]
+  - Created: *2010-02-11 19:26* by Erik
+  - Last Activity: *2010-02-12 17:10*
+  - Replies: 4
+- [[General Forum/Measuring producitivty with DWM or AF. Question|Measuring producitivty with DWM or AF. Question:]]
+  - Created: *2010-02-11 18:54* by Avrum
+  - Last Activity: *2010-02-11 22:26*
+  - Replies: 3
+- [[General Forum/Help with Paperwork & Filing Systems|Help with Paperwork & Filing Systems]]
+  - Created: *2010-02-9 16:58* by Emma
+  - Last Activity: *2010-02-11 18:32*
+  - Replies: 17
+- [[General Forum/Suggestion rescheduling DWM|Suggestion: rescheduling DWM]]
+  - Created: *2010-02-11 15:41* by pacopepe
+  - Last Activity: *2010-02-11 18:25*
+  - Replies: 3
+- [[General Forum/DWM - Using 2 pages per day|DWM - Using 2 pages per day?]]
+  - Created: *2010-02-11 10:56* by Alison R
+  - Last Activity: *2010-02-11 16:50*
+  - Replies: 5
+- [[General Forum/Help Managing the Calendar with DWM...what goes on the list|Help Managing the Calendar with DWM...what goes on the list?]]
+  - Created: *2010-02-10 16:56* by Gretchen
+  - Last Activity: *2010-02-11 15:13*
+  - Replies: 10
+- [[General Forum/My Life Organized|My Life Organized]]
+  - Created: *2010-02-11 2:55* by Mark T.
+  - Last Activity: *2010-02-11 14:24*
+  - Replies: 6
+- [[General Forum/Moleskin large diary without the timescale on the pages|Moleskin large diary without the timescale on the pages?]]
+  - Created: *2010-02-10 18:26* by David Drake
+  - Last Activity: *2010-02-11 13:47*
+  - Replies: 3
+- [[General Forum/DWM and basic Word document|DWM and basic Word document]]
+  - Created: *2010-02-10 0:45* by Steve
+  - Last Activity: *2010-02-11 11:58*
+  - Replies: 7
+- [[General Forum/DWM and Excel|DWM and Excel]]
+  - Created: *2010-02-10 13:21* by Steve
+  - Last Activity: *2010-02-10 23:36*
+  - Replies: 5
+- [[General Forum/Any new flowcharts for DWM|Any new flowcharts for DWM?]]
+  - Created: *2010-02-9 22:19* by David Drake
+  - Last Activity: *2010-02-10 17:11*
+  - Replies: 8
+- [[General Forum/Procastianation reflection|Procastianation reflection]]
+  - Created: *2010-02-10 9:48* by Ben H
+  - Last Activity: *2010-02-10 14:25*
+  - Replies: 2
+- [[General Forum/Suggestion for Testing Methods|Suggestion for Testing Methods]]
+  - Created: *2010-02-8 18:31* by Gerry
+  - Last Activity: *2010-02-10 13:51*
+  - Replies: 7
+- [[General Forum/Question about Dismissal|Question about Dismissal]]
+  - Created: *2010-02-8 18:12* by Gorham
+  - Last Activity: *2010-02-9 8:33*
+  - Replies: 6
+- [[General Forum/I quit DWM|I quit DWM]]
+  - Created: *2010-02-5 16:34* by Jupiter
+  - Last Activity: *2010-02-9 7:48*
+  - Replies: 48
+- [[General Forum/Concern about reviewing so many pages in DWM|Concern about reviewing so many pages in DWM]]
+  - Created: *2010-02-7 21:02* by David Drake
+  - Last Activity: *2010-02-9 3:43*
+  - Replies: 25
+- [[General Forum/Returning to electronic lists|Returning to electronic lists]]
+  - Created: *2010-02-9 6:49* by Laurence
+  - Last Activity: *2010-02-9 22:39*
+  - Replies: 4
+- [[General Forum/DWM and less frequent than weekly repeating tasks|DWM and less frequent than weekly repeating tasks]]
+  - Created: *2010-02-8 15:24* by Laurence
+  - Last Activity: *2010-02-9 21:25*
+  - Replies: 12
+- [[General Forum/Backlog in DWM|Backlog in DWM]]
+  - Created: *2010-02-9 11:38* by Man of Kent
+  - Last Activity: *2010-02-9 20:58*
+  - Replies: 14
+- [[General Forum/How does DWM deal with taking breaks that exceed expiration period|How does DWM deal with taking breaks that exceed expiration period?]]
+  - Created: *2010-02-8 21:58* by Joel
+  - Last Activity: *2010-02-9 15:57*
+  - Replies: 13
+- [[General Forum/Anyone still using AF1|Anyone still using AF1?]]
+  - Created: *2010-02-1 23:33* by Jonathan
+  - Last Activity: *2010-02-8 9:44*
+  - Replies: 12
+- [[General Forum/Where to start on the list|Where to start on the list?]]
+  - Created: *2010-02-8 3:12* by David Drake
+  - Last Activity: *2010-02-8 9:29*
+  - Replies: 10
+- [[General Forum/Genus AF. Species DWM. Strain Alan|Genus: AF. Species: DWM. Strain: Alan]]
+  - Created: *2010-02-3 15:29* by moises
+  - Last Activity: *2010-02-8 4:00*
+  - Replies: 29
+- [[General Forum/Linking Goals and AF|Linking Goals and AF]]
+  - Created: *2010-01-22 9:53* by AndreasE
+  - Last Activity: *2010-02-8 16:56*
+  - Replies: 7
+- [[General Forum/DWM Eureka moment|DWM Eureka moment]]
+  - Created: *2010-02-8 14:59* by Avrum
+  - Last Activity: *2010-02-8 16:11*
+  - Replies: 4
+- [[General Forum/AutofocusAHK 0.9.3 release|AutofocusAHK 0.9.3 release]]
+  - Created: *2010-02-3 1:18* by Andreas Hofmann
+  - Last Activity: *2010-02-7 7:58*
+  - Replies: 37
+- [[General Forum/Confusion about dismissal|Confusion about dismissal]]
+  - Created: *2010-02-6 1:08* by Steve
+  - Last Activity: *2010-02-7 22:29*
+  - Replies: 19
+- [[General Forum/Why not DIT2|Why not DIT2?]]
+  - Created: *2010-02-7 19:06* by Mike Goethel
+  - Last Activity: *2010-02-7 20:11*
+  - Replies: 1
+- [[General Forum/One problem with DWM -- where to put waiting for and Agenda items|One problem with DWM -- where to put waiting for and Agenda items?]]
+  - Created: *2010-02-6 23:23* by David Drake
+  - Last Activity: *2010-02-7 12:45*
+  - Replies: 7
+- [[General Forum/DWM Notebook  Calendar question|DWM Notebook / Calendar question]]
+  - Created: *2010-02-5 15:01* by Steve
+  - Last Activity: *2010-02-6 21:56*
+  - Replies: 27
+- [[General Forum/Just registering to this forum|Just registering to this forum]]
+  - Created: *2010-02-6 14:46* by gerdbath
+  - Last Activity: *2010-02-6 17:30*
+  - Replies: 1
+- [[General Forum/How to start with DWM|How to start with DWM?]]
+  - Created: *2010-02-4 21:16* by Alex W.
+  - Last Activity: *2010-02-6 17:28*
+  - Replies: 14
+- [[General Forum/Brand New to This|Brand New to This]]
+  - Created: *2010-02-6 15:07* by Tucker
+  - Last Activity: *2010-02-6 16:56*
+  - Replies: 7
+- [[General Forum/home vs. work|home vs. work]]
+  - Created: *2009-01-5 17:12* by Jordan
+  - Last Activity: *2010-02-6 14:25*
+  - Replies: 31
+- [[General Forum/Empty shelves|Empty shelves]]
+  - Created: *2010-02-5 13:40* by Damien
+  - Last Activity: *2010-02-6 13:00*
+  - Replies: 20
+- [[General Forum/Procedural question|Procedural question]]
+  - Created: *2010-02-5 16:32* by Steve
+  - Last Activity: *2010-02-5 23:50*
+  - Replies: 14
+- [[General Forum/US v. UK English|US v. UK English?]]
+  - Created: *2010-02-2 10:45* by Mark Forster
+  - Last Activity: *2010-02-5 17:42*
+  - Replies: 65
+- [[General Forum/New Personal Information Management Tool @ Getting Things Done|New Personal Information Management Tool @ Getting Things Done]]
+  - Created: *2010-01-29 12:17* by Max Pastukhov
+  - Last Activity: *2010-02-5 15:46*
+  - Replies: 9
+- [[General Forum/Outline of New System|Outline of New System]]
+  - Created: *2010-02-1 11:49* by Mark Forster
+  - Last Activity: *2010-02-5 15:20*
+  - Replies: 172
+- [[General Forum/Urgent and Recurring Items|Urgent and Recurring Items]]
+  - Created: *2010-02-2 10:25* by Mark Forster
+  - Last Activity: *2010-02-4 9:44*
+  - Replies: 23
+- [[General Forum/DWM VS AF4 and questions|DWM VS AF4 and questions]]
+  - Created: *2010-02-4 19:40* by Jupiter
+  - Last Activity: *2010-02-4 21:41*
+  - Replies: 3
+- [[General Forum/Concerns about comments posted on DWM|Concerns about comments posted on DWM]]
+  - Created: *2010-02-4 9:13* by Skeg
+  - Last Activity: *2010-02-4 18:30*
+  - Replies: 24
+- [[General Forum/Who are the DITAF people And what is your system|Who are the DIT/AF people? And what is your system?]]
+  - Created: *2010-02-1 14:46* by Avrum
+  - Last Activity: *2010-02-4 17:41*
+  - Replies: 8
+- [[General Forum/Question re dated tasks|Question re dated tasks]]
+  - Created: *2010-02-3 16:13* by acedia
+  - Last Activity: *2010-02-4 17:28*
+  - Replies: 11
+- [[General Forum/How fast do you 'scan' your lists|How fast do you 'scan' your lists?]]
+  - Created: *2010-02-4 15:32* by Tijl Kindt
+  - Last Activity: *2010-02-4 17:06*
+  - Replies: 3
+- [[General Forum/Dead, done for, dismissed, deceased|Dead, done for, dismissed, deceased]]
+  - Created: *2010-02-2 14:13* by Avrum
+  - Last Activity: *2010-02-4 13:55*
+  - Replies: 36
+- [[General Forum/My AF4 thoughts so far|My AF4 thoughts so far]]
+  - Created: *2010-02-3 2:04* by Curt
+  - Last Activity: *2010-02-3 2:04*
+  - Replies: 0
+- [[General Forum/Recurring Revisited|Recurring Revisited]]
+  - Created: *2010-02-3 13:24* by TerriC
+  - Last Activity: *2010-02-3 23:32*
+  - Replies: 6
+- [[General Forum/New Future Focus System - Electronic Implementation|New "Future Focus" System - Electronic Implementation]]
+  - Created: *2010-02-3 21:26* by Gretchen
+  - Last Activity: *2010-02-3 21:26*
+  - Replies: 0
+- [[General Forum/AF and contexts|AF and contexts]]
+  - Created: *2010-02-2 18:34* by Eugene
+  - Last Activity: *2010-02-3 20:18*
+  - Replies: 5
+- [[General Forum/DWM (ex AF5 -DIT2)|DWM (ex AF5 -DIT2)]]
+  - Created: *2010-02-3 12:59* by Jupiter
+  - Last Activity: *2010-02-3 13:01*
+  - Replies: 1
+- [[General Forum/New Blog Posts|New Blog Posts]]
+  - Created: *2010-02-3 0:59* by Mark Forster
+  - Last Activity: *2010-02-3 0:59*
+  - Replies: 0
+- [[General Forum/AF4 AF2|AF4? AF2?]]
+  - Created: *2010-01-27 22:26* by Mark in Texas
+  - Last Activity: *2010-02-2 14:01*
+  - Replies: 10
+- [[General Forum/It matters what you choose|It matters what you choose]]
+  - Created: *2010-01-31 18:19* by Alan Baljeu
+  - Last Activity: *2010-02-1 8:40*
+  - Replies: 2
+- [[General Forum/The Power of a New List|The Power of a New List]]
+  - Created: *2010-02-1 15:06* by Mike
+  - Last Activity: *2010-02-1 20:59*
+  - Replies: 7
+- [[General Forum/AFH (AutoFocus Hierarchical)|AFH (AutoFocus Hierarchical)]]
+  - Created: *2010-01-29 7:48* by Laurence
+  - Last Activity: *2010-02-1 20:28*
+  - Replies: 19
+- [[General Forum/AF5 without a calendar|AF5 without a calendar]]
+  - Created: *2010-02-1 18:19* by Caleb
+  - Last Activity: *2010-02-1 18:19*
+  - Replies: 0
+- [[General Forum/Shortcomings of DIT|Shortcomings of DIT]]
+  - Created: *2010-01-29 20:18* by TK
+  - Last Activity: *2010-02-1 11:04*
+  - Replies: 5
+- [[General Forum/Making money out of DIT 2|Making money out of DIT 2]]
+  - Created: *2010-01-25 9:12* by Man of Kent
+  - Last Activity: *2010-01-31 23:22*
+  - Replies: 56
+- [[General Forum/Dismissing and decluttering|Dismissing and decluttering]]
+  - Created: *2010-01-30 9:57* by David C
+  - Last Activity: *2010-01-31 20:14*
+  - Replies: 5
+- [[General Forum/So how is DIT2 going today, Mark|So how is DIT2 going today, Mark?]]
+  - Created: *2010-01-22 13:58* by David Drake
+  - Last Activity: *2010-01-31 17:45*
+  - Replies: 21
+- [[General Forum/Another guess|Another guess]]
+  - Created: *2010-01-28 9:50* by Seraphim
+  - Last Activity: *2010-01-31 12:30*
+  - Replies: 16
+- [[General Forum/Mark's speeding up as time passes|Mark's speeding up as time passes]]
+  - Created: *2010-01-29 14:19* by Alan Baljeu
+  - Last Activity: *2010-01-30 16:34*
+  - Replies: 21
+- [[General Forum/Doublechecking understanding DITAF procedure|Doublechecking understanding DIT/AF procedure]]
+  - Created: *2010-01-29 18:28* by Bev
+  - Last Activity: *2010-01-30 0:15*
+  - Replies: 2
+- [[General Forum/“I’ll do it later because…”|“I’ll do it later because…”]]
+  - Created: *2010-01-28 15:19* by Avrum
+  - Last Activity: *2010-01-29 7:14*
+  - Replies: 7
+- [[General Forum/Good News and Bad News|Good News and Bad News]]
+  - Created: *2010-01-22 6:55* by Bev
+  - Last Activity: *2010-01-29 1:28*
+  - Replies: 13
+- [[General Forum/Do you use Project list (GTD) with AF|Do you use Project list (GTD) with AF?]]
+  - Created: *2010-01-29 12:19* by Eugene
+  - Last Activity: *2010-01-29 14:03*
+  - Replies: 2
+- [[General Forum/How does anyone use larger than a pocket sized notebook|How does anyone use larger than a pocket sized notebook?]]
+  - Created: *2010-01-19 21:27* by Lynn
+  - Last Activity: *2010-01-28 9:31*
+  - Replies: 11
+- [[General Forum/So, Mark...with this new DIT2...are you abandoning AF4|So, Mark...with this new DIT2...are you abandoning AF4?]]
+  - Created: *2010-01-26 4:00* by David Drake
+  - Last Activity: *2010-01-28 23:48*
+  - Replies: 40
+- [[General Forum/The best thing I have learnt so far|The best thing I have learnt so far]]
+  - Created: *2010-01-23 13:25* by Alison R
+  - Last Activity: *2010-01-28 17:30*
+  - Replies: 6
+- [[General Forum/Annoying Javascript Behavior when hitting ESC on this Website|Annoying Javascript Behavior when hitting ESC on this Website]]
+  - Created: *2010-01-28 4:38* by Jim R
+  - Last Activity: *2010-01-28 13:18*
+  - Replies: 7
+- [[General Forum/And I thought I was unique - a bit of fun|And I thought I was unique - a bit of fun?]]
+  - Created: *2010-01-27 22:43* by Alison R
+  - Last Activity: *2010-01-28 10:42*
+  - Replies: 1
+- [[General Forum/Mark's Activity=Productivity|Mark's Activity=Productivity]]
+  - Created: *2010-01-27 21:32* by TK
+  - Last Activity: *2010-01-27 22:36*
+  - Replies: 1
+- [[General Forum/NOT scheduling - the alternatives|NOT scheduling - the alternatives?]]
+  - Created: *2010-01-27 20:25* by Adele Bates
+  - Last Activity: *2010-01-27 22:36*
+  - Replies: 5
+- [[General Forum/Dismissal with AF4|Dismissal with AF4]]
+  - Created: *2010-01-26 21:01* by Jens
+  - Last Activity: *2010-01-27 21:21*
+  - Replies: 6
+- [[General Forum/New Blog Entry|New Blog Entry]]
+  - Created: *2010-01-26 13:44* by Mark Forster
+  - Last Activity: *2010-01-26 20:21*
+  - Replies: 5
+- [[General Forum/Slow Movers and Fast Movers|Slow Movers and Fast Movers]]
+  - Created: *2010-01-11 14:17* by AndreasE
+  - Last Activity: *2010-01-26 14:09*
+  - Replies: 19
+- [[General Forum/Easily distracted - is this the problem|Easily distracted - is this the problem?]]
+  - Created: *2010-01-25 9:16* by Man of Kent
+  - Last Activity: *2010-01-26 12:53*
+  - Replies: 17
+- [[General Forum/Where do you keep your lists|Where do you keep your lists?]]
+  - Created: *2010-01-25 19:30* by Alison R
+  - Last Activity: *2010-01-25 23:54*
+  - Replies: 3
+- [[General Forum/Recommended Books on Decision Making|Recommended Books on Decision Making]]
+  - Created: *2009-12-30 15:20* by Mark T.
+  - Last Activity: *2010-01-24 1:36*
+  - Replies: 18
+- [[General Forum/Seeking clarification re spam threads|Seeking clarification re spam threads]]
+  - Created: *2010-01-24 10:03* by Margaret1
+  - Last Activity: *2010-01-24 16:06*
+  - Replies: 2
+- [[General Forum/TAX RETURN TIPS|TAX RETURN TIPS]]
+  - Created: *2010-01-24 13:16* by Stephanie
+  - Last Activity: *2010-01-24 13:53*
+  - Replies: 2
+- [[General Forum/Guess what! I'm working on a new system!|Guess what! I'm working on a new system!]]
+  - Created: *2010-01-18 16:15* by Mark Forster
+  - Last Activity: *2010-01-24 12:27*
+  - Replies: 101
+- [[General Forum/Anybody else trying to do Mark's latest system before it's announced|Anybody else trying to do Mark's latest system before it's announced?]]
+  - Created: *2010-01-22 17:50* by Alan Baljeu
+  - Last Activity: *2010-01-24 0:48*
+  - Replies: 9
+- [[General Forum/A4 or A5 for AF|A4 or A5 for AF?]]
+  - Created: *2010-01-23 17:48* by Alison R
+  - Last Activity: *2010-01-23 18:57*
+  - Replies: 1
+- [[General Forum/Is there a way of just seeing new posts|Is there a way of just seeing new posts?]]
+  - Created: *2010-01-23 9:34* by Alison R
+  - Last Activity: *2010-01-23 13:21*
+  - Replies: 5
+- [[General Forum/New to AF|New to AF]]
+  - Created: *2010-01-22 16:41* by Mitch
+  - Last Activity: *2010-01-23 12:19*
+  - Replies: 7
+- [[General Forum/A Days Work Done versus Being On Track|"A Days Work Done" versus "Being On Track"]]
+  - Created: *2010-01-21 8:55* by AndreasE
+  - Last Activity: *2010-01-22 9:59*
+  - Replies: 13
+- [[General Forum/How to Make Your Dreams Come True|How to Make Your Dreams Come True]]
+  - Created: *2010-01-21 17:10* by Alison R
+  - Last Activity: *2010-01-22 8:16*
+  - Replies: 2
+- [[General Forum/New and looking for advice|New and looking for advice]]
+  - Created: *2010-01-20 14:11* by Alison R
+  - Last Activity: *2010-01-22 16:37*
+  - Replies: 2
+- [[General Forum/Making calls when driving and AF|Making calls when driving and AF]]
+  - Created: *2010-01-17 17:05* by Eugene
+  - Last Activity: *2010-01-22 14:23*
+  - Replies: 20
+- [[General Forum/AF4 What do you do with unfinished closed list in the end of the day|AF4: What do you do with unfinished closed list in the end of the day?]]
+  - Created: *2010-01-18 19:16* by Artem Marchenko
+  - Last Activity: *2010-01-22 11:50*
+  - Replies: 9
+- [[General Forum/projects, calendars, life plan|projects, calendars, life plan]]
+  - Created: *2010-01-19 1:04* by matthew
+  - Last Activity: *2010-01-21 22:07*
+  - Replies: 10
+- [[General Forum/What software do you use for the Discussion Forum|What software do you use for the Discussion Forum?]]
+  - Created: *2010-01-19 18:25* by Martin Messier
+  - Last Activity: *2010-01-20 14:07*
+  - Replies: 3
+- [[General Forum/Starting AF4 Monday. Tips and Best practices and advice welcome.|Starting AF4 Monday. Tips and Best practices and advice welcome.]]
+  - Created: *2010-01-18 0:20* by Phil
+  - Last Activity: *2010-01-19 20:15*
+  - Replies: 6
+- [[General Forum/Loving AF4 - Thank You Mark|Loving AF4 - Thank You Mark]]
+  - Created: *2010-01-19 14:12* by Lucinda
+  - Last Activity: *2010-01-19 14:55*
+  - Replies: 2
+- [[General Forum/No time for AF list, missing items...|No time for AF list, missing items...]]
+  - Created: *2010-01-18 18:36* by John
+  - Last Activity: *2010-01-19 14:51*
+  - Replies: 4
+- [[General Forum/Interesting story about procrastination|Interesting story about procrastination]]
+  - Created: *2010-01-7 12:49* by Vp
+  - Last Activity: *2010-01-18 18:36*
+  - Replies: 2
+- [[General Forum/Goals how to|Goals: how to]]
+  - Created: *2010-01-11 21:58* by John
+  - Last Activity: *2010-01-18 13:17*
+  - Replies: 4
+- [[General Forum/How do you track projects|How do you track projects?]]
+  - Created: *2010-01-17 10:50* by Eugene
+  - Last Activity: *2010-01-17 17:20*
+  - Replies: 2
+- [[General Forum/After one year of AF -- some stats|After one year of AF -- some stats]]
+  - Created: *2010-01-4 16:12* by Marc (from Brussels)
+  - Last Activity: *2010-01-16 17:09*
+  - Replies: 4
+- [[General Forum/autofocus web app public alpha|autofocus web app public alpha]]
+  - Created: *2010-01-13 17:01* by Jeff Mikels
+  - Last Activity: *2010-01-15 7:56*
+  - Replies: 7
+- [[General Forum/AF4 Update|AF4 Update?]]
+  - Created: *2010-01-15 0:58* by Ferris Wren
+  - Last Activity: *2010-01-15 2:16*
+  - Replies: 1
+- [[General Forum/AF4 Electronic VS paper|AF4: Electronic VS paper]]
+  - Created: *2010-01-11 14:13* by Artem Marchenko
+  - Last Activity: *2010-01-15 22:40*
+  - Replies: 15
+- [[General Forum/AF4 Paper and Capture system|AF4 Paper and Capture system]]
+  - Created: *2010-01-11 23:52* by David
+  - Last Activity: *2010-01-13 1:20*
+  - Replies: 8
+- [[General Forum/The Checklist Manifesto|The Checklist Manifesto]]
+  - Created: *2010-01-11 15:27* by Jim (Atlanta)
+  - Last Activity: *2010-01-13 14:38*
+  - Replies: 2
+- [[General Forum/AF4 Paper - Scanning list and Contacts|AF4 Paper - Scanning list and Contacts]]
+  - Created: *2010-01-12 19:41* by David P
+  - Last Activity: *2010-01-13 11:58*
+  - Replies: 4
+- [[General Forum/Considering returning to PDA for AF|Considering returning to PDA for AF]]
+  - Created: *2010-01-5 14:30* by Laurence
+  - Last Activity: *2010-01-11 20:43*
+  - Replies: 6
+- [[General Forum/Personal Updates|Personal Updates]]
+  - Created: *2009-12-24 10:46* by Mark Forster
+  - Last Activity: *2010-01-10 19:26*
+  - Replies: 18
+- [[General Forum/First step - New GTD metodology with AF4|First step - New GTD metodology with AF4]]
+  - Created: *2010-01-6 20:23* by Jupiter
+  - Last Activity: *2010-01-9 23:14*
+  - Replies: 9
+- [[General Forum/Productivity Games|Productivity Games]]
+  - Created: *2009-12-17 16:05* by Mel
+  - Last Activity: *2010-01-9 18:24*
+  - Replies: 18
+- [[General Forum/Thoughts behind AF4|Thoughts behind AF4]]
+  - Created: *2010-01-7 11:48* by Hans V
+  - Last Activity: *2010-01-7 12:40*
+  - Replies: 1
+- [[General Forum/Combined MF Approach|Combined MF Approach]]
+  - Created: *2010-01-6 22:52* by Man of Kent
+  - Last Activity: *2010-01-6 22:52*
+  - Replies: 0
+- [[General Forum/Bigger is better|Bigger is better?]]
+  - Created: *2010-01-1 20:33* by Alan Baljeu
+  - Last Activity: *2010-01-6 19:04*
+  - Replies: 9
+- [[General Forum/Stuck in the middle with . . . .|Stuck in the middle with . . . . ?]]
+  - Created: *2009-12-29 19:10* by Roger J
+  - Last Activity: *2010-01-4 17:32*
+  - Replies: 12
+- [[General Forum/AF on David Seah|AF on David Seah]]
+  - Created: *2010-01-4 15:26* by Avrum
+  - Last Activity: *2010-01-4 17:12*
+  - Replies: 1
+- [[General Forum/Reading (Almost) Anything On Line|Reading (Almost) Anything On Line]]
+  - Created: *2010-01-1 13:26* by moises
+  - Last Activity: *2010-01-2 9:05*
+  - Replies: 2
+- [[General Forum/Announcing the end of e-mail overload  Not possible with AF|Announcing the end of e-mail overload :: Not possible with AF ?]]
+  - Created: *2010-01-2 11:22* by Seykota Steve
+  - Last Activity: *2010-01-2 16:26*
+  - Replies: 1
+- [[General Forum/How to continue working the list|How to continue working the list]]
+  - Created: *2009-12-23 6:01* by Eugene
+  - Last Activity: *2010-01-2 11:18*
+  - Replies: 39
+- [[General Forum/Gopingme good Tickler system|Gopingme good Tickler system ?]]
+  - Created: *2010-01-1 19:40* by Henrik Ekenberg
+  - Last Activity: *2010-01-1 19:40*
+  - Replies: 0
+- [[General Forum/What do you use for goal review|What do you use for goal review?]]
+  - Created: *2009-12-29 7:08* by Curt
+  - Last Activity: *2009-12-31 12:10*
+  - Replies: 4
+- [[General Forum/My AF Setup with Things|My AF Setup with Things]]
+  - Created: *2009-12-29 23:56* by Musaab
+  - Last Activity: *2009-12-30 11:13*
+  - Replies: 2
+- [[General Forum/Let's focus on AF4|Let's focus on AF4]]
+  - Created: *2009-12-23 9:47* by Laurence
+  - Last Activity: *2009-12-27 12:48*
+  - Replies: 4
+- [[General Forum/DIT & AF4|DIT & AF4]]
+  - Created: *2009-12-19 13:16* by Jupiter
+  - Last Activity: *2009-12-24 1:54*
+  - Replies: 11
+- [[General Forum/Cosmopolitan, orgasms & productivity|Cosmopolitan, orgasms & productivity]]
+  - Created: *2009-12-23 23:33* by avrum
+  - Last Activity: *2009-12-24 18:50*
+  - Replies: 4
+- [[General Forum/Autofocus 1 versus Autofocus 4 - how is it going, Mark|Autofocus 1 versus Autofocus 4 - how is it going, Mark?]]
+  - Created: *2009-12-22 3:28* by David Drake
+  - Last Activity: *2009-12-23 5:54*
+  - Replies: 8
+- [[General Forum/Goals for 2010 New Years Resolutions|Goals for 2010? New Years Resolutions?]]
+  - Created: *2009-12-21 12:40* by Jacqueline
+  - Last Activity: *2009-12-23 20:52*
+  - Replies: 10
+- [[General Forum/One list suits all|One list suits all?]]
+  - Created: *2009-12-20 14:17* by Eugene
+  - Last Activity: *2009-12-23 14:33*
+  - Replies: 7
+- [[General Forum/the superiority of AF4|the superiority of AF4]]
+  - Created: *2009-12-15 1:11* by isd
+  - Last Activity: *2009-12-23 14:12*
+  - Replies: 3
+- [[General Forum/Recurrent Tasks Revisited|Recurrent Tasks Revisited]]
+  - Created: *2009-12-19 11:51* by moises
+  - Last Activity: *2009-12-22 6:55*
+  - Replies: 6
+- [[General Forum/Time management tip When writing long replies...|Time management tip: When writing long replies...]]
+  - Created: *2009-12-22 3:16* by Silvia
+  - Last Activity: *2009-12-22 3:16*
+  - Replies: 0
+- [[General Forum/Revisiting AF1|Revisiting AF1]]
+  - Created: *2009-12-18 9:33* by Mark Forster
+  - Last Activity: *2009-12-22 18:39*
+  - Replies: 15
+- [[General Forum/Alan's two-rule productivity system|Alan's two-rule productivity system]]
+  - Created: *2009-12-20 0:35* by Alan Baljeu
+  - Last Activity: *2009-12-22 13:40*
+  - Replies: 5
+- [[General Forum/New Group for Adult Conversaton|New Group for Adult Conversaton]]
+  - Created: *2009-12-21 22:07* by Mike
+  - Last Activity: *2009-12-22 10:10*
+  - Replies: 12
+- [[General Forum/Funny Alltop Heading|Funny Alltop Heading]]
+  - Created: *2009-12-17 20:19* by Gerry
+  - Last Activity: *2009-12-21 17:02*
+  - Replies: 52
+- [[General Forum/Very sharp looking online to-do list (teux deux)|Very sharp looking online to-do list (teux deux)]]
+  - Created: *2009-12-17 15:39* by avrum
+  - Last Activity: *2009-12-19 5:30*
+  - Replies: 14
+- [[General Forum/Let Go, Let (whatever)|Let Go, Let (whatever)]]
+  - Created: *2009-12-16 9:56* by Mike
+  - Last Activity: *2009-12-19 22:41*
+  - Replies: 14
+- [[General Forum/Twitter was hacked|Twitter was hacked]]
+  - Created: *2009-12-18 23:31* by Andreas Hofmann
+  - Last Activity: *2009-12-19 21:39*
+  - Replies: 1
+- [[General Forum/@Agenda|@Agenda?]]
+  - Created: *2009-12-19 13:14* by Borisoff
+  - Last Activity: *2009-12-19 14:48*
+  - Replies: 2
+- [[General Forum/Drawing the line of demarcation|Drawing the line of demarcation]]
+  - Created: *2009-09-27 14:04* by moises
+  - Last Activity: *2009-12-18 17:58*
+  - Replies: 29
+- [[General Forum/Books to skim, Books to buy|Books to skim, Books to buy]]
+  - Created: *2009-06-19 16:40* by Avrum
+  - Last Activity: *2009-12-17 7:03*
+  - Replies: 57
+- [[General Forum/Mark, are you there|Mark, are you there?]]
+  - Created: *2009-12-14 4:17* by David Drake
+  - Last Activity: *2009-12-17 16:00*
+  - Replies: 26
+- [[General Forum/Hybrid AF list to help me stay focussed|Hybrid AF list to help me stay focussed?]]
+  - Created: *2009-12-15 23:19* by Dave
+  - Last Activity: *2009-12-17 14:56*
+  - Replies: 9
+- [[General Forum/Dedicated Book recommendation thread|Dedicated Book recommendation thread]]
+  - Created: *2009-12-16 16:30* by Jay
+  - Last Activity: *2009-12-17 14:28*
+  - Replies: 3
+- [[General Forum/Update on Going List-Free|Update on Going List-Free]]
+  - Created: *2009-12-3 3:22* by Mel
+  - Last Activity: *2009-12-16 9:50*
+  - Replies: 91
+- [[General Forum/FocusPad now syncs between the web and iPhone|FocusPad now syncs between the web and iPhone]]
+  - Created: *2009-12-1 14:56* by Tony
+  - Last Activity: *2009-12-16 6:55*
+  - Replies: 13
+- [[General Forum/Coping with Anxiety|Coping with Anxiety]]
+  - Created: *2009-12-10 14:00* by Veslavvv
+  - Last Activity: *2009-12-15 7:51*
+  - Replies: 20
+- [[General Forum/Cleaning Up the Discussion Forum|Cleaning Up the Discussion Forum]]
+  - Created: *2009-12-14 15:30* by Mark T.
+  - Last Activity: *2009-12-15 23:03*
+  - Replies: 12
+- [[General Forum/How to Find Balance Between Vacilating and Being Rigid|How to Find Balance Between Vacilating and Being Rigid]]
+  - Created: *2009-12-15 21:44* by Mark T.
+  - Last Activity: *2009-12-15 23:02*
+  - Replies: 2
+- [[General Forum/Autofocus and external Task lists|Autofocus and external Task lists]]
+  - Created: *2009-12-15 8:46* by Felix Geisendörfer
+  - Last Activity: *2009-12-15 19:42*
+  - Replies: 5
+- [[General Forum/MF Book about AF|MF Book about AF ?]]
+  - Created: *2009-12-14 9:57* by Jupiter
+  - Last Activity: *2009-12-14 19:42*
+  - Replies: 2
+- [[General Forum/What are lever arch files called in the United States and where can I get them|What are "lever arch files" called in the United States and where can I get them?]]
+  - Created: *2009-11-18 2:08* by Mark T.
+  - Last Activity: *2009-12-13 0:43*
+  - Replies: 16
+- [[General Forum/An argument for tweaking (and tweaking and tweaking)|An argument for tweaking (and tweaking and tweaking)]]
+  - Created: *2009-12-12 3:49* by Peter Knight
+  - Last Activity: *2009-12-12 17:20*
+  - Replies: 2
+- [[General Forum/name of closed list|name of "closed" list]]
+  - Created: *2009-12-4 16:05* by tessa
+  - Last Activity: *2009-12-7 21:39*
+  - Replies: 9
+- [[General Forum/Autofocus is getting viral!|Autofocus is getting viral?!?]]
+  - Created: *2009-12-3 3:56* by Jacqueline
+  - Last Activity: *2009-12-3 21:06*
+  - Replies: 1
+- [[General Forum/question regarding the Dismissal process... and sequential items...|question regarding the "Dismissal" process... and sequential items...]]
+  - Created: *2009-12-3 5:37* by TrevorML
+  - Last Activity: *2009-12-3 13:35*
+  - Replies: 1
+- [[General Forum/Excellent Uses for Air Mattresses|Excellent Uses for Air Mattresses]]
+  - Created: *2009-12-3 12:00* by Vaddexexharce
+  - Last Activity: *2009-12-3 12:00*
+  - Replies: 0
+- [[General Forum/LF ProdutivityInspirational blogs compatible w Autofocus|LF: Produtivity/Inspirational blogs compatible w/ Autofocus]]
+  - Created: *2009-12-1 4:48* by avrum
+  - Last Activity: *2009-12-2 18:52*
+  - Replies: 12
+- [[General Forum/What are you up to these days|What are you up to these days?]]
+  - Created: *2009-11-29 18:08* by Alan Baljeu
+  - Last Activity: *2009-12-1 0:13*
+  - Replies: 6
+- [[General Forum/AF for the young 'uns|AF for the young 'uns]]
+  - Created: *2009-11-22 17:41* by Sarah
+  - Last Activity: *2009-11-29 3:25*
+  - Replies: 5
+- [[General Forum/Wow...it is quiet here...Mark, what are you up to these days|Wow...it is quiet here...Mark, what are you up to these days?]]
+  - Created: *2009-11-6 15:41* by David Drake
+  - Last Activity: *2009-11-29 15:13*
+  - Replies: 104
+- [[General Forum/Is AF4 the last version Mark, are you done due to retirement|Is AF4 the last version? Mark, are you done due to retirement?]]
+  - Created: *2009-11-25 3:06* by David Drake
+  - Last Activity: *2009-11-28 15:51*
+  - Replies: 11
+- [[General Forum/Putting everything on the list|Putting everything on the list]]
+  - Created: *2009-11-14 8:22* by Laurence
+  - Last Activity: *2009-11-27 22:34*
+  - Replies: 28
+- [[General Forum/Get Everything Done iPhone application|Get Everything Done iPhone application]]
+  - Created: *2009-10-31 16:58* by Alex
+  - Last Activity: *2009-11-26 4:29*
+  - Replies: 57
+- [[General Forum/A4 With A BinderSingle Sheets|A4 With A Binder/Single Sheets]]
+  - Created: *2009-11-23 23:33* by Gordon
+  - Last Activity: *2009-11-25 14:09*
+  - Replies: 9
+- [[General Forum/csvAF4 Windows-based AF4 application|csvAF4: Windows-based AF4 application]]
+  - Created: *2009-11-15 3:39* by mit
+  - Last Activity: *2009-11-23 7:55*
+  - Replies: 13
+- [[General Forum/Contexts (or lack of) in AF|Contexts (or lack of) in AF]]
+  - Created: *2009-11-16 18:10* by antonvaltaz
+  - Last Activity: *2009-11-17 22:02*
+  - Replies: 5
+- [[General Forum/What or who is IIRC|What or who is "IIRC"?]]
+  - Created: *2009-11-17 14:06* by Mark T.
+  - Last Activity: *2009-11-17 15:10*
+  - Replies: 2
+- [[General Forum/AF4 - What's your online desktopmobile web-based implementation|AF4 - What's your online desktop/mobile web-based implementation?]]
+  - Created: *2009-10-14 10:37* by sabre23t
+  - Last Activity: *2009-11-17 13:19*
+  - Replies: 23
+- [[General Forum/This is it – I dreamt about AF4 !!|This is it – I dreamt about AF4 !!]]
+  - Created: *2009-11-16 10:15* by Walter
+  - Last Activity: *2009-11-16 23:13*
+  - Replies: 4
+- [[General Forum/An Experiment|An Experiment]]
+  - Created: *2009-11-16 9:38* by Mike
+  - Last Activity: *2009-11-16 17:35*
+  - Replies: 4
+- [[General Forum/Another AF4 and  or DIT iphone app ~ and this one IS free|Another AF4 and / or DIT iphone app ~ and this one IS free]]
+  - Created: *2009-11-13 9:13* by Mike
+  - Last Activity: *2009-11-16 16:42*
+  - Replies: 7
+- [[General Forum/Theory of Auto Focus 4|Theory of Auto Focus 4]]
+  - Created: *2009-11-13 12:56* by Mark T.
+  - Last Activity: *2009-11-16 13:49*
+  - Replies: 4
+- [[General Forum/Autofocus and anxiety|Autofocus and anxiety]]
+  - Created: *2009-09-19 2:05* by Steve
+  - Last Activity: *2009-11-13 9:35*
+  - Replies: 12
+- [[General Forum/Declaring a backlog|Declaring a backlog]]
+  - Created: *2009-11-12 12:32* by Nicole
+  - Last Activity: *2009-11-13 20:19*
+  - Replies: 8
+- [[General Forum/Project Managers should be aware of this tool|Project Managers should be aware of this tool]]
+  - Created: *2009-11-12 9:32* by TK
+  - Last Activity: *2009-11-12 9:32*
+  - Replies: 0
+- [[General Forum/Planning - What Works|Planning - What Works?]]
+  - Created: *2009-10-15 19:42* by Man of Kent
+  - Last Activity: *2009-11-9 13:21*
+  - Replies: 13
+- [[General Forum/Hello|Hello]]
+  - Created: *2009-11-8 6:23* by Bait Boat
+  - Last Activity: *2009-11-8 6:23*
+  - Replies: 0
+- [[General Forum/Stats on The Line and Review|Stats on The Line and Review]]
+  - Created: *2009-11-6 17:56* by Sarah
+  - Last Activity: *2009-11-6 20:32*
+  - Replies: 2
+- [[General Forum/That stuck task|That stuck task]]
+  - Created: *2009-11-2 14:09* by Alan Baljeu
+  - Last Activity: *2009-11-6 14:26*
+  - Replies: 10
+- [[General Forum/One Sentence Summary of AutoFocus|One Sentence Summary of AutoFocus?]]
+  - Created: *2009-01-12 15:51* by Mark Forster
+  - Last Activity: *2009-11-6 10:21*
+  - Replies: 48
+- [[General Forum/Closed List approach does really work!!|Closed List approach does really work!!]]
+  - Created: *2006-10-16 23:39* by Steve Wynn
+  - Last Activity: *2009-11-4 12:25*
+  - Replies: 8
+- [[General Forum/AF4 question|AF4 question]]
+  - Created: *2009-10-31 8:16* by rulfzid
+  - Last Activity: *2009-11-2 14:01*
+  - Replies: 10
+- [[General Forum/email|email]]
+  - Created: *2009-10-21 17:07* by Alan Baljeu
+  - Last Activity: *2009-10-31 15:15*
+  - Replies: 19
+- [[General Forum/Knowing what's on the whole list|Knowing what's on the whole list]]
+  - Created: *2009-10-22 16:53* by Walter
+  - Last Activity: *2009-10-30 4:28*
+  - Replies: 7
+- [[General Forum/My Review of FocusPad (FP)|My Review of FocusPad (FP)]]
+  - Created: *2009-10-6 9:13* by Stefano F. Rausch
+  - Last Activity: *2009-10-30 2:13*
+  - Replies: 28
+- [[General Forum/Book review|Book review]]
+  - Created: *2009-01-20 19:38* by Seraphim
+  - Last Activity: *2009-10-30 17:36*
+  - Replies: 17
+- [[General Forum/Non-productive fun activities in or out of AF|Non-productive "fun" activities: in or out of AF?]]
+  - Created: *2009-10-23 18:10* by Jim S
+  - Last Activity: *2009-10-30 16:15*
+  - Replies: 15
+- [[General Forum/FocusPad for iPhone released!|FocusPad for iPhone released!]]
+  - Created: *2009-10-2 21:39* by Tony
+  - Last Activity: *2009-10-30 12:13*
+  - Replies: 68
+- [[General Forum/AF4 - What's your Microsoft Outlook implementation|AF4 - What's your Microsoft Outlook implementation?]]
+  - Created: *2009-09-12 13:15* by Frank
+  - Last Activity: *2009-10-29 19:23*
+  - Replies: 28
+- [[General Forum/Dyson Bladeless Fan|Dyson Bladeless Fan]]
+  - Created: *2009-10-29 0:05* by HalsMazyskale
+  - Last Activity: *2009-10-29 0:05*
+  - Replies: 0
+- [[General Forum/AF on paper or software|AF on paper or software ?]]
+  - Created: *2009-10-17 12:09* by Henrik Ekenberg
+  - Last Activity: *2009-10-28 4:07*
+  - Replies: 40
+- [[General Forum/Progress & Questions|Progress & Questions]]
+  - Created: *2009-01-7 14:52* by Carl
+  - Last Activity: *2009-10-28 20:51*
+  - Replies: 14
+- [[General Forum/OmniFocus for AF4|OmniFocus for AF4]]
+  - Created: *2009-09-24 3:58* by ds
+  - Last Activity: *2009-10-26 13:10*
+  - Replies: 26
+- [[General Forum/Evernote|Evernote]]
+  - Created: *2009-10-23 12:37* by Mike
+  - Last Activity: *2009-10-25 10:37*
+  - Replies: 19
+- [[General Forum/Help for a composer daily schedules+AF4|Help for a composer: daily schedules+AF4]]
+  - Created: *2009-10-22 17:42* by Jacob
+  - Last Activity: *2009-10-23 19:26*
+  - Replies: 3
+- [[General Forum/Which AF system do you use|Which AF system do you use ?]]
+  - Created: *2009-10-19 7:35* by Henrik Ekenberg
+  - Last Activity: *2009-10-21 17:50*
+  - Replies: 35
+- [[General Forum/Funny feeling using AF|Funny feeling using AF]]
+  - Created: *2009-10-21 15:16* by metatraderea
+  - Last Activity: *2009-10-21 15:16*
+  - Replies: 0
+- [[General Forum/Bad idea or not|Bad idea or not ?]]
+  - Created: *2009-10-20 13:44* by Henrik Ekenberg
+  - Last Activity: *2009-10-20 16:46*
+  - Replies: 5
+- [[General Forum/Important question about AF4|Important question about AF4]]
+  - Created: *2009-10-18 5:49* by David Drake
+  - Last Activity: *2009-10-19 9:07*
+  - Replies: 5
+- [[General Forum/AF4 in practice|AF4 in practice ?]]
+  - Created: *2009-10-16 7:25* by Henrik Ekenberg
+  - Last Activity: *2009-10-19 9:01*
+  - Replies: 15
+- [[General Forum/Where is Mark Forster|Where is Mark Forster?]]
+  - Created: *2009-10-13 18:16* by Rondon
+  - Last Activity: *2009-10-18 2:25*
+  - Replies: 13
+- [[General Forum/Novel implementation of AF4 in OneNote|Novel implementation of AF4 in OneNote]]
+  - Created: *2009-10-2 2:46* by Alan Baljeu
+  - Last Activity: *2009-10-17 8:34*
+  - Replies: 31
+- [[General Forum/AF (especially AF4) + Aligning Markers = WIN!|AF (especially AF4) + Aligning Markers = WIN!]]
+  - Created: *2009-09-11 9:36* by nuntym
+  - Last Activity: *2009-10-17 22:21*
+  - Replies: 7
+- [[General Forum/Coming from GTD to AF4|Coming from GTD to AF4]]
+  - Created: *2009-10-5 14:41* by Crown
+  - Last Activity: *2009-10-15 8:35*
+  - Replies: 13
+- [[General Forum/1st message here|1st message here]]
+  - Created: *2009-10-15 20:54* by Hydrolyze
+  - Last Activity: *2009-10-15 20:54*
+  - Replies: 0
+- [[General Forum/Please recommend a free online mind mapping programme|Please recommend a free online mind mapping programme]]
+  - Created: *2009-10-13 10:54* by little b
+  - Last Activity: *2009-10-15 18:18*
+  - Replies: 10
+- [[General Forum/Adventure field|"Adventure field"]]
+  - Created: *2009-10-15 5:33* by Ben
+  - Last Activity: *2009-10-15 17:43*
+  - Replies: 3
+- [[General Forum/Preliminary AF4 instructions in PDF|Preliminary AF4 instructions in PDF]]
+  - Created: *2009-10-12 4:46* by rflazaro
+  - Last Activity: *2009-10-14 0:25*
+  - Replies: 3
+- [[General Forum/Online time matrix (urgent  important...) software|Online time matrix (urgent / important...) software]]
+  - Created: *2009-10-12 19:34* by Brian T
+  - Last Activity: *2009-10-13 22:18*
+  - Replies: 4
+- [[General Forum/Please help me with my system!|Please help me with my system!]]
+  - Created: *2009-10-8 17:43* by Melinda
+  - Last Activity: *2009-10-12 19:17*
+  - Replies: 16
+- [[General Forum/Mark may be right...|Mark may be right...]]
+  - Created: *2009-10-7 18:31* by Avrum
+  - Last Activity: *2009-10-10 18:24*
+  - Replies: 7
+- [[General Forum/AF4|AF4]]
+  - Created: *2009-10-8 20:33* by azrael
+  - Last Activity: *2009-10-10 17:35*
+  - Replies: 9
+- [[General Forum/AF4 & DIT|AF4 & DIT]]
+  - Created: *2009-10-6 14:57* by titch
+  - Last Activity: *2009-10-8 5:18*
+  - Replies: 6
+- [[General Forum/Stop tweaking and start doing|Stop tweaking and start doing]]
+  - Created: *2009-10-7 14:38* by Alan Baljeu
+  - Last Activity: *2009-10-8 2:10*
+  - Replies: 4
+- [[General Forum/Review of Focuspad in Itunes|Review of Focuspad in Itunes]]
+  - Created: *2009-10-7 15:26* by Jonlat
+  - Last Activity: *2009-10-7 20:19*
+  - Replies: 1
+- [[General Forum/AF2 on IPhone's Listomni|AF2 on IPhone's Listomni]]
+  - Created: *2009-06-30 23:24* by Mel
+  - Last Activity: *2009-10-7 14:06*
+  - Replies: 31
+- [[General Forum/FocusPad tutorial|FocusPad tutorial]]
+  - Created: *2009-10-7 10:08* by Tony
+  - Last Activity: *2009-10-7 10:08*
+  - Replies: 0
+- [[General Forum/Why AF4 is the best one yet.|Why AF4 is the best one yet.]]
+  - Created: *2009-09-27 22:29* by Sarah
+  - Last Activity: *2009-10-6 3:55*
+  - Replies: 4
+- [[General Forum/Doing two tasks simultaneously from AF4 open list ...|Doing two tasks simultaneously from AF4 open list ...]]
+  - Created: *2009-09-19 1:55* by sabre23t
+  - Last Activity: *2009-10-5 22:26*
+  - Replies: 65
+- [[General Forum/Working from Home Separate Lists to Stay Focused|Working from Home: Separate Lists to Stay Focused?]]
+  - Created: *2009-09-7 8:59* by Eric G
+  - Last Activity: *2009-10-5 12:10*
+  - Replies: 28
+- [[General Forum/DIT, AF1, RAF, AF4...Where does a n00b start|DIT, AF1, RAF, AF4...Where does a n00b start?]]
+  - Created: *2009-10-2 21:31* by JeremyDS
+  - Last Activity: *2009-10-4 4:22*
+  - Replies: 13
+- [[General Forum/Notebooks - After trying a few what works for you|Notebooks - After trying a few what works for you?]]
+  - Created: *2009-08-10 13:37* by Jonathan
+  - Last Activity: *2009-10-2 21:48*
+  - Replies: 36
+- [[General Forum/Long-term satisfaction with time-management tools|Long-term satisfaction with time-management tools]]
+  - Created: *2009-09-26 12:19* by Steve
+  - Last Activity: *2009-10-1 0:53*
+  - Replies: 35
+- [[General Forum/AF V.4 Flowchart|AF V.4 Flowchart]]
+  - Created: *2009-09-15 5:04* by Grant Sayer
+  - Last Activity: *2009-09-29 9:32*
+  - Replies: 18
+- [[General Forum/Technical AF-4 Question|Technical AF-4 Question]]
+  - Created: *2009-09-27 17:19* by Steve
+  - Last Activity: *2009-09-28 21:13*
+  - Replies: 22
+- [[General Forum/Mark, are you there|Mark, are you there?]]
+  - Created: *2009-09-24 6:56* by David Drake
+  - Last Activity: *2009-09-28 19:11*
+  - Replies: 9
+- [[General Forum/AF4 with dismissal|AF4 with dismissal?]]
+  - Created: *2009-09-10 0:26* by Seraphim
+  - Last Activity: *2009-09-25 11:26*
+  - Replies: 18
+- [[General Forum/Tips to keep me productive when I return to work|Tips to keep me productive when I return to work]]
+  - Created: *2009-09-17 14:32* by Kate Davis
+  - Last Activity: *2009-09-24 8:46*
+  - Replies: 9
+- [[General Forum/Condensing AF4 list with 43 folders|Condensing AF4 list with 43 folders]]
+  - Created: *2009-09-22 20:06* by ubi
+  - Last Activity: *2009-09-23 23:10*
+  - Replies: 2
+- [[General Forum/AF and Exercise|AF and Exercise]]
+  - Created: *2009-09-21 1:51* by TK
+  - Last Activity: *2009-09-22 7:15*
+  - Replies: 3
+- [[General Forum/Tweaking AF4|Tweaking AF4]]
+  - Created: *2009-09-15 0:36* by Wooba
+  - Last Activity: *2009-09-22 23:11*
+  - Replies: 14
+- [[General Forum/Dealing with parallel tasks, or context dependent tasks|Dealing with parallel tasks, or context dependent tasks]]
+  - Created: *2009-09-21 19:48* by Gadgety
+  - Last Activity: *2009-09-22 11:28*
+  - Replies: 2
+- [[General Forum/Three Lists (more or less)|Three Lists (more or less)]]
+  - Created: *2009-09-22 0:27* by JTKaspar
+  - Last Activity: *2009-09-22 11:25*
+  - Replies: 2
+- [[General Forum/Mark How are you coming with AF 4|Mark: How are you coming with AF 4?]]
+  - Created: *2009-09-21 1:56* by TK
+  - Last Activity: *2009-09-21 1:56*
+  - Replies: 0
+- [[General Forum/What's wrong with DIT|What's wrong with DIT?]]
+  - Created: *2009-09-15 23:17* by Pete Parker
+  - Last Activity: *2009-09-19 18:02*
+  - Replies: 11
+- [[General Forum/AF4 done wrong is good too|AF4 done wrong is good too]]
+  - Created: *2009-09-14 17:09* by slothbear
+  - Last Activity: *2009-09-16 12:39*
+  - Replies: 8
+- [[General Forum/I see AF4 as a hybrid of DIT -- this is good!|I see AF4 as a hybrid of DIT -- this is good!]]
+  - Created: *2009-09-14 13:53* by David Drake
+  - Last Activity: *2009-09-16 10:54*
+  - Replies: 18
+- [[General Forum/AF4 and due dates|AF4 and due dates]]
+  - Created: *2009-09-14 22:09* by JTKaspar
+  - Last Activity: *2009-09-15 4:49*
+  - Replies: 2
+- [[General Forum/LONG term planning|LONG term planning]]
+  - Created: *2009-09-10 13:44* by Joseph
+  - Last Activity: *2009-09-14 6:30*
+  - Replies: 10
+- [[General Forum/In AF4, OK to put everything into the Backlog whenever Active List starts getting sluggish|In AF4, OK to put everything into the Backlog whenever Active List starts getting sluggish?]]
+  - Created: *2009-09-8 6:38* by Seraphim
+  - Last Activity: *2009-09-14 3:21*
+  - Replies: 32
+- [[General Forum/suggestion to make this website even better|suggestion to make this website even better]]
+  - Created: *2009-09-10 12:58* by Evelyne
+  - Last Activity: *2009-09-12 4:03*
+  - Replies: 5
+- [[General Forum/AF and telephone calls|AF and telephone calls]]
+  - Created: *2009-09-10 9:24* by Andy Price
+  - Last Activity: *2009-09-11 8:33*
+  - Replies: 7
+- [[General Forum/Intuition and the open list|Intuition and the open list]]
+  - Created: *2009-09-10 15:52* by Sarah
+  - Last Activity: *2009-09-11 2:05*
+  - Replies: 4
+- [[General Forum/Billable Time|Billable Time?]]
+  - Created: *2009-07-8 16:37* by Gretchen Cawthon
+  - Last Activity: *2009-09-11 20:55*
+  - Replies: 10
+- [[General Forum/Latest thinking on AF4 and projects|Latest thinking on AF4 and projects?]]
+  - Created: *2009-09-7 14:08* by Frederick H
+  - Last Activity: *2009-09-11 20:17*
+  - Replies: 23
+- [[General Forum/lowtech organising widget recommendation|lowtech organising widget recommendation]]
+  - Created: *2009-09-10 22:46* by little b
+  - Last Activity: *2009-09-10 22:46*
+  - Replies: 0
+- [[General Forum/AF4 does the order matter in the active list|AF4: does the order matter in the active list?]]
+  - Created: *2009-09-9 10:13* by Brab
+  - Last Activity: *2009-09-10 16:12*
+  - Replies: 5
+- [[General Forum/AF4 Reverse Mode and Multiple Passes|AF4: Reverse Mode and Multiple Passes]]
+  - Created: *2009-09-10 15:53* by Stan
+  - Last Activity: *2009-09-10 16:06*
+  - Replies: 1
+- [[General Forum/Creative Freedom vs. Little and Often vs. Timeblocking|Creative Freedom vs. Little and Often vs. Timeblocking]]
+  - Created: *2009-09-9 15:22* by Gretchen Cawthon
+  - Last Activity: *2009-09-10 10:21*
+  - Replies: 5
+- [[General Forum/Seeking support AF in the AM, PM or All day a la Mark|Seeking support: AF in the AM, PM or All day a la Mark?]]
+  - Created: *2009-09-7 1:21* by Avrum
+  - Last Activity: *2009-09-9 23:13*
+  - Replies: 14
+- [[General Forum/Urgent Tasks - Start first with open list|Urgent Tasks - Start first with open list?]]
+  - Created: *2009-09-9 21:14* by Jens
+  - Last Activity: *2009-09-9 22:27*
+  - Replies: 1
+- [[General Forum/Trouble doing AF4 the AF1 way|Trouble doing AF4 the AF1 way]]
+  - Created: *2009-09-9 17:06* by uwek
+  - Last Activity: *2009-09-9 20:15*
+  - Replies: 1
+- [[General Forum/AF4 and dual-location (stalagmitestalactite method)|AF4 and dual-location (stalagmite/stalactite method)]]
+  - Created: *2009-09-6 17:21* by Seraphim
+  - Last Activity: *2009-09-9 18:17*
+  - Replies: 10
+- [[General Forum/The new enforced dismissal rule|The new "enforced dismissal" rule]]
+  - Created: *2009-09-5 9:09* by AndreasE
+  - Last Activity: *2009-09-9 14:12*
+  - Replies: 38
+- [[General Forum/Resistance to leave AF2  Backward Mode|Resistance to leave AF2 / Backward Mode]]
+  - Created: *2009-09-6 10:33* by Walter
+  - Last Activity: *2009-09-8 9:45*
+  - Replies: 27
+- [[General Forum/Daily Read-through|Daily Read-through?]]
+  - Created: *2009-09-8 1:08* by Terri
+  - Last Activity: *2009-09-8 8:52*
+  - Replies: 3
+- [[General Forum/'Email' entry query|'Email' entry query]]
+  - Created: *2009-09-8 11:13* by Donna Whitehouse
+  - Last Activity: *2009-09-8 21:17*
+  - Replies: 4
+- [[General Forum/Mike Gayle The To Do List|Mike Gayle: The To Do List]]
+  - Created: *2009-08-24 16:40* by Laurence
+  - Last Activity: *2009-09-8 15:14*
+  - Replies: 7
+- [[General Forum/Mark, you've inspired me to do a copycat day in the life of Autofocus|Mark, you've inspired me to do a copycat "day in the life" of Autofocus]]
+  - Created: *2009-09-5 6:30* by Jacqueline
+  - Last Activity: *2009-09-7 21:28*
+  - Replies: 32
+- [[General Forum/AF4 small query re items to be monitored|AF4 small query re items to be monitored]]
+  - Created: *2009-09-7 14:53* by Donna Whitehouse
+  - Last Activity: *2009-09-7 20:39*
+  - Replies: 7
+- [[General Forum/AF4 first impressions|AF4 first impressions]]
+  - Created: *2009-09-6 14:08* by Cruisader
+  - Last Activity: *2009-09-7 12:22*
+  - Replies: 20
+- [[General Forum/AF4 in Brief|AF4 in Brief]]
+  - Created: *2009-09-4 23:48* by ubi
+  - Last Activity: *2009-09-6 19:25*
+  - Replies: 27
+- [[General Forum/RRAFRAF2AF4AF3 terminology|RRAF/RAF2/AF4/AF3 terminology]]
+  - Created: *2009-09-3 14:31* by Andreas Hofmann
+  - Last Activity: *2009-09-5 0:05*
+  - Replies: 8
+- [[General Forum/Going back to the original Autofocus|Going back to the original Autofocus]]
+  - Created: *2009-09-2 14:18* by David Drake
+  - Last Activity: *2009-09-4 9:22*
+  - Replies: 12
+- [[General Forum/The Ultra Simple Guide to Time Management|The Ultra Simple Guide to Time Management]]
+  - Created: *2009-09-2 5:49* by Gerry
+  - Last Activity: *2009-09-4 5:23*
+  - Replies: 15
+- [[General Forum/Screencast - Autofocus & OfficeTime|Screencast - Autofocus & OfficeTime]]
+  - Created: *2009-09-3 22:19* by Avrum
+  - Last Activity: *2009-09-4 15:12*
+  - Replies: 10
+- [[General Forum/Poll How much time do you spend in reverseforward mode|Poll: How much time do you spend in reverse/forward mode?]]
+  - Created: *2009-08-27 17:35* by Cruisader
+  - Last Activity: *2009-09-3 21:34*
+  - Replies: 30
+- [[General Forum/More good articles|More good articles]]
+  - Created: *2009-08-18 19:38* by Jacqueline
+  - Last Activity: *2009-09-3 13:18*
+  - Replies: 18
+- [[General Forum/Working Live on this Blog Tomorrow|Working Live on this Blog Tomorrow]]
+  - Created: *2009-09-3 13:01* by Mark Forster
+  - Last Activity: *2009-09-3 13:01*
+  - Replies: 0
+- [[General Forum/Autofocus link|Autofocus link]]
+  - Created: *2009-08-29 13:01* by Cruisader
+  - Last Activity: *2009-09-3 11:19*
+  - Replies: 9
+- [[General Forum/Are you using your RAF list with your development, Mark|Are you using your RAF list with your development, Mark?]]
+  - Created: *2009-08-31 4:31* by David Drake
+  - Last Activity: *2009-09-3 10:02*
+  - Replies: 36
+- [[General Forum/Saving time with food and exercise|Saving time with food and exercise]]
+  - Created: *2009-07-23 17:26* by Mel
+  - Last Activity: *2009-09-2 18:48*
+  - Replies: 32
+- [[General Forum/Screencast - this Friday|Screencast - this Friday]]
+  - Created: *2009-09-2 15:40* by Avrum
+  - Last Activity: *2009-09-2 17:35*
+  - Replies: 1
+- [[General Forum/Making money from the next AF|Making money from the next AF]]
+  - Created: *2009-09-2 12:00* by smileypete
+  - Last Activity: *2009-09-2 16:28*
+  - Replies: 2
+- [[General Forum/Dump Yout To-Do Lists (Lifehacker)|Dump Yout To-Do Lists (Lifehacker)]]
+  - Created: *2009-09-2 13:32* by Avrum
+  - Last Activity: *2009-09-2 14:44*
+  - Replies: 1
+- [[General Forum/Thanks To all by Jupiter|Thanks To all by Jupiter]]
+  - Created: *2009-09-2 12:39* by Jupiter
+  - Last Activity: *2009-09-2 12:55*
+  - Replies: 1
+- [[General Forum/Getting to goals with an A-book|Getting to goals with an A-book]]
+  - Created: *2009-08-8 15:08* by Jacqueline
+  - Last Activity: *2009-09-1 14:24*
+  - Replies: 93
+- [[General Forum/The Myth of Multitasking – Brief|The Myth of Multitasking – Brief]]
+  - Created: *2009-09-1 8:53* by Multitasking
+  - Last Activity: *2009-09-1 13:54*
+  - Replies: 8
+- [[General Forum/Is anyone using RTm for AF|Is anyone using RTm for AF?]]
+  - Created: *2009-08-15 16:18* by JTKaspar
+  - Last Activity: *2009-08-31 3:30*
+  - Replies: 12
+- [[General Forum/Which is better for Mick the Mechanic - DIT or RAF|Which is better for Mick the Mechanic - DIT or RAF?]]
+  - Created: *2009-08-30 4:59* by Seraphim
+  - Last Activity: *2009-08-31 22:46*
+  - Replies: 4
+- [[General Forum/The Eye of the Needle - 14 lessons to plan|The Eye of the Needle - 14 lessons to plan]]
+  - Created: *2009-08-25 16:13* by Bev P.
+  - Last Activity: *2009-08-31 22:28*
+  - Replies: 19
+- [[General Forum/RAF - thoughts on improvement|RAF - thoughts on improvement]]
+  - Created: *2009-08-31 17:20* by AndreasE
+  - Last Activity: *2009-08-31 20:18*
+  - Replies: 1
+- [[General Forum/Please help me ditch GTD|Please help me ditch GTD]]
+  - Created: *2009-07-29 5:13* by JTKaspar
+  - Last Activity: *2009-08-30 3:31*
+  - Replies: 40
+- [[General Forum/Compatibility of RAF with GTD|Compatibility of RAF with GTD]]
+  - Created: *2009-08-18 21:32* by ubi
+  - Last Activity: *2009-08-30 3:14*
+  - Replies: 6
+- [[General Forum/RAF for writers|RAF for writers]]
+  - Created: *2009-08-9 21:18* by Mel
+  - Last Activity: *2009-08-30 14:12*
+  - Replies: 62
+- [[General Forum/Comparison of Autofocus with the TRO system|Comparison of Autofocus with the TRO system]]
+  - Created: *2009-08-24 8:39* by Jonathan
+  - Last Activity: *2009-08-29 19:45*
+  - Replies: 29
+- [[General Forum/Specific software|Specific software?]]
+  - Created: *2007-02-25 18:20* by George
+  - Last Activity: *2009-08-29 11:16*
+  - Replies: 6
+- [[General Forum/RAF outcome in a nutshell|RAF outcome in a nutshell?]]
+  - Created: *2009-08-28 7:23* by titch
+  - Last Activity: *2009-08-28 9:09*
+  - Replies: 1
+- [[General Forum/Graphics-enhanced version of AutoFocus instructions|Graphics-enhanced version of AutoFocus instructions]]
+  - Created: *2009-08-28 15:03* by Jay Neely
+  - Last Activity: *2009-08-28 15:15*
+  - Replies: 1
+- [[General Forum/MuuTimer - Yet another timer application|MuuTimer - Yet another timer application]]
+  - Created: *2009-08-28 12:29* by Mathias
+  - Last Activity: *2009-08-28 13:21*
+  - Replies: 2
+- [[General Forum/Lazy days...|Lazy days...]]
+  - Created: *2009-08-18 15:24* by AndreasE
+  - Last Activity: *2009-08-28 13:14*
+  - Replies: 106
+- [[General Forum/RAF needs the completed and dismissed tasks on the list|RAF *needs* the completed and dismissed tasks on the list]]
+  - Created: *2009-08-21 11:43* by Cruisader
+  - Last Activity: *2009-08-28 12:29*
+  - Replies: 11
+- [[General Forum/My Hack For Pruning Dismissed Items|My Hack For Pruning Dismissed Items]]
+  - Created: *2009-08-27 17:17* by Gretchen Cawthon
+  - Last Activity: *2009-08-27 20:49*
+  - Replies: 1
+- [[General Forum/Vacation  holidays|Vacation / holidays]]
+  - Created: *2009-08-24 9:49* by Allan P
+  - Last Activity: *2009-08-27 1:54*
+  - Replies: 1
+- [[General Forum/Hello from Connecticut|Hello from Connecticut]]
+  - Created: *2009-08-26 19:00* by lisamariegerss
+  - Last Activity: *2009-08-26 19:00*
+  - Replies: 0
+- [[General Forum/Revised AF and moving house tasks|Revised AF and moving house tasks]]
+  - Created: *2009-08-1 22:20* by titch
+  - Last Activity: *2009-08-25 15:12*
+  - Replies: 6
+- [[General Forum/Multitaskers are bad at multitasking|Multitaskers are bad at multitasking]]
+  - Created: *2009-08-25 15:06* by Wooba
+  - Last Activity: *2009-08-25 15:06*
+  - Replies: 0
+- [[General Forum/When you're not Mark Forster (or Covey, Allen...)|When you're not Mark Forster (or Covey, Allen...)]]
+  - Created: *2009-08-23 21:32* by Avrum
+  - Last Activity: *2009-08-24 22:58*
+  - Replies: 3
+- [[General Forum/The Audit Proceedure|The Audit Proceedure]]
+  - Created: *2009-08-13 14:10* by Ron Hoop
+  - Last Activity: *2009-08-23 5:16*
+  - Replies: 20
+- [[General Forum/Ready to be done|Ready to be done?]]
+  - Created: *2009-08-20 16:42* by Tim King
+  - Last Activity: *2009-08-23 1:54*
+  - Replies: 2
+- [[General Forum/Outlook Question|Outlook Question]]
+  - Created: *2009-08-12 5:25* by Christine B
+  - Last Activity: *2009-08-21 22:37*
+  - Replies: 15
+- [[General Forum/Translations|Translations]]
+  - Created: *2009-08-21 17:35* by Mark Forster
+  - Last Activity: *2009-08-21 22:15*
+  - Replies: 2
+- [[General Forum/AF in a filofax|AF in a filofax ?]]
+  - Created: *2009-04-29 16:35* by acedia
+  - Last Activity: *2009-08-21 14:07*
+  - Replies: 11
+- [[General Forum/Question for Mark about Forum Etiquette|Question for Mark about Forum Etiquette]]
+  - Created: *2009-08-7 23:44* by Gerry
+  - Last Activity: *2009-08-20 21:41*
+  - Replies: 3
+- [[General Forum/Composition Books|Composition Books]]
+  - Created: *2009-08-6 11:52* by Mike
+  - Last Activity: *2009-08-20 1:01*
+  - Replies: 11
+- [[General Forum/Bare Bones Wishcraft (PDF version)|Bare Bones Wishcraft (PDF version)]]
+  - Created: *2009-08-20 6:33* by Avrum
+  - Last Activity: *2009-08-20 19:45*
+  - Replies: 6
+- [[General Forum/Intuition vs. rationality|Intuition vs. rationality]]
+  - Created: *2009-08-14 19:16* by Jacqueline
+  - Last Activity: *2009-08-19 3:14*
+  - Replies: 10
+- [[General Forum/REVERSE AUTOFOCUS - my 3 amendments|REVERSE AUTOFOCUS - my 3 amendments]]
+  - Created: *2009-04-26 15:13* by AndreasE
+  - Last Activity: *2009-08-19 22:41*
+  - Replies: 51
+- [[General Forum/Pesky Middle Pages|Pesky Middle Pages?]]
+  - Created: *2009-08-9 14:35* by Ron Hoop
+  - Last Activity: *2009-08-16 9:57*
+  - Replies: 27
+- [[General Forum/Online Reminder Service|Online Reminder Service]]
+  - Created: *2009-08-15 9:05* by Jens
+  - Last Activity: *2009-08-15 9:05*
+  - Replies: 0
+- [[General Forum/Who journals|Who journals?]]
+  - Created: *2009-08-5 8:00* by Chris Cooper
+  - Last Activity: *2009-08-14 8:14*
+  - Replies: 46
+- [[General Forum/More Examples of ReviewingDismissing|More Examples of Reviewing/Dismissing]]
+  - Created: *2009-08-13 19:13* by Janis
+  - Last Activity: *2009-08-14 5:35*
+  - Replies: 7
+- [[General Forum/Cleaned up PDF of RAF|Cleaned up PDF of RAF]]
+  - Created: *2009-08-7 4:44* by JTKaspar
+  - Last Activity: *2009-08-12 7:07*
+  - Replies: 3
+- [[General Forum/Where's Mark|Where's Mark?]]
+  - Created: *2009-08-11 1:01* by Seraphim
+  - Last Activity: *2009-08-12 23:23*
+  - Replies: 5
+- [[General Forum/Dreams|Dreams]]
+  - Created: *2009-08-12 19:19* by Man of Kent
+  - Last Activity: *2009-08-12 19:19*
+  - Replies: 0
+- [[General Forum/AF2 and the Calendar|AF2 and the Calendar]]
+  - Created: *2009-08-7 16:14* by Gretchen Cawthon
+  - Last Activity: *2009-08-12 11:55*
+  - Replies: 19
+- [[General Forum/Revised Autofocus Instructions|Revised Autofocus Instructions]]
+  - Created: *2009-07-28 15:31* by Mark Forster
+  - Last Activity: *2009-08-11 9:46*
+  - Replies: 87
+- [[General Forum/Sticking pages in Forward Mode|Sticking pages in Forward Mode]]
+  - Created: *2009-08-11 13:54* by AndreasE
+  - Last Activity: *2009-08-11 18:34*
+  - Replies: 5
+- [[General Forum/autofocus.cc - Updates March 2009|autofocus.cc - Updates March 2009]]
+  - Created: *2009-03-1 22:58* by Andreas Hofmann
+  - Last Activity: *2009-08-11 16:28*
+  - Replies: 60
+- [[General Forum/AF for Students|AF for Students]]
+  - Created: *2009-08-6 15:31* by Karl
+  - Last Activity: *2009-08-10 9:39*
+  - Replies: 4
+- [[General Forum/Call for Translations|Call for Translations]]
+  - Created: *2009-08-1 9:48* by Andreas Hofmann
+  - Last Activity: *2009-08-10 22:33*
+  - Replies: 4
+- [[General Forum/I finished the Spanish translation|I finished the Spanish translation]]
+  - Created: *2009-08-10 17:57* by Walter
+  - Last Activity: *2009-08-10 22:31*
+  - Replies: 3
+- [[General Forum/Help! AF rule clarification!|Help! AF rule clarification!]]
+  - Created: *2009-08-7 2:03* by Joseph
+  - Last Activity: *2009-08-10 0:56*
+  - Replies: 11
+- [[General Forum/Sharing RAF with others ~ or not|Sharing RAF with others ~ or not]]
+  - Created: *2009-08-1 20:13* by Beth
+  - Last Activity: *2009-08-9 21:08*
+  - Replies: 44
+- [[General Forum/AF NOTEBOOKS esp ADOC, ATOMA in UK|AF NOTEBOOKS esp ADOC, ATOMA in UK]]
+  - Created: *2009-08-9 11:48* by Roger J
+  - Last Activity: *2009-08-9 15:15*
+  - Replies: 1
+- [[General Forum/Google Tasks with Autofocus 2|Google Tasks with Autofocus 2]]
+  - Created: *2009-07-13 21:57* by palletguru
+  - Last Activity: *2009-08-8 20:07*
+  - Replies: 54
+- [[General Forum/Multiple locations and RAF|Multiple locations and RAF]]
+  - Created: *2009-08-6 19:17* by acedia
+  - Last Activity: *2009-08-8 10:19*
+  - Replies: 22
+- [[General Forum/Beta testers wanted for FocusPad, an iPhone app for AF|Beta testers wanted for FocusPad, an iPhone app for AF]]
+  - Created: *2009-08-7 17:36* by Tony
+  - Last Activity: *2009-08-8 0:55*
+  - Replies: 9
+- [[General Forum/Fan of RAF|Fan of RAF]]
+  - Created: *2009-08-6 22:52* by Alan
+  - Last Activity: *2009-08-6 22:52*
+  - Replies: 0
+- [[General Forum/AF iPhone APP|AF iPhone APP?]]
+  - Created: *2009-08-5 4:28* by Avrum
+  - Last Activity: *2009-08-6 22:50*
+  - Replies: 8
+- [[General Forum/AF2 finishing a notebook|AF2: finishing a notebook]]
+  - Created: *2009-07-14 19:04* by Kathy
+  - Last Activity: *2009-08-6 19:35*
+  - Replies: 11
+- [[General Forum/Amazon Kindle - First Impressions|Amazon Kindle - First Impressions]]
+  - Created: *2009-08-5 20:36* by Mike
+  - Last Activity: *2009-08-6 19:31*
+  - Replies: 13
+- [[General Forum/Anyone flying solo i.e. AF2|Anyone flying solo i.e. AF2?]]
+  - Created: *2009-08-6 14:09* by Avrum
+  - Last Activity: *2009-08-6 18:44*
+  - Replies: 3
+- [[General Forum/Endless Loop Effect|"Endless Loop" Effect]]
+  - Created: *2009-07-30 2:38* by Seraphim
+  - Last Activity: *2009-08-6 18:11*
+  - Replies: 27
+- [[General Forum/Moving urgent stuff to the end of the list|Moving urgent stuff to the end of the list]]
+  - Created: *2009-08-5 17:11* by Jeff Yura
+  - Last Activity: *2009-08-6 16:24*
+  - Replies: 8
+- [[General Forum/Need a way to scan the list|Need a way to scan the list]]
+  - Created: *2009-08-3 23:41* by Stan
+  - Last Activity: *2009-08-5 2:54*
+  - Replies: 10
+- [[General Forum/Choosing not between tasks, but between projects|Choosing not between tasks, but between projects]]
+  - Created: *2009-08-3 23:03* by ds
+  - Last Activity: *2009-08-5 2:53*
+  - Replies: 4
+- [[General Forum/Handling pending items|Handling pending items]]
+  - Created: *2009-08-4 20:56* by Ann
+  - Last Activity: *2009-08-5 20:38*
+  - Replies: 10
+- [[General Forum/Flowchart for Replacement AF|Flowchart for Replacement AF]]
+  - Created: *2009-07-30 3:21* by Qeran
+  - Last Activity: *2009-08-4 16:32*
+  - Replies: 26
+- [[General Forum/AF (any version) and setting a limit|AF (any version) and setting a limit]]
+  - Created: *2009-07-29 9:12* by Leon
+  - Last Activity: *2009-08-3 8:14*
+  - Replies: 17
+- [[General Forum/Method for reading this forum|Method for reading this forum]]
+  - Created: *2009-07-31 2:10* by Seraphim
+  - Last Activity: *2009-08-3 23:13*
+  - Replies: 26
+- [[General Forum/XetGaming.com Free Image Hosting!|XetGaming.com Free Image Hosting!]]
+  - Created: *2009-08-3 1:58* by obevaLymboday
+  - Last Activity: *2009-08-3 1:58*
+  - Replies: 0
+- [[General Forum/Boosting Productivity|Boosting Productivity]]
+  - Created: *2009-08-2 17:10* by Bob Roberts
+  - Last Activity: *2009-08-3 18:49*
+  - Replies: 15
+- [[General Forum/How do you keep track of your current Mode|How do you keep track of your current Mode]]
+  - Created: *2009-07-31 7:37* by Siva
+  - Last Activity: *2009-08-3 10:42*
+  - Replies: 5
+- [[General Forum/AF2 (and MLO) helps me GTD|AF2 (and MLO) helps me GTD]]
+  - Created: *2009-07-14 14:05* by Jabbe
+  - Last Activity: *2009-08-2 21:33*
+  - Replies: 10
+- [[General Forum/Still read through the whole list once a day|Still read through the whole list once a day?]]
+  - Created: *2009-07-30 9:22* by Philipp
+  - Last Activity: *2009-08-1 1:49*
+  - Replies: 5
+- [[General Forum/Why would I change to Forwo|Why would I change to Forwo]]
+  - Created: *2009-07-30 14:10* by ds
+  - Last Activity: *2009-08-1 19:52*
+  - Replies: 20
+- [[General Forum/Returning to end of list optional in reverse mode|Returning to end of list optional in reverse mode?]]
+  - Created: *2009-08-1 17:47* by Mel
+  - Last Activity: *2009-08-1 17:47*
+  - Replies: 0
+- [[General Forum/Revised Autofocus German Translation|Revised Autofocus German Translation]]
+  - Created: *2009-07-29 17:22* by Andreas Hofmann
+  - Last Activity: *2009-08-1 15:49*
+  - Replies: 13
+- [[General Forum/This Site's Amazon Link|This Site's Amazon Link]]
+  - Created: *2009-07-31 19:36* by Mike
+  - Last Activity: *2009-08-1 12:05*
+  - Replies: 3
+- [[General Forum/Google result|Google result]]
+  - Created: *2009-07-31 12:40* by Wormscoffer
+  - Last Activity: *2009-08-1 0:40*
+  - Replies: 3
+- [[General Forum/When switching back to AF2 question|When switching back to AF2 question]]
+  - Created: *2009-07-27 18:49* by Bill Baure
+  - Last Activity: *2009-07-31 3:34*
+  - Replies: 4
+- [[General Forum/An Unusual Application of the New AF|An Unusual Application of the New AF]]
+  - Created: *2009-07-30 4:50* by Mel
+  - Last Activity: *2009-07-31 20:53*
+  - Replies: 7
+- [[General Forum/AF as a therapeutic tool|AF as a therapeutic tool?]]
+  - Created: *2009-07-29 18:50* by Seraphim
+  - Last Activity: *2009-07-31 19:42*
+  - Replies: 10
+- [[General Forum/OneNote 2010|OneNote 2010]]
+  - Created: *2009-07-27 3:42* by Mike
+  - Last Activity: *2009-07-31 19:29*
+  - Replies: 8
+- [[General Forum/Forward mode question|Forward mode question]]
+  - Created: *2009-07-30 18:32* by vegheadjones
+  - Last Activity: *2009-07-31 19:15*
+  - Replies: 4
+- [[General Forum/Dismissal vs review|Dismissal vs review]]
+  - Created: *2009-07-31 3:46* by kiwiserg
+  - Last Activity: *2009-07-31 16:59*
+  - Replies: 5
+- [[General Forum/Daily Check-in (July)|Daily Check-in (July)]]
+  - Created: *2009-07-1 5:02* by Avrum
+  - Last Activity: *2009-07-31 14:38*
+  - Replies: 30
+- [[General Forum/Yahoogroup for Spread of Autofocus|Yahoogroup for Spread of Autofocus?]]
+  - Created: *2009-07-29 9:49* by Mark Forster
+  - Last Activity: *2009-07-30 8:31*
+  - Replies: 17
+- [[General Forum/AF2 & Contexts Modification (this is quite a long post)|AF2 & Contexts Modification (this is quite a long post)]]
+  - Created: *2009-07-20 21:21* by RogerJ
+  - Last Activity: *2009-07-30 4:37*
+  - Replies: 59
+- [[General Forum/Morning Procedure|Morning Procedure]]
+  - Created: *2009-07-30 11:59* by Man of Kent
+  - Last Activity: *2009-07-30 14:27*
+  - Replies: 3
+- [[General Forum/Almost Stand Outs|"Almost Stand Outs"]]
+  - Created: *2009-07-29 14:17* by Andy C
+  - Last Activity: *2009-07-30 0:40*
+  - Replies: 4
+- [[General Forum/How to bookmark|How to bookmark]]
+  - Created: *2009-07-29 13:43* by Laurence
+  - Last Activity: *2009-07-29 22:42*
+  - Replies: 6
+- [[General Forum/Continuous projects in Autofocus|Continuous projects in Autofocus]]
+  - Created: *2009-07-27 17:17* by Jill
+  - Last Activity: *2009-07-29 22:03*
+  - Replies: 9
+- [[General Forum/AF12 Switch Revealed|AF1/2 Switch Revealed]]
+  - Created: *2009-07-27 8:53* by Mark Forster
+  - Last Activity: *2009-07-29 21:59*
+  - Replies: 74
+- [[General Forum/How do you start using AF correctly|How do you *start* using AF correctly?]]
+  - Created: *2009-07-29 17:27* by Joseph
+  - Last Activity: *2009-07-29 21:39*
+  - Replies: 2
+- [[General Forum/Including shoulds|Including shoulds]]
+  - Created: *2009-07-28 20:20* by Mel
+  - Last Activity: *2009-07-29 13:40*
+  - Replies: 7
+- [[General Forum/Wishcraft (Sher) & AF fans, I'm looking for...|Wishcraft (Sher) & AF fans, I'm looking for...]]
+  - Created: *2009-07-29 5:43* by Avrum
+  - Last Activity: *2009-07-29 13:04*
+  - Replies: 3
+- [[General Forum/How to teach a child not to procrastinate|How to teach a child not to procrastinate?]]
+  - Created: *2009-07-27 14:17* by Jacqueline
+  - Last Activity: *2009-07-28 23:50*
+  - Replies: 16
+- [[General Forum/Google Wave|Google Wave]]
+  - Created: *2009-07-27 8:05* by Mark Forster
+  - Last Activity: *2009-07-28 18:48*
+  - Replies: 7
+- [[General Forum/First Week of AF1AF2|First Week of AF1/AF2]]
+  - Created: *2009-07-28 11:08* by Mark Forster
+  - Last Activity: *2009-07-28 15:46*
+  - Replies: 6
+- [[General Forum/Autofocus Flowchart|Autofocus Flowchart]]
+  - Created: *2009-02-7 4:04* by Seraphim
+  - Last Activity: *2009-07-27 17:35*
+  - Replies: 45
+- [[General Forum/Super Behind On Work|Super Behind On Work?]]
+  - Created: *2009-07-26 18:11* by Clive Taylor
+  - Last Activity: *2009-07-27 16:52*
+  - Replies: 4
+- [[General Forum/Dismissing daily vs. Inconsistent weekly pattern|Dismissing daily vs. Inconsistent weekly pattern]]
+  - Created: *2009-07-1 23:58* by Neumatist
+  - Last Activity: *2009-07-27 10:44*
+  - Replies: 24
+- [[General Forum/A Curious Thing|A Curious Thing]]
+  - Created: *2009-07-20 18:06* by Hannah
+  - Last Activity: *2009-07-26 19:39*
+  - Replies: 2
+- [[General Forum/Statistics Wanted Open Pages & Target Time Frame|Statistics Wanted: Open Pages & Target Time Frame]]
+  - Created: *2009-07-15 23:55* by refragable
+  - Last Activity: *2009-07-25 23:37*
+  - Replies: 24
+- [[General Forum/AutoFocus - electronic implementation|AutoFocus - electronic implementation]]
+  - Created: *2009-01-5 10:41* by Frank
+  - Last Activity: *2009-07-24 4:47*
+  - Replies: 20
+- [[General Forum/iphone apps suited for AF2|iphone apps suited for AF2]]
+  - Created: *2009-07-7 2:28* by ratz
+  - Last Activity: *2009-07-24 4:40*
+  - Replies: 17
+- [[General Forum/Sample AF2 Page|Sample AF2 Page]]
+  - Created: *2009-07-23 17:35* by Mark Forster
+  - Last Activity: *2009-07-24 3:32*
+  - Replies: 1
+- [[General Forum/Chunk Size|Chunk Size]]
+  - Created: *2009-07-24 16:30* by Kathy
+  - Last Activity: *2009-07-24 20:49*
+  - Replies: 5
+- [[General Forum/AF is killing a favorite pastime...|AF is killing a favorite pastime...]]
+  - Created: *2009-07-24 3:20* by Avrum
+  - Last Activity: *2009-07-24 20:46*
+  - Replies: 8
+- [[General Forum/AF2 Implementation Idea|AF2: Implementation Idea]]
+  - Created: *2009-07-14 15:12* by Christian G.
+  - Last Activity: *2009-07-23 3:35*
+  - Replies: 11
+- [[General Forum/Do you AF2 when you are away|Do you AF2 when you are away?]]
+  - Created: *2009-07-22 16:03* by Lesley Moss
+  - Last Activity: *2009-07-23 17:51*
+  - Replies: 11
+- [[General Forum/Mountains and molehills|Mountains and molehills]]
+  - Created: *2009-07-22 22:47* by David C
+  - Last Activity: *2009-07-23 15:09*
+  - Replies: 12
+- [[General Forum/AF2 balance again|AF2 balance again]]
+  - Created: *2009-07-12 11:04* by Laurence
+  - Last Activity: *2009-07-22 18:32*
+  - Replies: 9
+- [[General Forum/Excel worksheet with macro scripting for AF|Excel worksheet with macro scripting for AF]]
+  - Created: *2009-03-24 9:44* by Walter
+  - Last Activity: *2009-07-22 13:31*
+  - Replies: 53
+- [[General Forum/Instant Motivation|Instant Motivation]]
+  - Created: *2009-07-17 10:19* by learning as I go
+  - Last Activity: *2009-07-22 13:03*
+  - Replies: 13
+- [[General Forum/Help - I get stuck at the end|Help - I get stuck at the end]]
+  - Created: *2009-07-14 16:48* by Wooba
+  - Last Activity: *2009-07-22 11:34*
+  - Replies: 143
+- [[General Forum/What are DIT's weaknesses|What are DIT's weaknesses?]]
+  - Created: *2009-04-15 16:43* by Peter K
+  - Last Activity: *2009-07-21 5:45*
+  - Replies: 40
+- [[General Forum/Will I take dismissal seriously if...|Will I take dismissal seriously if...]]
+  - Created: *2009-07-21 17:34* by Avrum
+  - Last Activity: *2009-07-21 18:20*
+  - Replies: 3
+- [[General Forum/mindfulness & autofocus... a nice accident|mindfulness & autofocus... a nice accident]]
+  - Created: *2009-07-20 15:56* by Avrum
+  - Last Activity: *2009-07-20 23:10*
+  - Replies: 2
+- [[General Forum/First Impressions of AF2|First Impressions of AF2]]
+  - Created: *2009-07-1 15:22* by Christine B
+  - Last Activity: *2009-07-18 14:35*
+  - Replies: 31
+- [[General Forum/Launch of TimeLive Time Tracking Solution 2.94.1|Launch of TimeLive Time Tracking Solution 2.94.1]]
+  - Created: *2009-07-17 11:21* by livetecs.com
+  - Last Activity: *2009-07-17 11:21*
+  - Replies: 0
+- [[General Forum/Hey whats up everybody|Hey whats up everybody?]]
+  - Created: *2009-07-16 8:54* by blackboxer
+  - Last Activity: *2009-07-16 8:54*
+  - Replies: 0
+- [[General Forum/Any testimonials on how well AF2 is working|Any testimonials on how well AF2 is working?]]
+  - Created: *2009-07-7 20:43* by David Drake
+  - Last Activity: *2009-07-16 16:05*
+  - Replies: 32
+- [[General Forum/Impossible to go back|Impossible to go back]]
+  - Created: *2009-07-13 19:45* by AndreasE
+  - Last Activity: *2009-07-15 19:25*
+  - Replies: 2
+- [[General Forum/What do I do wih my old AF1 lists|What do I do wih my old AF1 lists]]
+  - Created: *2009-07-15 7:25* by Laurence
+  - Last Activity: *2009-07-15 19:23*
+  - Replies: 4
+- [[General Forum/Mini Will-do list in conjunction with AF|Mini "Will-do" list in conjunction with AF?]]
+  - Created: *2009-07-12 17:37* by Jacqueline
+  - Last Activity: *2009-07-15 18:27*
+  - Replies: 21
+- [[General Forum/DIT or AF I stick to DIT and this is why...|DIT or AF? I stick to DIT and this is why...]]
+  - Created: *2009-01-10 17:50* by M. Romer
+  - Last Activity: *2009-07-15 16:02*
+  - Replies: 31
+- [[General Forum/Random Access AF2|Random Access AF2]]
+  - Created: *2009-07-9 19:33* by moises
+  - Last Activity: *2009-07-15 14:46*
+  - Replies: 14
+- [[General Forum/Time for a beta testers AF1 poll|Time for a beta testers AF1 poll?]]
+  - Created: *2009-07-10 22:15* by Cruisader
+  - Last Activity: *2009-07-15 14:42*
+  - Replies: 4
+- [[General Forum/AF1 with AF2 dismissal|AF1 with AF2 dismissal?]]
+  - Created: *2009-07-12 9:24* by Jacqueline
+  - Last Activity: *2009-07-15 11:02*
+  - Replies: 19
+- [[General Forum/Statistics|Statistics]]
+  - Created: *2009-07-10 12:28* by Christine B
+  - Last Activity: *2009-07-14 14:28*
+  - Replies: 11
+- [[General Forum/Ominfocus and AF2|Ominfocus and AF2]]
+  - Created: *2009-06-29 15:46* by Jupiter
+  - Last Activity: *2009-07-12 10:13*
+  - Replies: 36
+- [[General Forum/Making a plan for the day|Making a plan for the day]]
+  - Created: *2009-07-10 14:09* by Cruisader
+  - Last Activity: *2009-07-10 23:00*
+  - Replies: 8
+- [[General Forum/AF2 and procrastination|AF2 and procrastination]]
+  - Created: *2009-07-5 11:28* by AndreasE
+  - Last Activity: *2009-07-10 21:58*
+  - Replies: 7
+- [[General Forum/The Not Insane To Do List|The "Not Insane" To Do List]]
+  - Created: *2009-07-6 21:17* by Leon
+  - Last Activity: *2009-07-8 17:39*
+  - Replies: 12
+- [[General Forum/Techniques for monitoring balance|Techniques for monitoring balance]]
+  - Created: *2009-07-7 17:09* by Laurence
+  - Last Activity: *2009-07-8 16:44*
+  - Replies: 3
+- [[General Forum/Fuzzy logic|Fuzzy logic?]]
+  - Created: *2009-07-6 18:53* by Jabbe
+  - Last Activity: *2009-07-8 15:32*
+  - Replies: 6
+- [[General Forum/Why do we fear dismissing tasks|Why do we fear dismissing tasks?]]
+  - Created: *2009-07-7 14:05* by Frank
+  - Last Activity: *2009-07-8 12:27*
+  - Replies: 5
+- [[General Forum/Back to AF1|Back to AF1?]]
+  - Created: *2009-07-7 1:19* by Jim (Melbourne)
+  - Last Activity: *2009-07-8 12:13*
+  - Replies: 30
+- [[General Forum/Outcomes and Actions|Outcomes and Actions]]
+  - Created: *2009-07-2 14:27* by Claudia
+  - Last Activity: *2009-07-8 11:04*
+  - Replies: 38
+- [[General Forum/Launch of TimeLive Time Tracking Solution 2.94.1|Launch of TimeLive Time Tracking Solution 2.94.1]]
+  - Created: *2009-07-7 6:53* by livetecs.com
+  - Last Activity: *2009-07-7 6:53*
+  - Replies: 0
+- [[General Forum/CONDENSED AF2 anyone|CONDENSED AF2 anyone?]]
+  - Created: *2009-07-5 11:37* by AndreasE
+  - Last Activity: *2009-07-7 23:38*
+  - Replies: 5
+- [[General Forum/AF2 after 1 week|AF2 after 1 week]]
+  - Created: *2009-07-7 14:41* by Sarah
+  - Last Activity: *2009-07-7 14:41*
+  - Replies: 0
+- [[General Forum/Question on items tagged for dismissal the next morning|Question on items tagged for dismissal the next morning]]
+  - Created: *2009-07-3 17:46* by David Drake
+  - Last Activity: *2009-07-7 0:11*
+  - Replies: 30
+- [[General Forum/Philip Zimbardo A Healthy Take on Time|Philip Zimbardo "A Healthy Take on Time"]]
+  - Created: *2009-07-6 4:47* by Lynn (Florida, US)
+  - Last Activity: *2009-07-6 5:06*
+  - Replies: 1
+- [[General Forum/My AF2 GTD Hybrid|My AF2 GTD Hybrid]]
+  - Created: *2009-07-6 2:08* by Mel
+  - Last Activity: *2009-07-6 18:46*
+  - Replies: 5
+- [[General Forum/AF2 electronic problems|AF2 electronic problems]]
+  - Created: *2009-07-5 14:18* by Jabbe
+  - Last Activity: *2009-07-6 18:42*
+  - Replies: 3
+- [[General Forum/AF how many pages|AF how many pages?]]
+  - Created: *2009-07-6 13:34* by Amber
+  - Last Activity: *2009-07-6 16:53*
+  - Replies: 3
+- [[General Forum/Highligher pen and unactioned blocks|Highligher pen and unactioned blocks]]
+  - Created: *2009-07-6 14:45* by Mike Brown
+  - Last Activity: *2009-07-6 16:31*
+  - Replies: 1
+- [[General Forum/AF2 and a retrospective review|AF2 and a retrospective review]]
+  - Created: *2009-07-3 8:46* by Leon
+  - Last Activity: *2009-07-6 16:00*
+  - Replies: 8
+- [[General Forum/Procrastination and guilt-free rewards|Procrastination and guilt-free rewards:]]
+  - Created: *2009-07-5 15:29* by Ed C
+  - Last Activity: *2009-07-5 16:29*
+  - Replies: 1
+- [[General Forum/AF2 instructions German translation|AF2 instructions German translation]]
+  - Created: *2009-07-4 8:55* by Andreas Hofmann
+  - Last Activity: *2009-07-4 9:59*
+  - Replies: 2
+- [[General Forum/Does AF2 imply three daily types of action|Does AF2 imply three daily types of action?]]
+  - Created: *2009-06-29 6:08* by Otto Fox
+  - Last Activity: *2009-07-4 15:59*
+  - Replies: 47
+- [[General Forum/AF2 and Emergencies|AF2 and Emergencies]]
+  - Created: *2009-07-4 10:19* by Rainer
+  - Last Activity: *2009-07-4 10:46*
+  - Replies: 3
+- [[General Forum/Do It Tommorow and the Audit Procedure|Do It Tommorow and the Audit Procedure]]
+  - Created: *2009-07-2 15:04* by Leon
+  - Last Activity: *2009-07-3 8:34*
+  - Replies: 1
+- [[General Forum/AF2 Closed Lists and Speed|AF2: Closed Lists and Speed]]
+  - Created: *2009-06-28 17:57* by moises
+  - Last Activity: *2009-07-3 7:26*
+  - Replies: 14
+- [[General Forum/Suggestion for Future Systems|Suggestion for Future Systems]]
+  - Created: *2009-05-26 6:22* by TK
+  - Last Activity: *2009-07-3 13:23*
+  - Replies: 31
+- [[General Forum/AF 2 & Palm Pilot Specifically|AF 2 & Palm Pilot Specifically]]
+  - Created: *2009-07-1 11:30* by Florida Mark
+  - Last Activity: *2009-07-3 11:48*
+  - Replies: 5
+- [[General Forum/Autofocus without Dismissal|Autofocus without Dismissal]]
+  - Created: *2009-07-2 17:48* by Olaf B
+  - Last Activity: *2009-07-2 18:07*
+  - Replies: 1
+- [[General Forum/Frustrating layout design of discussion forum  website|Frustrating layout design of discussion forum / website]]
+  - Created: *2009-07-2 0:22* by Neumatist
+  - Last Activity: *2009-07-2 16:16*
+  - Replies: 12
+- [[General Forum/Fasta finga for iPhone|Fasta finga for iPhone]]
+  - Created: *2009-07-1 17:50* by Canta
+  - Last Activity: *2009-07-2 16:15*
+  - Replies: 2
+- [[General Forum/Reviewing Dismissed Items|Reviewing Dismissed Items]]
+  - Created: *2009-07-1 16:41* by RevDave
+  - Last Activity: *2009-07-2 0:27*
+  - Replies: 2
+- [[General Forum/AF2 - Electronic Implementation|AF2 - Electronic Implementation]]
+  - Created: *2009-06-27 13:15* by Frank
+  - Last Activity: *2009-07-1 3:45*
+  - Replies: 39
+- [[General Forum/Taskpaper & AF 2|Taskpaper & AF 2]]
+  - Created: *2009-07-1 1:23* by Avrum
+  - Last Activity: *2009-07-1 3:42*
+  - Replies: 2
+- [[General Forum/Moving the urgent items to the last page|Moving the urgent items to the last page]]
+  - Created: *2009-06-30 17:01* by Bob Spark
+  - Last Activity: *2009-07-1 19:09*
+  - Replies: 20
+- [[General Forum/AutoFocus and workload|AutoFocus and workload]]
+  - Created: *2009-07-1 8:20* by Nicole
+  - Last Activity: *2009-07-1 18:17*
+  - Replies: 8
+- [[General Forum/AF1AF2 Combination|AF1/AF2 Combination]]
+  - Created: *2009-06-30 12:58* by Mark Forster
+  - Last Activity: *2009-07-1 16:13*
+  - Replies: 16
+- [[General Forum/still stuck on AF2 block of unactioned tasks|still stuck on AF2 "block of unactioned tasks"]]
+  - Created: *2009-06-29 4:38* by slothbear
+  - Last Activity: *2009-07-1 15:20*
+  - Replies: 5
+- [[General Forum/Drawin' that darn line time, again...|Drawin' that darn line time, again...]]
+  - Created: *2009-06-28 3:52* by Gary
+  - Last Activity: *2009-07-1 12:36*
+  - Replies: 61
+- [[General Forum/AF meetup in Budapest|AF meetup in Budapest]]
+  - Created: *2009-06-29 23:29* by adam
+  - Last Activity: *2009-06-30 11:58*
+  - Replies: 3
+- [[General Forum/I don't think I can dismiss anything!|I don't think I can dismiss anything!]]
+  - Created: *2009-06-29 6:57* by Jason
+  - Last Activity: *2009-06-29 9:45*
+  - Replies: 3
+- [[General Forum/AF2 and To Do lists|AF2 and To Do lists]]
+  - Created: *2009-06-28 13:34* by isaac
+  - Last Activity: *2009-06-29 8:44*
+  - Replies: 5
+- [[General Forum/AF2 - initial impressions|AF2 - initial impressions]]
+  - Created: *2009-06-27 21:24* by Seraphim
+  - Last Activity: *2009-06-29 23:31*
+  - Replies: 20
+- [[General Forum/Where's Christine B|Where's Christine B?]]
+  - Created: *2009-06-22 21:12* by Margaret1
+  - Last Activity: *2009-06-29 23:24*
+  - Replies: 31
+- [[General Forum/AF2 Returning to the end of the list|AF2 Returning to the end of the list]]
+  - Created: *2009-06-29 12:48* by Kate Davis
+  - Last Activity: *2009-06-29 19:11*
+  - Replies: 8
+- [[General Forum/July challenge|July challenge?]]
+  - Created: *2009-06-27 3:21* by Jacqueline
+  - Last Activity: *2009-06-29 17:49*
+  - Replies: 32
+- [[General Forum/Jumping straight to a task that I want to do now|Jumping straight to a task that I want to do now]]
+  - Created: *2009-06-29 13:50* by Frank
+  - Last Activity: *2009-06-29 17:20*
+  - Replies: 2
+- [[General Forum/AF2 and HomeWork lists|AF2 and Home/Work lists]]
+  - Created: *2009-06-28 20:27* by Brab
+  - Last Activity: *2009-06-29 14:10*
+  - Replies: 3
+- [[General Forum/Little and often but urgent|Little and often but urgent]]
+  - Created: *2009-06-29 12:59* by Jim Jones
+  - Last Activity: *2009-06-29 13:41*
+  - Replies: 1
+- [[General Forum/Recurring items|Recurring items]]
+  - Created: *2009-06-29 11:01* by Jill
+  - Last Activity: *2009-06-29 13:06*
+  - Replies: 4
+- [[General Forum/Weekly recurring tasks in AF2|Weekly recurring tasks in AF2?]]
+  - Created: *2009-06-28 17:51* by Linda
+  - Last Activity: *2009-06-29 12:44*
+  - Replies: 10
+- [[General Forum/THANK YOU MARK!|THANK YOU MARK!]]
+  - Created: *2009-06-27 21:34* by Hannah
+  - Last Activity: *2009-06-29 12:24*
+  - Replies: 2
+- [[General Forum/Video please|Video please]]
+  - Created: *2009-06-28 23:56* by simple simon
+  - Last Activity: *2009-06-29 0:21*
+  - Replies: 1
+- [[General Forum/AF2 Publication|AF2 Publication]]
+  - Created: *2009-06-26 17:02* by Mark Forster
+  - Last Activity: *2009-06-28 8:31*
+  - Replies: 17
+- [[General Forum/What to do with old AF list|What to do with old AF list?]]
+  - Created: *2009-06-27 22:05* by Stan
+  - Last Activity: *2009-06-28 4:42*
+  - Replies: 7
+- [[General Forum/AF2 and every-page items|AF2 and "every-page" items]]
+  - Created: *2009-06-28 17:42* by ludlow
+  - Last Activity: *2009-06-28 20:19*
+  - Replies: 3
+- [[General Forum/Tools for AF V2|Tools for AF V2]]
+  - Created: *2009-06-22 21:57* by Christine in Canada
+  - Last Activity: *2009-06-28 19:29*
+  - Replies: 13
+- [[General Forum/Alternative to highlighting|Alternative to highlighting?]]
+  - Created: *2009-06-24 17:39* by Gretchen Cawthon
+  - Last Activity: *2009-06-28 15:18*
+  - Replies: 9
+- [[General Forum/10 Year Journal|10 Year Journal]]
+  - Created: *2009-06-25 22:26* by Stephanie
+  - Last Activity: *2009-06-28 15:08*
+  - Replies: 8
+- [[General Forum/Continuous tasks in AF2|Continuous tasks in AF2]]
+  - Created: *2009-06-28 9:50* by Tamagochi
+  - Last Activity: *2009-06-28 10:26*
+  - Replies: 2
+- [[General Forum/How to stop myself cheating the system|How to stop myself cheating the system]]
+  - Created: *2009-06-25 8:24* by Linda
+  - Last Activity: *2009-06-27 9:19*
+  - Replies: 38
+- [[General Forum/Outlaw the snooze button|Outlaw the snooze button]]
+  - Created: *2009-06-25 7:44* by Chris Cooper
+  - Last Activity: *2009-06-27 6:45*
+  - Replies: 3
+- [[General Forum/This must be the stupidest queston I've posted yet,  but...|This must be the stupidest queston I've posted yet,  but...]]
+  - Created: *2009-06-27 22:52* by Steve
+  - Last Activity: *2009-06-27 22:57*
+  - Replies: 1
+- [[General Forum/Procrastination Resource|Procrastination Resource]]
+  - Created: *2009-06-15 10:44* by Man of Kent
+  - Last Activity: *2009-06-27 20:42*
+  - Replies: 34
+- [[General Forum/AF 2 & AM Rituals|AF 2 & AM Rituals]]
+  - Created: *2009-06-27 15:39* by Avrum
+  - Last Activity: *2009-06-27 19:47*
+  - Replies: 2
+- [[General Forum/Levenger Circa notebook for AF|Levenger Circa notebook for AF?]]
+  - Created: *2009-05-28 17:09* by David Drake
+  - Last Activity: *2009-06-25 18:24*
+  - Replies: 35
+- [[General Forum/TaskPaper and other Elec Tool Ques|TaskPaper and other Elec Tool Ques]]
+  - Created: *2009-02-12 14:54* by Avrum
+  - Last Activity: *2009-06-24 6:39*
+  - Replies: 30
+- [[General Forum/Treating every day like you're going on vacation|Treating every day like you're going on vacation]]
+  - Created: *2009-06-19 16:40* by Jacqueline
+  - Last Activity: *2009-06-24 14:37*
+  - Replies: 17
+- [[General Forum/DUAL FOCUS|DUAL FOCUS]]
+  - Created: *2009-04-2 2:28* by Cruisader
+  - Last Activity: *2009-06-24 14:00*
+  - Replies: 63
+- [[General Forum/New AF dropping this week|New AF dropping this week?]]
+  - Created: *2009-06-22 0:00* by Avrum
+  - Last Activity: *2009-06-22 22:37*
+  - Replies: 8
+- [[General Forum/OnmiOutliner and digital implementation of AF|OnmiOutliner and digital implementation of AF]]
+  - Created: *2009-06-22 1:36* by bongoman
+  - Last Activity: *2009-06-22 1:36*
+  - Replies: 0
+- [[General Forum/Where do I start|Where do I start?]]
+  - Created: *2009-06-21 19:12* by TJ
+  - Last Activity: *2009-06-22 17:57*
+  - Replies: 5
+- [[General Forum/Overwhelmed|Overwhelmed]]
+  - Created: *2009-06-21 9:15* by The Invincible sarah - not
+  - Last Activity: *2009-06-21 19:23*
+  - Replies: 10
+- [[General Forum/How to mark the last item worked on|How to mark the last item worked on]]
+  - Created: *2009-06-19 14:21* by Jens
+  - Last Activity: *2009-06-20 6:20*
+  - Replies: 7
+- [[General Forum/Confused is there a new AF or not|Confused is there a new AF or not?]]
+  - Created: *2009-06-19 23:41* by Gerry
+  - Last Activity: *2009-06-20 22:33*
+  - Replies: 7
+- [[General Forum/Autofocus... a genius before hisher time|Autofocus... a genius before his/her time]]
+  - Created: *2009-06-20 4:21* by Avrum
+  - Last Activity: *2009-06-20 19:09*
+  - Replies: 4
+- [[General Forum/pssst....Mark...an assist is needed! (reGoals Setting thread)|pssst....Mark...an assist is needed! (re:Goals Setting thread)]]
+  - Created: *2009-06-19 15:29* by learning as I go
+  - Last Activity: *2009-06-19 23:21*
+  - Replies: 13
+- [[General Forum/The stalactite and stalagmite method|The stalactite and stalagmite method]]
+  - Created: *2009-06-16 9:45* by Natalia
+  - Last Activity: *2009-06-19 18:57*
+  - Replies: 13
+- [[General Forum/httpwww.markforster.netforumpost623946|http://www.markforster.net/forum/post/623946]]
+  - Created: *2009-06-19 16:22* by learning as I go
+  - Last Activity: *2009-06-19 16:23*
+  - Replies: 1
+- [[General Forum/AF is a work processing system|AF is a work processing system]]
+  - Created: *2009-06-18 12:07* by Kentish Man
+  - Last Activity: *2009-06-19 16:14*
+  - Replies: 18
+- [[General Forum/Should I allow my other half to add jobs to my AF list|Should I allow my other half to add jobs to my AF list?]]
+  - Created: *2009-06-16 22:44* by Martyn
+  - Last Activity: *2009-06-18 11:41*
+  - Replies: 11
+- [[General Forum/Question on Price Point for Ebook|Question on Price Point for Ebook]]
+  - Created: *2009-06-16 4:47* by Gerry
+  - Last Activity: *2009-06-17 3:46*
+  - Replies: 6
+- [[General Forum/Any other Academics Here|Any other Academics Here?]]
+  - Created: *2009-06-12 4:03* by AcademicGirl
+  - Last Activity: *2009-06-17 20:03*
+  - Replies: 7
+- [[General Forum/I really need to dismiss... -)|I really need to dismiss... :-)]]
+  - Created: *2009-06-11 20:27* by Seraphim
+  - Last Activity: *2009-06-17 14:43*
+  - Replies: 23
+- [[General Forum/Not always working from list|Not always working from list?]]
+  - Created: *2009-06-12 7:27* by Richard
+  - Last Activity: *2009-06-17 14:33*
+  - Replies: 26
+- [[General Forum/What di I put In AF list|What di I put In AF list ?]]
+  - Created: *2009-06-15 19:37* by Jupiter
+  - Last Activity: *2009-06-17 14:07*
+  - Replies: 6
+- [[General Forum/Mark, please help a confused new comer out|Mark, please help a confused new comer out?]]
+  - Created: *2009-06-15 22:52* by TheGuvnor
+  - Last Activity: *2009-06-16 15:34*
+  - Replies: 5
+- [[General Forum/Autofocus it is|Autofocus it is?]]
+  - Created: *2009-06-10 14:05* by David Drake
+  - Last Activity: *2009-06-15 8:38*
+  - Replies: 38
+- [[General Forum/Starting Over|Starting Over]]
+  - Created: *2009-06-12 22:15* by Mel
+  - Last Activity: *2009-06-15 17:46*
+  - Replies: 12
+- [[General Forum/Autofocused Condensed (Part 2)|Autofocused Condensed (Part 2)]]
+  - Created: *2009-05-27 14:26* by Jacqueline
+  - Last Activity: *2009-06-15 13:21*
+  - Replies: 36
+- [[General Forum/What if there is nothing I can dismiss|What if there is nothing I can dismiss?]]
+  - Created: *2009-06-13 15:06* by acedia
+  - Last Activity: *2009-06-14 18:41*
+  - Replies: 6
+- [[General Forum/One big list or multiples|One big list or multiples?]]
+  - Created: *2009-05-12 4:55* by Gretchen Cawthon
+  - Last Activity: *2009-06-14 15:57*
+  - Replies: 39
+- [[General Forum/Helping to dismiss...|Helping to dismiss...]]
+  - Created: *2009-06-13 21:37* by Avrum
+  - Last Activity: *2009-06-13 23:49*
+  - Replies: 2
+- [[General Forum/Moving through the pages|Moving through the pages]]
+  - Created: *2009-02-3 21:57* by Martin
+  - Last Activity: *2009-06-13 19:29*
+  - Replies: 81
+- [[General Forum/What do other people do|What do other people do?]]
+  - Created: *2009-06-10 11:47* by Man of Kent
+  - Last Activity: *2009-06-13 17:43*
+  - Replies: 24
+- [[General Forum/Out & About items in AF|Out & About items in AF]]
+  - Created: *2009-06-8 0:25* by bongoman
+  - Last Activity: *2009-06-12 5:10*
+  - Replies: 11
+- [[General Forum/What to do with mixed page statuses|What to do with mixed page statuses?]]
+  - Created: *2009-06-10 21:24* by Sarah
+  - Last Activity: *2009-06-12 17:40*
+  - Replies: 22
+- [[General Forum/Autofocus for teams|Autofocus for teams]]
+  - Created: *2009-03-29 0:39* by Will
+  - Last Activity: *2009-06-12 14:24*
+  - Replies: 14
+- [[General Forum/Adding new items to the AF lst|Adding new items to the AF lst]]
+  - Created: *2009-06-9 20:54* by Margaret1
+  - Last Activity: *2009-06-12 13:54*
+  - Replies: 15
+- [[General Forum/AF Project and contexts|AF /Project and contexts]]
+  - Created: *2009-06-10 19:44* by Jupiter
+  - Last Activity: *2009-06-11 21:39*
+  - Replies: 3
+- [[General Forum/Capturing everything|Capturing everything]]
+  - Created: *2009-06-11 19:56* by Zane
+  - Last Activity: *2009-06-11 21:30*
+  - Replies: 1
+- [[General Forum/Adding new items to the AF lst|Adding new items to the AF lst]]
+  - Created: *2009-06-9 20:53* by Margaret1
+  - Last Activity: *2009-06-10 16:56*
+  - Replies: 10
+- [[General Forum/Reprint of Dreams anytime soon|Reprint of "Dreams" anytime soon?]]
+  - Created: *2009-06-4 21:06* by LiberatedRebel
+  - Last Activity: *2009-06-10 12:41*
+  - Replies: 21
+- [[General Forum/Slideshare presentation on Autofocus|Slideshare presentation on Autofocus]]
+  - Created: *2009-06-7 2:18* by Charles
+  - Last Activity: *2009-06-9 8:16*
+  - Replies: 8
+- [[General Forum/Article Why Trying to be Productive is a Waste of Time|Article: "Why Trying to be Productive is a Waste of Time"]]
+  - Created: *2009-03-9 20:45* by Seraphim
+  - Last Activity: *2009-06-9 20:12*
+  - Replies: 15
+- [[General Forum/The AF Diet|The AF Diet?]]
+  - Created: *2009-06-2 0:27* by Derek D
+  - Last Activity: *2009-06-8 23:53*
+  - Replies: 19
+- [[General Forum/Idea for a new system|Idea for a new system]]
+  - Created: *2009-06-2 10:50* by Man of Kent
+  - Last Activity: *2009-06-8 10:41*
+  - Replies: 4
+- [[General Forum/End of Autofocus|End of Autofocus]]
+  - Created: *2009-06-2 19:44* by Jupiter
+  - Last Activity: *2009-06-7 18:07*
+  - Replies: 20
+- [[General Forum/Visualization - process vs. outcome|Visualization - process vs. outcome]]
+  - Created: *2009-06-5 15:53* by Jacqueline
+  - Last Activity: *2009-06-6 2:34*
+  - Replies: 8
+- [[General Forum/Attention|Attention]]
+  - Created: *2009-05-31 19:32* by Andy C
+  - Last Activity: *2009-06-6 19:57*
+  - Replies: 37
+- [[General Forum/Gubb Lists|Gubb Lists]]
+  - Created: *2009-06-5 13:26* by Derek D
+  - Last Activity: *2009-06-5 13:59*
+  - Replies: 1
+- [[General Forum/AF survey|AF survey]]
+  - Created: *2009-05-21 11:42* by adam
+  - Last Activity: *2009-06-4 12:26*
+  - Replies: 2
+- [[General Forum/Weekly Review|Weekly Review]]
+  - Created: *2009-05-29 22:45* by Avrum
+  - Last Activity: *2009-06-3 3:05*
+  - Replies: 22
+- [[General Forum/Setting up circumstances to force yourself to get things done|Setting up circumstances to force yourself to get things done]]
+  - Created: *2009-05-16 18:21* by Jacqueline
+  - Last Activity: *2009-06-2 10:16*
+  - Replies: 112
+- [[General Forum/Playing the AF game|Playing the AF game]]
+  - Created: *2009-05-31 15:19* by Avrum
+  - Last Activity: *2009-06-1 5:06*
+  - Replies: 12
+- [[General Forum/Does one's age matter in time management|Does one's age matter in time management?]]
+  - Created: *2009-05-28 5:10* by Otto Fox
+  - Last Activity: *2009-05-31 23:49*
+  - Replies: 16
+- [[General Forum/Procrastination  Does GTD & Todo-lists cause it|Procrastination : Does GTD & Todo-lists cause it?]]
+  - Created: *2009-05-27 12:38* by Vp
+  - Last Activity: *2009-05-29 4:54*
+  - Replies: 13
+- [[General Forum/ANy new stats on your new system, Mark|ANy new stats on your new system, Mark?]]
+  - Created: *2009-05-26 19:21* by David Drake
+  - Last Activity: *2009-05-29 16:03*
+  - Replies: 16
+- [[General Forum/linking a task to a goal|linking a task to a goal?]]
+  - Created: *2009-05-27 0:55* by ds
+  - Last Activity: *2009-05-29 11:50*
+  - Replies: 19
+- [[General Forum/Procrastination Article from 1949|Procrastination Article from 1949]]
+  - Created: *2009-05-27 3:22* by Mark Lybrand
+  - Last Activity: *2009-05-29 11:42*
+  - Replies: 4
+- [[General Forum/Autofocus & Omnifocus  a working GTD system|Autofocus & Omnifocus / a working GTD system]]
+  - Created: *2009-05-27 13:42* by Jupiter
+  - Last Activity: *2009-05-28 1:29*
+  - Replies: 1
+- [[General Forum/Alternative digital interface|Alternative digital interface]]
+  - Created: *2009-05-21 17:41* by Andreas Hofmann
+  - Last Activity: *2009-05-27 3:34*
+  - Replies: 16
+- [[General Forum/Simplicity|Simplicity]]
+  - Created: *2009-05-23 23:23* by Gerry
+  - Last Activity: *2009-05-26 5:55*
+  - Replies: 15
+- [[General Forum/Autofocus condensed|Autofocus condensed]]
+  - Created: *2009-05-18 6:19* by Simon
+  - Last Activity: *2009-05-26 22:12*
+  - Replies: 51
+- [[General Forum/another work vs personal question|another work vs personal question]]
+  - Created: *2009-05-21 14:23* by ludlow
+  - Last Activity: *2009-05-26 19:36*
+  - Replies: 18
+- [[General Forum/Favourite Mind Map Program (for Mac)|Favourite Mind Map Program (for Mac)?]]
+  - Created: *2009-05-25 18:05* by Bev
+  - Last Activity: *2009-05-26 16:05*
+  - Replies: 7
+- [[General Forum/The Cult of Done|The Cult of Done]]
+  - Created: *2009-05-22 21:14* by Lefty
+  - Last Activity: *2009-05-26 11:32*
+  - Replies: 18
+- [[General Forum/What I do with agenda items|What I do with agenda items]]
+  - Created: *2009-01-9 16:17* by Jonathan B
+  - Last Activity: *2009-05-25 13:10*
+  - Replies: 4
+- [[General Forum/Overcommitment - battle plan|Overcommitment - battle plan?]]
+  - Created: *2009-05-20 12:27* by Joshua
+  - Last Activity: *2009-05-25 13:07*
+  - Replies: 15
+- [[General Forum/Someone melt the Dross--show the Gold|Someone melt the Dross--show the Gold]]
+  - Created: *2009-05-13 3:23* by Bob
+  - Last Activity: *2009-05-23 6:01*
+  - Replies: 31
+- [[General Forum/New Version of MyLife Organized|New Version of MyLife Organized]]
+  - Created: *2009-05-22 19:45* by Jon
+  - Last Activity: *2009-05-22 21:06*
+  - Replies: 1
+- [[General Forum/Must Do Now|"Must" Do Now?]]
+  - Created: *2009-05-14 8:58* by Derek D
+  - Last Activity: *2009-05-21 11:54*
+  - Replies: 64
+- [[General Forum/Problem with website|Problem with website?]]
+  - Created: *2009-05-21 10:47* by Jaroslav
+  - Last Activity: *2009-05-21 10:47*
+  - Replies: 0
+- [[General Forum/Statistics and comments after 2 months AF use|Statistics and comments after 2 months AF use]]
+  - Created: *2009-03-2 10:27* by Marc (from Brussels)
+  - Last Activity: *2009-05-20 21:13*
+  - Replies: 9
+- [[General Forum/Implementing Autofocus digitally, with Things|Implementing Autofocus digitally, with Things]]
+  - Created: *2009-01-6 23:00* by Martin
+  - Last Activity: *2009-05-19 8:20*
+  - Replies: 19
+- [[General Forum/Missing Link for Large Deadlined Projects|Missing Link for Large Deadlined Projects?]]
+  - Created: *2009-05-15 3:22* by Mel
+  - Last Activity: *2009-05-19 16:58*
+  - Replies: 5
+- [[General Forum/Hello, Introduction, and a question (help!)|Hello, Introduction, and a question (help!)]]
+  - Created: *2009-05-15 0:36* by Sally R
+  - Last Activity: *2009-05-19 10:45*
+  - Replies: 16
+- [[General Forum/(Productive) Procrastination Experts Talk..|(Productive) Procrastination Experts Talk..]]
+  - Created: *2009-05-18 13:44* by Peter K
+  - Last Activity: *2009-05-18 21:50*
+  - Replies: 1
+- [[General Forum/Resolving some difficulties with AF Daily Structure & Timeboxing.|Resolving some difficulties with AF: Daily Structure & Timeboxing.]]
+  - Created: *2009-04-15 9:58* by Leon
+  - Last Activity: *2009-05-18 19:08*
+  - Replies: 37
+- [[General Forum/Any updates, Mark, on your new system|Any updates, Mark, on your new system?]]
+  - Created: *2009-05-15 14:04* by David Drake
+  - Last Activity: *2009-05-17 21:09*
+  - Replies: 12
+- [[General Forum/Managing Project Lists|Managing Project Lists]]
+  - Created: *2009-05-16 0:09* by Ed C
+  - Last Activity: *2009-05-17 12:01*
+  - Replies: 6
+- [[General Forum/getting ready for a trips|getting ready for a trips]]
+  - Created: *2009-05-14 6:56* by slothbear
+  - Last Activity: *2009-05-16 17:35*
+  - Replies: 9
+- [[General Forum/How to deal with weekly tasks|How to deal with weekly tasks]]
+  - Created: *2009-05-12 16:20* by Jupiter
+  - Last Activity: *2009-05-15 23:22*
+  - Replies: 9
+- [[General Forum/Step 7|Step 7]]
+  - Created: *2009-05-11 19:40* by Avrum
+  - Last Activity: *2009-05-15 1:49*
+  - Replies: 27
+- [[General Forum/Current initiative in AF|Current initiative in AF ?]]
+  - Created: *2009-05-7 12:45* by Marc (from Brussels)
+  - Last Activity: *2009-05-15 13:52*
+  - Replies: 54
+- [[General Forum/AutofocusWiki|AutofocusWiki]]
+  - Created: *2009-05-13 18:41* by Jim (Atlanta)
+  - Last Activity: *2009-05-14 16:19*
+  - Replies: 7
+- [[General Forum/Mike's great treatise on David Allen website|Mike's great treatise on David Allen website]]
+  - Created: *2009-05-13 19:20* by David Drake
+  - Last Activity: *2009-05-14 13:01*
+  - Replies: 5
+- [[General Forum/How to treat Calls|How to treat Calls]]
+  - Created: *2009-05-13 17:06* by Jupiter
+  - Last Activity: *2009-05-14 12:51*
+  - Replies: 1
+- [[General Forum/Two more tweaks|Two more tweaks]]
+  - Created: *2009-05-12 9:49* by little b
+  - Last Activity: *2009-05-14 11:24*
+  - Replies: 8
+- [[General Forum/Autofocus and Outlook 2007|Autofocus and Outlook 2007]]
+  - Created: *2009-01-25 19:26* by David Drake
+  - Last Activity: *2009-05-14 0:06*
+  - Replies: 27
+- [[General Forum/The Trouble with Tweaks|The Trouble with Tweaks]]
+  - Created: *2009-05-11 6:20* by Laurence
+  - Last Activity: *2009-05-13 22:06*
+  - Replies: 35
+- [[General Forum/AF on David Allen Website|AF on David Allen Website]]
+  - Created: *2009-05-12 12:26* by Jim (Melbourne)
+  - Last Activity: *2009-05-13 21:35*
+  - Replies: 31
+- [[General Forum/FAQ's - Update 1|FAQ's - Update 1]]
+  - Created: *2009-01-29 0:02* by Christine B
+  - Last Activity: *2009-05-13 19:58*
+  - Replies: 30
+- [[General Forum/To Dismiss or not to Dismiss|To Dismiss or not to Dismiss?]]
+  - Created: *2009-05-11 23:56* by Derek D
+  - Last Activity: *2009-05-13 14:16*
+  - Replies: 11
+- [[General Forum/Just a wish for the new system|Just a wish for the new system]]
+  - Created: *2009-05-11 19:34* by Jupiter
+  - Last Activity: *2009-05-12 8:48*
+  - Replies: 5
+- [[General Forum/Tally mark tweakhack (for statistics)|Tally mark tweak/hack (for statistics)]]
+  - Created: *2009-05-12 6:42* by Charles
+  - Last Activity: *2009-05-12 7:50*
+  - Replies: 1
+- [[General Forum/Procrastination quote|Procrastination quote]]
+  - Created: *2009-05-9 17:04* by Christian Selvaratnam
+  - Last Activity: *2009-05-11 5:21*
+  - Replies: 1
+- [[General Forum/Scheduling Non-Discretionary Time|Scheduling Non-Discretionary Time?]]
+  - Created: *2009-05-8 13:24* by Jaroslav
+  - Last Activity: *2009-05-11 23:45*
+  - Replies: 12
+- [[General Forum/How did you change since using AF|How did you change since using AF?]]
+  - Created: *2009-05-8 21:15* by adam
+  - Last Activity: *2009-05-11 13:39*
+  - Replies: 7
+- [[General Forum/Highlighter Pen Combo|Highlighter Pen Combo?]]
+  - Created: *2009-05-10 20:31* by Derek D
+  - Last Activity: *2009-05-11 0:57*
+  - Replies: 4
+- [[General Forum/The Eisenhower Method|The Eisenhower Method]]
+  - Created: *2009-05-9 7:01* by Nick61
+  - Last Activity: *2009-05-10 14:30*
+  - Replies: 3
+- [[General Forum/On Work versus Play|On Work versus Play]]
+  - Created: *2009-05-9 4:47* by Lefty
+  - Last Activity: *2009-05-9 15:50*
+  - Replies: 4
+- [[General Forum/Test AF & GTD Priject Contexts|Test AF & GTD Priject Contexts]]
+  - Created: *2009-05-5 18:02* by Jupiter
+  - Last Activity: *2009-05-8 8:25*
+  - Replies: 14
+- [[General Forum/Outsourcing|Outsourcing]]
+  - Created: *2009-05-2 19:10* by Jacqueline
+  - Last Activity: *2009-05-8 22:49*
+  - Replies: 20
+- [[General Forum/Planning in advance (a sort-of tweak)|Planning in advance (a sort-of tweak)]]
+  - Created: *2009-05-7 5:38* by DrCris
+  - Last Activity: *2009-05-8 20:35*
+  - Replies: 1
+- [[General Forum/Courtesy on the list|Courtesy on the list]]
+  - Created: *2009-05-7 9:54* by Mark Forster
+  - Last Activity: *2009-05-8 20:29*
+  - Replies: 12
+- [[General Forum/Autofocus your finances !|Autofocus your finances !]]
+  - Created: *2009-05-7 18:01* by Jacqueline
+  - Last Activity: *2009-05-8 16:30*
+  - Replies: 12
+- [[General Forum/Concrete goal tracker|Concrete goal tracker]]
+  - Created: *2009-04-27 13:17* by Jacqueline
+  - Last Activity: *2009-05-7 5:31*
+  - Replies: 1
+- [[General Forum/Internet Explorer 8|Internet Explorer 8 ?]]
+  - Created: *2009-05-5 17:26* by Mark Forster
+  - Last Activity: *2009-05-7 3:14*
+  - Replies: 21
+- [[General Forum/Tweakathon - My turn!|Tweakathon - My turn!]]
+  - Created: *2009-05-5 19:43* by Greenchutney
+  - Last Activity: *2009-05-7 20:49*
+  - Replies: 6
+- [[General Forum/SPAM Control|SPAM Control]]
+  - Created: *2009-05-7 12:17* by Mike
+  - Last Activity: *2009-05-7 13:13*
+  - Replies: 3
+- [[General Forum/Autofocus after four months|Autofocus after four months]]
+  - Created: *2009-05-4 19:34* by Mark Forster
+  - Last Activity: *2009-05-6 20:37*
+  - Replies: 5
+- [[General Forum/NYT article on concetration|NYT article on concetration]]
+  - Created: *2009-05-5 16:20* by Jim (Atlanta)
+  - Last Activity: *2009-05-6 1:22*
+  - Replies: 2
+- [[General Forum/I procrastinate a lot by rephrasing|I procrastinate a lot by rephrasing]]
+  - Created: *2009-03-29 20:20* by mit
+  - Last Activity: *2009-05-6 19:56*
+  - Replies: 21
+- [[General Forum/Aesop & Autofocus|Aesop & Autofocus]]
+  - Created: *2009-04-6 19:07* by Jacqueline
+  - Last Activity: *2009-05-6 16:16*
+  - Replies: 3
+- [[General Forum/Little and often issues|Little and often issues]]
+  - Created: *2009-05-5 1:13* by Jacqueline
+  - Last Activity: *2009-05-5 2:55*
+  - Replies: 1
+- [[General Forum/My latest AF reboot (lasted over 6 weeks and counting)|My latest AF reboot (lasted over 6 weeks and counting)]]
+  - Created: *2009-05-5 14:21* by Penny
+  - Last Activity: *2009-05-5 21:36*
+  - Replies: 2
+- [[General Forum/A change of mind -- I am back|A change of mind -- I am back]]
+  - Created: *2009-05-4 13:57* by David Drake
+  - Last Activity: *2009-05-5 0:25*
+  - Replies: 8
+- [[General Forum/How not to do things|How not to do things?]]
+  - Created: *2009-04-27 17:57* by Norman U.
+  - Last Activity: *2009-05-4 3:40*
+  - Replies: 7
+- [[General Forum/Project Planning - methods & tools|Project Planning - methods & tools]]
+  - Created: *2009-04-17 21:38* by Greenchutney
+  - Last Activity: *2009-05-4 23:35*
+  - Replies: 28
+- [[General Forum/No longer planning - doing.|No longer planning - doing.]]
+  - Created: *2009-05-1 21:58* by Mark j
+  - Last Activity: *2009-05-4 22:41*
+  - Replies: 24
+- [[General Forum/ADAPTIVE STRATEGY|ADAPTIVE STRATEGY]]
+  - Created: *2009-04-30 6:02* by Nick61
+  - Last Activity: *2009-05-4 15:45*
+  - Replies: 21
+- [[General Forum/And yet there are these other damn people...|And yet there are these other damn people...]]
+  - Created: *2009-04-30 19:18* by Avrum
+  - Last Activity: *2009-05-4 15:36*
+  - Replies: 11
+- [[General Forum/Looking forward to Mark's new system...|Looking forward to Mark's new system...]]
+  - Created: *2009-05-3 18:04* by David Drake
+  - Last Activity: *2009-05-4 14:21*
+  - Replies: 2
+- [[General Forum/Share Your Stats|Share Your Stats]]
+  - Created: *2009-03-12 14:06* by Lynn (Florida, US)
+  - Last Activity: *2009-05-4 13:48*
+  - Replies: 31
+- [[General Forum/Tweaking the System and Trusting the System|Tweaking the System and Trusting the System]]
+  - Created: *2009-04-30 15:02* by Christine B
+  - Last Activity: *2009-05-3 20:10*
+  - Replies: 18
+- [[General Forum/Autofocus in OneNote|Autofocus in OneNote]]
+  - Created: *2009-01-14 21:22* by Jon B.
+  - Last Activity: *2009-05-3 18:33*
+  - Replies: 15
+- [[General Forum/A whole new system, Mark|A whole new system, Mark??]]
+  - Created: *2009-04-30 20:47* by David Drake
+  - Last Activity: *2009-05-3 14:18*
+  - Replies: 33
+- [[General Forum/My apologies to All|My apologies to All]]
+  - Created: *2009-05-1 13:53* by David Drake
+  - Last Activity: *2009-05-3 12:46*
+  - Replies: 12
+- [[General Forum/Computer to Paper... ACK!|Computer to Paper... ACK!]]
+  - Created: *2009-04-29 22:31* by Avrum
+  - Last Activity: *2009-05-2 21:49*
+  - Replies: 17
+- [[General Forum/Would someone please define the term closed list with respect to AutoFocus|Would someone please define the term "closed list" with respect to AutoFocus?]]
+  - Created: *2009-05-1 18:42* by Mary
+  - Last Activity: *2009-05-2 20:05*
+  - Replies: 4
+- [[General Forum/AF and Projects|AF and Projects]]
+  - Created: *2009-05-1 9:18* by Christian Selvaratnam
+  - Last Activity: *2009-05-2 19:50*
+  - Replies: 5
+- [[General Forum/Applying AF to research writing projects... suggestions|Applying AF to research writing projects... suggestions?]]
+  - Created: *2009-04-29 19:22* by Steven
+  - Last Activity: *2009-05-2 18:48*
+  - Replies: 3
+- [[General Forum/Autofocus with The Hit List|Autofocus with The Hit List]]
+  - Created: *2009-04-22 23:18* by palletguru
+  - Last Activity: *2009-05-1 9:16*
+  - Replies: 15
+- [[General Forum/How do I regain enthusiasm for AF|How do I regain enthusiasm for AF?]]
+  - Created: *2009-04-28 22:09* by Jacqueline
+  - Last Activity: *2009-05-1 8:49*
+  - Replies: 12
+- [[General Forum/The Agony of Dismissal|The Agony of Dismissal]]
+  - Created: *2009-04-30 17:51* by Dan P.
+  - Last Activity: *2009-05-1 8:35*
+  - Replies: 3
+- [[General Forum/Tom Peters' To-Do List|Tom Peters' To-Do List]]
+  - Created: *2009-04-30 3:44* by ds
+  - Last Activity: *2009-04-30 19:18*
+  - Replies: 6
+- [[General Forum/Crossing off items that have been actioned earlier|Crossing off items that have been actioned earlier]]
+  - Created: *2009-04-30 13:08* by Margaret1
+  - Last Activity: *2009-04-30 18:11*
+  - Replies: 7
+- [[General Forum/Bagging AutoFocus-Back to DIT|Bagging AutoFocus-Back to DIT]]
+  - Created: *2009-03-28 21:09* by TK
+  - Last Activity: *2009-04-29 23:14*
+  - Replies: 63
+- [[General Forum/AF + Flylady|AF + Flylady]]
+  - Created: *2009-04-1 18:37* by Sarah
+  - Last Activity: *2009-04-29 21:58*
+  - Replies: 22
+- [[General Forum/Advice on making AF a habit...|Advice on making AF a habit...]]
+  - Created: *2009-04-27 15:19* by Avrum
+  - Last Activity: *2009-04-28 18:38*
+  - Replies: 9
+- [[General Forum/Gantt Chart Alternative|Gantt Chart Alternative]]
+  - Created: *2009-04-22 1:59* by Seraphim
+  - Last Activity: *2009-04-28 17:32*
+  - Replies: 37
+- [[General Forum/Emergent Task timer from David Seah|Emergent Task timer from David Seah]]
+  - Created: *2009-04-27 12:47* by Jacqueline
+  - Last Activity: *2009-04-28 0:55*
+  - Replies: 2
+- [[General Forum/Thank You and a Few Questions|Thank You and a Few Questions]]
+  - Created: *2009-04-17 4:41* by Norman U.
+  - Last Activity: *2009-04-27 0:42*
+  - Replies: 14
+- [[General Forum/Going backwards through the pages|Going backwards through the pages]]
+  - Created: *2009-03-24 10:29* by AndreasE
+  - Last Activity: *2009-04-26 15:15*
+  - Replies: 15
+- [[General Forum/VigaPlus|VigaPlus]]
+  - Created: *2009-04-25 10:55* by ideamboonia
+  - Last Activity: *2009-04-25 10:55*
+  - Replies: 0
+- [[General Forum/Evernote|Evernote]]
+  - Created: *2009-04-20 1:08* by Andy C
+  - Last Activity: *2009-04-24 4:21*
+  - Replies: 15
+- [[General Forum/OneNote and paper notebook|OneNote and paper notebook]]
+  - Created: *2009-04-22 12:34* by Colin
+  - Last Activity: *2009-04-23 14:25*
+  - Replies: 3
+- [[General Forum/Serial re-starter of AF|Serial re-starter of AF]]
+  - Created: *2009-04-9 23:20* by Carol Davis-Wilkie
+  - Last Activity: *2009-04-22 6:20*
+  - Replies: 11
+- [[General Forum/Hacking my pantry backlog with AF|Hacking my pantry backlog with AF]]
+  - Created: *2009-04-5 17:41* by Jacqueline
+  - Last Activity: *2009-04-22 2:09*
+  - Replies: 15
+- [[General Forum/How long to get through a page|How long to get through a page?]]
+  - Created: *2009-04-20 19:45* by Jacqueline
+  - Last Activity: *2009-04-22 2:04*
+  - Replies: 8
+- [[General Forum/Decluttering my self-help section|Decluttering my self-help section]]
+  - Created: *2009-04-5 17:17* by Jacqueline
+  - Last Activity: *2009-04-20 19:33*
+  - Replies: 6
+- [[General Forum/First Impressions|First Impressions]]
+  - Created: *2009-04-12 18:03* by Olaf B
+  - Last Activity: *2009-04-18 3:55*
+  - Replies: 5
+- [[General Forum/Dreams Book--Update|Dreams Book--Update?]]
+  - Created: *2009-04-16 7:40* by TK
+  - Last Activity: *2009-04-18 0:44*
+  - Replies: 2
+- [[General Forum/Adding symbols and notations to AF entries|Adding symbols and notations to AF entries]]
+  - Created: *2009-04-11 21:20* by PaulCJ
+  - Last Activity: *2009-04-17 23:22*
+  - Replies: 9
+- [[General Forum/Report from Studio 13 (2)|Report from Studio 13 (2)]]
+  - Created: *2009-04-14 15:04* by Laurence
+  - Last Activity: *2009-04-17 19:26*
+  - Replies: 13
+- [[General Forum/Follow-up suggestions needed please !|Follow-up suggestions needed please !]]
+  - Created: *2009-04-9 16:44* by Jacqueline
+  - Last Activity: *2009-04-17 17:36*
+  - Replies: 16
+- [[General Forum/My Biggest Problem with AF|My Biggest Problem with AF]]
+  - Created: *2009-04-9 1:05* by AndreasE
+  - Last Activity: *2009-04-17 17:30*
+  - Replies: 66
+- [[General Forum/Reading through the list once a day|Reading through the list once a day]]
+  - Created: *2009-04-16 15:28* by Joshua
+  - Last Activity: *2009-04-16 16:08*
+  - Replies: 2
+- [[General Forum/When is a system a system|When is a system a system?]]
+  - Created: *2009-04-7 18:12* by Gerry
+  - Last Activity: *2009-04-15 8:59*
+  - Replies: 43
+- [[General Forum/The standing out process|The "standing out" process]]
+  - Created: *2009-04-14 20:18* by Sarah
+  - Last Activity: *2009-04-15 2:07*
+  - Replies: 2
+- [[General Forum/Is this discussion forum reaching its limit|Is this discussion forum reaching its limit?]]
+  - Created: *2009-03-9 10:18* by David Barnes
+  - Last Activity: *2009-04-15 10:10*
+  - Replies: 44
+- [[General Forum/Still always starting with the last page|Still always starting with the last page]]
+  - Created: *2009-04-14 3:27* by Mel
+  - Last Activity: *2009-04-14 8:28*
+  - Replies: 1
+- [[General Forum/AF and Moving Back In|AF and Moving Back In]]
+  - Created: *2009-04-13 19:52* by Paige
+  - Last Activity: *2009-04-14 17:06*
+  - Replies: 2
+- [[General Forum/Interesting TMproductivity articles|Interesting TM/productivity articles]]
+  - Created: *2009-03-29 15:47* by Jacqueline
+  - Last Activity: *2009-04-14 14:59*
+  - Replies: 7
+- [[General Forum/Motivating yourself|Motivating yourself]]
+  - Created: *2009-04-11 15:40* by Jacqueline
+  - Last Activity: *2009-04-14 13:05*
+  - Replies: 8
+- [[General Forum/Back to AutoFocus...|Back to AutoFocus...]]
+  - Created: *2009-04-13 23:54* by debbier
+  - Last Activity: *2009-04-14 12:51*
+  - Replies: 3
+- [[General Forum/Printable instructions for Autofocus|Printable instructions for Autofocus?]]
+  - Created: *2009-04-6 16:44* by Brian
+  - Last Activity: *2009-04-14 11:42*
+  - Replies: 7
+- [[General Forum/AF on Holidays|AF on Holidays]]
+  - Created: *2009-04-12 11:10* by Jim (Melbourne)
+  - Last Activity: *2009-04-13 5:13*
+  - Replies: 5
+- [[General Forum/What have you achieved through the use of AF|What have you achieved through the use of AF?]]
+  - Created: *2009-04-6 22:49* by Mark Forster
+  - Last Activity: *2009-04-13 20:55*
+  - Replies: 12
+- [[General Forum/Use Procrastination To Make Progress|Use Procrastination To Make Progress]]
+  - Created: *2009-04-7 11:58* by Christine B
+  - Last Activity: *2009-04-12 2:02*
+  - Replies: 27
+- [[General Forum/AF on Holidays|AF on Holidays]]
+  - Created: *2009-04-12 11:09* by Jim (Melbourne)
+  - Last Activity: *2009-04-12 11:09*
+  - Replies: 0
+- [[General Forum/Hello all. Thanks.|Hello all. Thanks.]]
+  - Created: *2009-04-11 20:34* by BousGegoundug
+  - Last Activity: *2009-04-11 20:34*
+  - Replies: 0
+- [[General Forum/Confessions of an AF|Confessions of an AF]]
+  - Created: *2009-04-9 5:27* by Terri H
+  - Last Activity: *2009-04-11 16:36*
+  - Replies: 4
+- [[General Forum/The REALLY important and big stuff|The REALLY important and big stuff]]
+  - Created: *2009-04-9 13:16* by Renrew
+  - Last Activity: *2009-04-11 14:50*
+  - Replies: 30
+- [[General Forum/Mindmaps scare me|Mindmaps scare me]]
+  - Created: *2009-04-2 0:17* by Jacqueline
+  - Last Activity: *2009-04-11 13:04*
+  - Replies: 31
+- [[General Forum/Intuition|Intuition]]
+  - Created: *2009-04-10 18:26* by Jay
+  - Last Activity: *2009-04-10 18:26*
+  - Replies: 0
+- [[General Forum/Autofocus for Teams|Autofocus for Teams]]
+  - Created: *2009-04-8 22:07* by Seraphim
+  - Last Activity: *2009-04-10 17:41*
+  - Replies: 9
+- [[General Forum/@palletguru, Autofocus w Circa details...|@palletguru, Autofocus w/ Circa details...]]
+  - Created: *2009-04-8 20:58* by Greenchutney
+  - Last Activity: *2009-04-9 18:22*
+  - Replies: 6
+- [[General Forum/Alternative question What have you failed to achieve since starting to use AutoFocus|Alternative question: What have you failed to achieve since starting to use AutoFocus?]]
+  - Created: *2009-04-7 6:52* by Laurence
+  - Last Activity: *2009-04-8 7:17*
+  - Replies: 12
+- [[General Forum/Single-day AF list|Single-day AF list]]
+  - Created: *2009-04-8 17:26* by Sarah
+  - Last Activity: *2009-04-8 23:16*
+  - Replies: 1
+- [[General Forum/taxes|taxes]]
+  - Created: *2009-04-7 12:36* by ds
+  - Last Activity: *2009-04-8 23:13*
+  - Replies: 6
+- [[General Forum/Measuring effectiveness of AF, DIT and other time-management systems|Measuring effectiveness of AF, DIT and other time-management systems]]
+  - Created: *2009-04-5 22:47* by Jaroslav
+  - Last Activity: *2009-04-8 22:48*
+  - Replies: 15
+- [[General Forum/Building Project Momentum|Building Project Momentum?]]
+  - Created: *2009-04-1 23:46* by TK
+  - Last Activity: *2009-04-8 20:07*
+  - Replies: 29
+- [[General Forum/Autofocus and writing informal poll|Autofocus and writing: informal poll]]
+  - Created: *2009-01-26 21:27* by Martin
+  - Last Activity: *2009-04-8 1:00*
+  - Replies: 88
+- [[General Forum/Least urgent things first in AF - what's your experience|Least urgent things first in AF - what's your experience?]]
+  - Created: *2009-04-6 21:19* by Marc (from Brussels)
+  - Last Activity: *2009-04-8 19:07*
+  - Replies: 2
+- [[General Forum/Scheduling Routine and Must be done today tasks|Scheduling Routine and Must be done today tasks]]
+  - Created: *2009-04-7 23:11* by Jim Dandy
+  - Last Activity: *2009-04-8 16:54*
+  - Replies: 3
+- [[General Forum/Doesn't AF contradict DIT|Doesn't AF contradict DIT?]]
+  - Created: *2009-04-5 5:03* by JohnDec
+  - Last Activity: *2009-04-7 6:01*
+  - Replies: 8
+- [[General Forum/Show off your Autofocus system at Flickr|Show off your Autofocus system at Flickr]]
+  - Created: *2009-02-23 10:37* by Jonaz
+  - Last Activity: *2009-04-7 23:57*
+  - Replies: 33
+- [[General Forum/Any Mac Users Interested in the MacHeist bundle (Only a few hours left!)|Any Mac Users Interested in the MacHeist bundle? (Only a few hours left!)]]
+  - Created: *2009-04-7 22:51* by Alex W.
+  - Last Activity: *2009-04-7 23:28*
+  - Replies: 4
+- [[General Forum/First Notebook Filled|First Notebook Filled]]
+  - Created: *2009-01-28 19:05* by Seraphim
+  - Last Activity: *2009-04-7 17:09*
+  - Replies: 21
+- [[General Forum/Trying to use BOTH Autofocus & Do It Tomorrow|Trying to use BOTH Autofocus & Do It Tomorrow]]
+  - Created: *2009-04-4 14:59* by debbier
+  - Last Activity: *2009-04-7 12:35*
+  - Replies: 12
+- [[General Forum/AutoFocus is our friend|AutoFocus is our friend]]
+  - Created: *2009-04-2 14:19* by ds
+  - Last Activity: *2009-04-3 9:46*
+  - Replies: 3
+- [[General Forum/Can we MIXCombine Autofocus (AF) & DIT|Can we MIX/Combine Autofocus (AF) & DIT ?]]
+  - Created: *2009-04-3 9:23* by Jupiter
+  - Last Activity: *2009-04-3 9:23*
+  - Replies: 0
+- [[General Forum/Super Buch|Super Buch]]
+  - Created: *2009-04-1 23:50* by TK
+  - Last Activity: *2009-04-2 8:50*
+  - Replies: 1
+- [[General Forum/GTD & AUTOFOCUS - How can they work together|GTD & AUTOFOCUS - How can they work together ?]]
+  - Created: *2009-03-16 21:38* by Jupiter
+  - Last Activity: *2009-04-2 5:54*
+  - Replies: 21
+- [[General Forum/A Creative Task for Rule-Breakers|A Creative Task for Rule-Breakers]]
+  - Created: *2009-04-2 16:12* by Mel
+  - Last Activity: *2009-04-2 17:01*
+  - Replies: 1
+- [[General Forum/Excellent Free ClockTimer for Windows|Excellent Free Clock/Timer for Windows]]
+  - Created: *2009-03-27 19:13* by moises
+  - Last Activity: *2009-04-2 16:38*
+  - Replies: 5
+- [[General Forum/Capital expenditures, investment plans, also incomes for You|Capital expenditures, investment plans, also incomes for You]]
+  - Created: *2009-04-2 13:47* by endapeGab
+  - Last Activity: *2009-04-2 13:47*
+  - Replies: 0
+- [[General Forum/Capital expenditures, investment strategies, emolument for all|Capital expenditures, investment strategies, emolument for all]]
+  - Created: *2009-04-2 13:38* by Agrinorne
+  - Last Activity: *2009-04-2 13:38*
+  - Replies: 0
+- [[General Forum/Working on group tasks|Working on group tasks]]
+  - Created: *2009-02-22 16:18* by Adam
+  - Last Activity: *2009-04-2 12:24*
+  - Replies: 3
+- [[General Forum/Form getting slower|Form getting slower?]]
+  - Created: *2009-03-30 20:46* by Mike
+  - Last Activity: *2009-04-1 16:22*
+  - Replies: 22
+- [[General Forum/Emails and Voice Mails|Emails and Voice Mails]]
+  - Created: *2009-01-19 13:36* by Larry G
+  - Last Activity: *2009-03-31 17:26*
+  - Replies: 15
+- [[General Forum/Spam, Spam and more Spam!|Spam, Spam and more Spam!]]
+  - Created: *2009-03-30 9:41* by Christine B
+  - Last Activity: *2009-03-30 9:41*
+  - Replies: 0
+- [[General Forum/DIT and Your Best Year Yet|DIT and Your Best Year Yet]]
+  - Created: *2009-03-19 19:54* by Leon
+  - Last Activity: *2009-03-30 23:49*
+  - Replies: 24
+- [[General Forum/Only 3 active pages is boring|Only 3 active pages is boring]]
+  - Created: *2009-03-28 19:41* by Jacqueline
+  - Last Activity: *2009-03-30 0:31*
+  - Replies: 8
+- [[General Forum/Spending less time on minor things|Spending less time on minor things]]
+  - Created: *2009-03-21 13:18* by Jacqueline
+  - Last Activity: *2009-03-29 19:38*
+  - Replies: 20
+- [[General Forum/sort-of goals|sort-of goals]]
+  - Created: *2009-03-24 15:12* by ds
+  - Last Activity: *2009-03-29 12:44*
+  - Replies: 21
+- [[General Forum/Looking for Moderator for Locksmith Website|Looking for Moderator for Locksmith Website]]
+  - Created: *2009-03-28 1:12* by locksmithmiami
+  - Last Activity: *2009-03-28 1:12*
+  - Replies: 0
+- [[General Forum/Year-End CRISES is overwhelming AF|Year-End CRISES is overwhelming AF]]
+  - Created: *2009-03-26 13:03* by Jacqueline
+  - Last Activity: *2009-03-28 16:04*
+  - Replies: 29
+- [[General Forum/Consciously limiting active pages to get rid of that one item left|Consciously limiting active pages to get rid of that one item left?]]
+  - Created: *2009-03-11 18:02* by Jacqueline
+  - Last Activity: *2009-03-27 13:19*
+  - Replies: 15
+- [[General Forum/2 points unclear for me -next page & Dismiss tasks, project tasks|2 points unclear for me -next page & Dismiss tasks, project tasks]]
+  - Created: *2009-03-24 21:33* by Jupiter
+  - Last Activity: *2009-03-26 22:21*
+  - Replies: 7
+- [[General Forum/Reviewing the last page and the active page|Reviewing the last page and the active page]]
+  - Created: *2009-03-23 5:04* by Charles
+  - Last Activity: *2009-03-26 21:03*
+  - Replies: 6
+- [[General Forum/I dismiss a lot|I dismiss a lot]]
+  - Created: *2009-03-10 8:31* by isd
+  - Last Activity: *2009-03-26 1:47*
+  - Replies: 40
+- [[General Forum/Habits, Routines, and Projects|Habits, Routines, and Projects]]
+  - Created: *2009-03-20 19:45* by Alan
+  - Last Activity: *2009-03-26 0:07*
+  - Replies: 8
+- [[General Forum/DIT vs. Autofocus Or are they complementary|DIT vs. Autofocus? Or are they complementary?]]
+  - Created: *2009-03-23 13:56* by Klaus
+  - Last Activity: *2009-03-25 21:11*
+  - Replies: 30
+- [[General Forum/Is AF mainly a psychological benefit|Is AF mainly a psychological benefit?]]
+  - Created: *2009-03-24 11:21* by David Barnes
+  - Last Activity: *2009-03-25 18:36*
+  - Replies: 5
+- [[General Forum/Granularity of tasks and reliability|Granularity of tasks and reliability]]
+  - Created: *2009-03-22 13:59* by AndreasE
+  - Last Activity: *2009-03-25 10:35*
+  - Replies: 11
+- [[General Forum/Dismiss I don't get it.|Dismiss? I don't get it.]]
+  - Created: *2009-03-18 3:01* by Elspeth
+  - Last Activity: *2009-03-24 9:42*
+  - Replies: 18
+- [[General Forum/MLO - Electronic option for Autofocus|MLO - Electronic option for Autofocus]]
+  - Created: *2009-01-9 13:49* by Steve Wynn
+  - Last Activity: *2009-03-24 22:39*
+  - Replies: 8
+- [[General Forum/Combining Zen to Done idea with AF - What do you think|Combining Zen to Done idea with AF - What do you think?]]
+  - Created: *2009-03-20 13:49* by David Drake
+  - Last Activity: *2009-03-23 8:15*
+  - Replies: 16
+- [[General Forum/GTD and AF discussion on David Allen Forum|GTD and AF discussion on David Allen Forum]]
+  - Created: *2009-03-22 17:57* by David Drake
+  - Last Activity: *2009-03-23 17:30*
+  - Replies: 10
+- [[General Forum/Does anybody REALLY practice AF strictly according to the rules all the time|Does *anybody* REALLY practice AF strictly according to the rules all the time?]]
+  - Created: *2009-03-17 21:57* by Jacqueline
+  - Last Activity: *2009-03-23 13:13*
+  - Replies: 42
+- [[General Forum/My Page Bottom Rule|My "Page Bottom Rule"]]
+  - Created: *2009-03-21 9:25* by AndreasE
+  - Last Activity: *2009-03-22 16:26*
+  - Replies: 5
+- [[General Forum/To MarK Forster idea about this forum|To MarK Forster idea about this forum]]
+  - Created: *2009-03-18 12:53* by Jupiter
+  - Last Activity: *2009-03-21 2:46*
+  - Replies: 9
+- [[General Forum/Going onto the next page & when to dismiss|Going onto the next page & when to dismiss]]
+  - Created: *2009-03-21 3:14* by Sarah
+  - Last Activity: *2009-03-21 16:10*
+  - Replies: 2
+- [[General Forum/This is a to-do list.|This is a to-do list.]]
+  - Created: *2009-02-10 23:22* by skeptic
+  - Last Activity: *2009-03-21 15:32*
+  - Replies: 38
+- [[General Forum/Review dismissed items - how far how often|Review dismissed items - how far? how often?]]
+  - Created: *2009-03-14 12:24* by AndreasE
+  - Last Activity: *2009-03-20 19:39*
+  - Replies: 20
+- [[General Forum/AF NOTEBOOK IS LOST!|AF NOTEBOOK IS LOST!]]
+  - Created: *2009-01-23 3:56* by Hugo
+  - Last Activity: *2009-03-20 18:00*
+  - Replies: 27
+- [[General Forum/The number one procrastinator!|The number one procrastinator!]]
+  - Created: *2009-02-12 16:07* by Jason
+  - Last Activity: *2009-03-20 17:37*
+  - Replies: 4
+- [[General Forum/Does anybody do task sandwiches of workfunwork|Does anybody do "task sandwiches" of work/fun/work?]]
+  - Created: *2009-03-20 13:03* by Jacqueline
+  - Last Activity: *2009-03-20 14:38*
+  - Replies: 2
+- [[General Forum/X47 Notebook Review|X47 Notebook Review]]
+  - Created: *2009-03-19 15:29* by Lefty
+  - Last Activity: *2009-03-20 12:46*
+  - Replies: 1
+- [[General Forum/Sites to get viral at|Sites to get viral at?]]
+  - Created: *2009-03-19 3:31* by Jacqueline
+  - Last Activity: *2009-03-19 7:53*
+  - Replies: 1
+- [[General Forum/Fear to dismiss|Fear to dismiss]]
+  - Created: *2009-03-13 8:20* by AndreasE
+  - Last Activity: *2009-03-19 23:19*
+  - Replies: 33
+- [[General Forum/Autofocus for Fitness|Autofocus for Fitness]]
+  - Created: *2009-03-19 19:11* by Gretchen Cawthon
+  - Last Activity: *2009-03-19 22:17*
+  - Replies: 2
+- [[General Forum/Share your stats - and nothing but your stats|Share your stats - and nothing but your stats]]
+  - Created: *2009-03-18 8:46* by Chris C
+  - Last Activity: *2009-03-19 15:58*
+  - Replies: 3
+- [[General Forum/What's the deal with resistance|What's the deal with resistance?]]
+  - Created: *2009-03-19 13:05* by Jacqueline
+  - Last Activity: *2009-03-19 15:21*
+  - Replies: 3
+- [[General Forum/Action For today|Action For today]]
+  - Created: *2009-03-17 21:13* by Jupiter
+  - Last Activity: *2009-03-18 19:05*
+  - Replies: 12
+- [[General Forum/Fit, durn it, fit!|Fit, durn it, fit!]]
+  - Created: *2009-03-18 15:24* by Lynn (Florida, US)
+  - Last Activity: *2009-03-18 18:01*
+  - Replies: 4
+- [[General Forum/Book Darts|Book Darts]]
+  - Created: *2009-03-17 19:52* by Sarah J
+  - Last Activity: *2009-03-18 17:06*
+  - Replies: 3
+- [[General Forum/Time blocking for projects|Time blocking for projects]]
+  - Created: *2009-03-11 14:15* by David Drake
+  - Last Activity: *2009-03-18 16:48*
+  - Replies: 76
+- [[General Forum/Where do you keep your other lists|Where do you keep your other lists?]]
+  - Created: *2009-03-12 0:05* by DrCris
+  - Last Activity: *2009-03-18 12:00*
+  - Replies: 23
+- [[General Forum/Projects in AF|Projects in AF?]]
+  - Created: *2009-01-28 2:51* by kiwiserg
+  - Last Activity: *2009-03-17 23:02*
+  - Replies: 17
+- [[General Forum/AF for Sales People|AF for Sales People??]]
+  - Created: *2009-03-4 14:51* by Mitch
+  - Last Activity: *2009-03-17 21:17*
+  - Replies: 5
+- [[General Forum/Randomly choosing tasks|Randomly choosing tasks?]]
+  - Created: *2009-03-16 17:56* by Simon
+  - Last Activity: *2009-03-17 19:28*
+  - Replies: 4
+- [[General Forum/Searching forward for completed tasks|Searching forward for completed tasks]]
+  - Created: *2009-03-16 20:14* by Alan
+  - Last Activity: *2009-03-17 14:08*
+  - Replies: 11
+- [[General Forum/Autofocus in team work|Autofocus in team work]]
+  - Created: *2009-02-6 13:34* by Adam
+  - Last Activity: *2009-03-16 21:27*
+  - Replies: 10
+- [[General Forum/Revised steps 5-8, + step 9|Revised steps 5-8, + step 9]]
+  - Created: *2009-03-12 22:23* by Scott Y
+  - Last Activity: *2009-03-15 6:59*
+  - Replies: 7
+- [[General Forum/Question about going to the next page|Question about going to the next page]]
+  - Created: *2009-03-11 22:21* by Otto Fox
+  - Last Activity: *2009-03-15 2:58*
+  - Replies: 18
+- [[General Forum/Work vs. Home discrepancies  experience|Work vs. Home discrepancies / experience]]
+  - Created: *2009-03-13 13:35* by Jacqueline
+  - Last Activity: *2009-03-15 23:54*
+  - Replies: 17
+- [[General Forum/Please respond, Mark|Please respond, Mark]]
+  - Created: *2009-03-14 18:57* by David Drake
+  - Last Activity: *2009-03-14 18:57*
+  - Replies: 0
+- [[General Forum/Advantages of Using More Than One Notebook|Advantages of Using More Than One Notebook]]
+  - Created: *2009-03-11 20:04* by Deej
+  - Last Activity: *2009-03-14 13:41*
+  - Replies: 19
+- [[General Forum/Not sure AF is for me in the long run...|Not sure AF is for me in the long run...]]
+  - Created: *2009-02-26 14:11* by David Drake
+  - Last Activity: *2009-03-13 22:04*
+  - Replies: 43
+- [[General Forum/Nintendo Wii With Rockband|Nintendo Wii With Rockband]]
+  - Created: *2009-03-13 21:42* by Mulkazarus
+  - Last Activity: *2009-03-13 21:57*
+  - Replies: 1
+- [[General Forum/Trouble with just get the notebook out|Trouble with "just get the notebook out"]]
+  - Created: *2009-02-17 19:45* by Jacqueline
+  - Last Activity: *2009-03-13 16:33*
+  - Replies: 40
+- [[General Forum/Reality check on discretionary time|Reality check on discretionary time]]
+  - Created: *2009-03-12 19:46* by Jacqueline
+  - Last Activity: *2009-03-13 12:45*
+  - Replies: 12
+- [[General Forum/When can I rephrase items|When can I rephrase items?]]
+  - Created: *2009-03-12 3:22* by mit
+  - Last Activity: *2009-03-13 0:06*
+  - Replies: 2
+- [[General Forum/31 occasions to procrastinate...|31 occasions to procrastinate...]]
+  - Created: *2009-03-12 8:32* by Marc (from Brussels)
+  - Last Activity: *2009-03-12 19:24*
+  - Replies: 3
+- [[General Forum/Re-adding tasks vs. skipping pages to find something you CAN do|Re-adding tasks vs. skipping pages to find something you CAN do]]
+  - Created: *2009-03-10 2:32* by Jacqueline
+  - Last Activity: *2009-03-12 19:02*
+  - Replies: 6
+- [[General Forum/How can I persuade other people to use AF|How can I persuade other people to use AF]]
+  - Created: *2009-03-11 17:06* by David Barnes
+  - Last Activity: *2009-03-12 19:01*
+  - Replies: 7
+- [[General Forum/How many things to do on a page|How many things to do on a page]]
+  - Created: *2009-03-10 21:25* by David C
+  - Last Activity: *2009-03-12 18:59*
+  - Replies: 12
+- [[General Forum/Move forward or double back|Move forward or double back?]]
+  - Created: *2009-03-10 14:18* by Alan
+  - Last Activity: *2009-03-11 5:27*
+  - Replies: 5
+- [[General Forum/What'a about notes in AF|What'a about notes in AF]]
+  - Created: *2009-03-5 15:58* by Jupiter
+  - Last Activity: *2009-03-11 19:48*
+  - Replies: 15
+- [[General Forum/Thinking and doing|Thinking and doing]]
+  - Created: *2009-03-10 19:36* by Mark N
+  - Last Activity: *2009-03-11 12:31*
+  - Replies: 2
+- [[General Forum/Experimenting with AF (2)|Experimenting with AF (2)]]
+  - Created: *2009-03-7 22:25* by Christine B
+  - Last Activity: *2009-03-10 4:46*
+  - Replies: 4
+- [[General Forum/Tip for index cardpost it note users|Tip for index card/post it note users]]
+  - Created: *2009-03-8 16:46* by Jacqueline
+  - Last Activity: *2009-03-10 4:44*
+  - Replies: 1
+- [[General Forum/Adding more closure to AutoFocus Lists|Adding more closure to AutoFocus Lists]]
+  - Created: *2009-03-1 2:58* by AJ
+  - Last Activity: *2009-03-10 4:00*
+  - Replies: 38
+- [[General Forum/Guilt-free with AF|Guilt-free with AF]]
+  - Created: *2009-03-9 21:10* by Otto Fox
+  - Last Activity: *2009-03-10 21:14*
+  - Replies: 3
+- [[General Forum/The perils or value of too many lines|The perils or value of too many lines]]
+  - Created: *2009-03-7 12:31* by DrCris
+  - Last Activity: *2009-03-10 1:35*
+  - Replies: 4
+- [[General Forum/systems within Phrases like clear papers|systems within Phrases like "clear papers"]]
+  - Created: *2009-03-7 16:10* by Bob
+  - Last Activity: *2009-03-10 1:32*
+  - Replies: 5
+- [[General Forum/Question for those who use only one list|Question for those who use only one list]]
+  - Created: *2009-03-6 16:27* by Ludlow
+  - Last Activity: *2009-03-10 1:25*
+  - Replies: 24
+- [[General Forum/Place Markers|Place Markers]]
+  - Created: *2009-03-8 23:29* by Sarah J
+  - Last Activity: *2009-03-10 1:17*
+  - Replies: 2
+- [[General Forum/Pre-thinking versus re-thinking|Pre-thinking versus re-thinking]]
+  - Created: *2009-02-18 21:57* by Jennifer George
+  - Last Activity: *2009-03-10 1:15*
+  - Replies: 8
+- [[General Forum/Phrasing items as questions|Phrasing items as questions]]
+  - Created: *2009-03-8 21:50* by Lillian
+  - Last Activity: *2009-03-10 1:10*
+  - Replies: 4
+- [[General Forum/Electronic method - what to do with accumulated dismissed pages|Electronic method - what to do with accumulated dismissed pages]]
+  - Created: *2009-03-9 9:40* by Laurence
+  - Last Activity: *2009-03-10 1:04*
+  - Replies: 3
+- [[General Forum/Recent mentions of AutoFocus across the Internet|Recent mentions of AutoFocus across the Internet]]
+  - Created: *2009-03-9 20:44* by Seraphim
+  - Last Activity: *2009-03-10 1:02*
+  - Replies: 1
+- [[General Forum/Post-it notes hack to highlight must do today items|Post-it notes hack to highlight "must do today" items]]
+  - Created: *2009-03-9 23:10* by Charles
+  - Last Activity: *2009-03-9 23:10*
+  - Replies: 0
+- [[General Forum/Is 'top down' goal planning unsuitable for AF|Is 'top down' goal planning unsuitable for AF?]]
+  - Created: *2009-03-8 11:13* by Leon
+  - Last Activity: *2009-03-9 22:03*
+  - Replies: 23
+- [[General Forum/Hopping around the list following impulses to do things|Hopping around the list following impulses to do things?]]
+  - Created: *2009-03-3 18:08* by Jacqueline
+  - Last Activity: *2009-03-9 21:39*
+  - Replies: 41
+- [[General Forum/The Biggest Surprise|The Biggest Surprise]]
+  - Created: *2009-03-7 9:06* by AndreasE
+  - Last Activity: *2009-03-8 7:54*
+  - Replies: 9
+- [[General Forum/CEO blog - a favourable review and negative comment|CEO blog - a favourable review and negative comment]]
+  - Created: *2009-03-8 1:08* by Jacqueline
+  - Last Activity: *2009-03-8 21:53*
+  - Replies: 9
+- [[General Forum/Spreadsheet AF list|Spreadsheet AF list]]
+  - Created: *2009-03-6 16:30* by Mike C
+  - Last Activity: *2009-03-8 17:39*
+  - Replies: 3
+- [[General Forum/Tagging notes to a task on paper system|Tagging notes to a task on paper system?]]
+  - Created: *2009-03-6 2:12* by Jacqueline
+  - Last Activity: *2009-03-8 16:21*
+  - Replies: 11
+- [[General Forum/Why doesn't wikipedia.org have an entry for Autofocus|Why doesn't wikipedia.org have an entry for Autofocus?]]
+  - Created: *2009-03-8 1:30* by Jacqueline
+  - Last Activity: *2009-03-8 15:43*
+  - Replies: 2
+- [[General Forum/experience and intuition|experience and intuition]]
+  - Created: *2009-03-7 10:26* by M_N
+  - Last Activity: *2009-03-8 14:45*
+  - Replies: 12
+- [[General Forum/Experimenting with AF (1)|Experimenting with AF (1)]]
+  - Created: *2009-03-7 22:13* by Christine B
+  - Last Activity: *2009-03-8 14:14*
+  - Replies: 5
+- [[General Forum/My new approach with Autofocus|My new approach with Autofocus]]
+  - Created: *2009-02-27 15:18* by David Drake
+  - Last Activity: *2009-03-8 13:30*
+  - Replies: 13
+- [[General Forum/What's best once my book is full|What's best once my book is full?]]
+  - Created: *2009-03-7 9:07* by Johnners
+  - Last Activity: *2009-03-7 14:33*
+  - Replies: 3
+- [[General Forum/Via the excellent Bob Sutton|Via the excellent Bob Sutton]]
+  - Created: *2009-03-6 0:14* by David C
+  - Last Activity: *2009-03-6 3:14*
+  - Replies: 1
+- [[General Forum/GTD got me down, AF makes me happy.|GTD got me down, AF makes me happy.]]
+  - Created: *2009-03-3 18:30* by Johnners
+  - Last Activity: *2009-03-6 21:42*
+  - Replies: 21
+- [[General Forum/Experience with Autofocus so far|Experience with Autofocus so far]]
+  - Created: *2009-02-9 11:26* by Bogdan
+  - Last Activity: *2009-03-6 15:50*
+  - Replies: 4
+- [[General Forum/Getting Through All the Active Pages Each Day|Getting Through All the Active Pages Each Day]]
+  - Created: *2009-03-6 1:03* by Sarah J
+  - Last Activity: *2009-03-6 14:51*
+  - Replies: 2
+- [[General Forum/About those 57 books...|About those 57 books...]]
+  - Created: *2009-01-6 14:49* by ds
+  - Last Activity: *2009-03-6 14:49*
+  - Replies: 7
+- [[General Forum/Remembering that you are waiting for a response to something...|Remembering that you are waiting for a response to something...]]
+  - Created: *2009-03-3 17:16* by Donna Taylor
+  - Last Activity: *2009-03-6 14:40*
+  - Replies: 14
+- [[General Forum/Time Blocking and AF|Time Blocking and AF]]
+  - Created: *2009-03-4 15:54* by Mitch
+  - Last Activity: *2009-03-6 12:35*
+  - Replies: 8
+- [[General Forum/Dealing with overwhelm and deadlines|Dealing with overwhelm and deadlines]]
+  - Created: *2009-03-5 0:04* by Jay
+  - Last Activity: *2009-03-5 9:35*
+  - Replies: 2
+- [[General Forum/Highlight completed & dismissed tasks|Highlight completed & dismissed tasks]]
+  - Created: *2009-01-22 10:17* by SteveH
+  - Last Activity: *2009-03-5 2:55*
+  - Replies: 17
+- [[General Forum/AF, overwhelm and DIT Audits|AF, overwhelm and DIT Audits]]
+  - Created: *2009-03-4 12:34* by Leon
+  - Last Activity: *2009-03-5 22:41*
+  - Replies: 10
+- [[General Forum/Type of notepad used|Type of notepad used]]
+  - Created: *2009-01-5 13:33* by Nick
+  - Last Activity: *2009-03-5 21:06*
+  - Replies: 57
+- [[General Forum/Phone Calls & AF|Phone Calls & AF]]
+  - Created: *2009-03-5 20:01* by Mitch
+  - Last Activity: *2009-03-5 20:53*
+  - Replies: 1
+- [[General Forum/What if a mind's not so easily fooled|What if a mind's not so easily fooled?]]
+  - Created: *2009-03-2 21:13* by Alex W.
+  - Last Activity: *2009-03-5 18:57*
+  - Replies: 21
+- [[General Forum/TIP about omnifocus.|TIP about omnifocus.]]
+  - Created: *2009-03-4 21:12* by Jupiter
+  - Last Activity: *2009-03-5 17:38*
+  - Replies: 3
+- [[General Forum/AUTOCLEAN, AUTOORDER... WHAT ELSE|AUTOCLEAN, AUTOORDER... WHAT ELSE?]]
+  - Created: *2009-03-1 12:48* by AndreasE
+  - Last Activity: *2009-03-4 22:45*
+  - Replies: 14
+- [[General Forum/Do you use both sides of the paper page|Do you use both sides of the paper page?]]
+  - Created: *2009-02-27 16:42* by David Drake
+  - Last Activity: *2009-03-4 20:08*
+  - Replies: 15
+- [[General Forum/Does anyone a daily walk-through|Does anyone a daily walk-through?]]
+  - Created: *2009-03-3 19:03* by AndreasE
+  - Last Activity: *2009-03-4 18:32*
+  - Replies: 4
+- [[General Forum/Notebook Tips and Tricks|Notebook Tips and Tricks]]
+  - Created: *2009-03-4 0:49* by Jacob Graf
+  - Last Activity: *2009-03-4 14:12*
+  - Replies: 4
+- [[General Forum/From Paper to Electronic to . . . .|From Paper to Electronic to . . . . ?]]
+  - Created: *2009-02-26 13:56* by Roger J
+  - Last Activity: *2009-03-3 7:54*
+  - Replies: 27
+- [[General Forum/AF and ZTD (Zen to Done)|AF and ZTD (Zen to Done)?]]
+  - Created: *2009-02-27 22:41* by Alex W.
+  - Last Activity: *2009-03-3 6:36*
+  - Replies: 3
+- [[General Forum/A very difficult start with Autofocus|A very difficult start with Autofocus]]
+  - Created: *2009-03-3 18:05* by Otto Fox
+  - Last Activity: *2009-03-3 22:34*
+  - Replies: 3
+- [[General Forum/Testimony & Help about call and  duplicates items|Testimony & Help about call and  duplicates items]]
+  - Created: *2009-03-2 20:01* by Jupiter
+  - Last Activity: *2009-03-3 22:28*
+  - Replies: 4
+- [[General Forum/Activity loves complicated systems|Activity loves complicated systems]]
+  - Created: *2009-02-26 16:12* by AndreasE
+  - Last Activity: *2009-03-3 15:03*
+  - Replies: 24
+- [[General Forum/Separate Notebooks|Separate Notebooks?]]
+  - Created: *2009-02-2 19:19* by Lefty
+  - Last Activity: *2009-03-3 10:42*
+  - Replies: 11
+- [[General Forum/Your comments on this, Mark|Your comments on this, Mark?]]
+  - Created: *2008-10-17 16:00* by David Drake
+  - Last Activity: *2009-03-2 7:07*
+  - Replies: 27
+- [[General Forum/Woo-Woo Pull-Mode in How to Make Your Dreams Come True|Woo-Woo Pull-Mode in "How to Make Your Dreams Come True"]]
+  - Created: *2009-03-1 17:59* by Jacqueline
+  - Last Activity: *2009-03-2 4:29*
+  - Replies: 3
+- [[General Forum/Goal Oriented Autofocus|Goal Oriented Autofocus]]
+  - Created: *2009-02-28 22:58* by Jacqueline
+  - Last Activity: *2009-03-2 2:45*
+  - Replies: 17
+- [[General Forum/NOW and THEN (playing AF digital)|NOW and THEN (playing AF digital)]]
+  - Created: *2009-02-26 1:04* by Jacques Turbé
+  - Last Activity: *2009-03-2 21:57*
+  - Replies: 1
+- [[General Forum/A few crucial questions before I start using AF|A few crucial questions before I start using AF]]
+  - Created: *2009-02-27 17:09* by Otto Fox
+  - Last Activity: *2009-03-2 18:30*
+  - Replies: 10
+- [[General Forum/An Extension of AF Context Cards|An Extension of AF: Context Cards]]
+  - Created: *2009-02-28 4:14* by Lefty
+  - Last Activity: *2009-03-2 12:58*
+  - Replies: 4
+- [[General Forum/Tendency to work rather on pleasant tasks than on important ones|Tendency to work rather on pleasant tasks than on important ones]]
+  - Created: *2009-02-28 23:58* by AndreasE
+  - Last Activity: *2009-03-2 0:19*
+  - Replies: 14
+- [[General Forum/Noting time sensitive AF entries|Noting time sensitive AF entries]]
+  - Created: *2009-02-23 19:02* by Mary
+  - Last Activity: *2009-03-1 23:48*
+  - Replies: 15
+- [[General Forum/Task turnover|Task turnover]]
+  - Created: *2009-02-25 8:18* by Steve Schapel
+  - Last Activity: *2009-03-1 10:23*
+  - Replies: 19
+- [[General Forum/If you're using TaskPaper...|If you're using TaskPaper...]]
+  - Created: *2009-02-28 1:58* by ds
+  - Last Activity: *2009-02-28 1:58*
+  - Replies: 0
+- [[General Forum/Discussion forum is now 2 screen scrolls lower|Discussion forum is now 2 screen scrolls lower?]]
+  - Created: *2009-02-24 13:56* by Carol Davis-Wilkie
+  - Last Activity: *2009-02-28 14:56*
+  - Replies: 28
+- [[General Forum/Tasks that can only get done elsewhere|Tasks that can only get done elsewhere?]]
+  - Created: *2009-02-25 17:54* by Roland Mohr
+  - Last Activity: *2009-02-28 10:23*
+  - Replies: 21
+- [[General Forum/How many still are sticking with DIT|How many still are sticking with DIT?]]
+  - Created: *2009-02-26 20:36* by David Drake
+  - Last Activity: *2009-02-28 0:59*
+  - Replies: 14
+- [[General Forum/Where to start each day|Where to start each day]]
+  - Created: *2009-02-27 12:00* by Lesley
+  - Last Activity: *2009-02-28 0:40*
+  - Replies: 5
+- [[General Forum/Advice on AF and Projects|Advice on AF and Projects]]
+  - Created: *2009-02-25 17:39* by Emma
+  - Last Activity: *2009-02-27 23:34*
+  - Replies: 4
+- [[General Forum/Reduced number of active pages|Reduced number of active pages]]
+  - Created: *2009-02-27 19:45* by moises
+  - Last Activity: *2009-02-27 22:24*
+  - Replies: 3
+- [[General Forum/Other thoughts on marking tasks|Other thoughts on marking tasks]]
+  - Created: *2009-02-25 17:14* by Jonathan H
+  - Last Activity: *2009-02-27 20:52*
+  - Replies: 9
+- [[General Forum/Reading for AFers|Reading for AFers]]
+  - Created: *2009-02-27 1:22* by ds
+  - Last Activity: *2009-02-27 1:31*
+  - Replies: 1
+- [[General Forum/How I use ListPron on Palm to implement Autofocus|How I use ListPron on Palm to implement Autofocus]]
+  - Created: *2009-02-26 23:30* by Charles
+  - Last Activity: *2009-02-27 1:10*
+  - Replies: 2
+- [[General Forum/Rewrite tasks on last page|Rewrite tasks on last page]]
+  - Created: *2009-02-26 8:05* by descantes
+  - Last Activity: *2009-02-27 19:53*
+  - Replies: 6
+- [[General Forum/GED & AF|GED & AF]]
+  - Created: *2009-02-26 15:04* by Balfour
+  - Last Activity: *2009-02-27 17:34*
+  - Replies: 3
+- [[General Forum/Top corner tip..|Top corner tip..]]
+  - Created: *2009-02-25 16:00* by chris
+  - Last Activity: *2009-02-27 17:09*
+  - Replies: 4
+- [[General Forum/BILLS|BILLS]]
+  - Created: *2009-02-23 14:11* by Steve
+  - Last Activity: *2009-02-27 16:30*
+  - Replies: 16
+- [[General Forum/AF Web Application|AF Web Application]]
+  - Created: *2009-02-17 19:03* by Andreas
+  - Last Activity: *2009-02-27 13:11*
+  - Replies: 91
+- [[General Forum/A gmail gadget version of AutoFocus|A gmail gadget version of AutoFocus?]]
+  - Created: *2009-02-26 14:28* by Mike C
+  - Last Activity: *2009-02-27 11:58*
+  - Replies: 5
+- [[General Forum/Show and tell|Show and tell]]
+  - Created: *2009-02-27 10:50* by Will
+  - Last Activity: *2009-02-27 10:50*
+  - Replies: 0
+- [[General Forum/Lesser of two awfuls|Lesser of two awfuls?]]
+  - Created: *2009-02-19 20:07* by ds
+  - Last Activity: *2009-02-26 9:50*
+  - Replies: 5
+- [[General Forum/Good tasks to add to your AF list|Good tasks to add to your AF list]]
+  - Created: *2009-02-23 13:20* by Jonathan in London
+  - Last Activity: *2009-02-26 9:04*
+  - Replies: 22
+- [[General Forum/Anybody using MyLifeOrganized for AF|Anybody using MyLifeOrganized for AF?]]
+  - Created: *2009-02-14 6:31* by Tigerigis
+  - Last Activity: *2009-02-26 2:13*
+  - Replies: 12
+- [[General Forum/I don't understand dismiss|I don't understand "dismiss"]]
+  - Created: *2009-02-23 18:04* by Zack
+  - Last Activity: *2009-02-26 11:33*
+  - Replies: 5
+- [[General Forum/AF and DIT Implementing the Will-Do-List into AF|AF and DIT: Implementing the Will-Do-List into AF]]
+  - Created: *2009-02-25 20:29* by Richard Norden
+  - Last Activity: *2009-02-26 10:02*
+  - Replies: 1
+- [[General Forum/AF on a Palm and a PC|AF on a Palm and a PC]]
+  - Created: *2009-02-23 21:06* by Alex W.
+  - Last Activity: *2009-02-25 23:44*
+  - Replies: 18
+- [[General Forum/Getting to next page|Getting to next page]]
+  - Created: *2009-02-19 23:30* by Sqril
+  - Last Activity: *2009-02-25 22:30*
+  - Replies: 39
+- [[General Forum/Long Term Aims|Long Term Aims]]
+  - Created: *2009-02-25 16:49* by David C
+  - Last Activity: *2009-02-25 20:30*
+  - Replies: 6
+- [[General Forum/AF and Time-bounded Tasks|AF and Time-bounded Tasks?]]
+  - Created: *2009-02-23 6:09* by Lefty
+  - Last Activity: *2009-02-25 17:19*
+  - Replies: 21
+- [[General Forum/Context|Context]]
+  - Created: *2009-02-23 18:08* by Zack
+  - Last Activity: *2009-02-25 17:01*
+  - Replies: 13
+- [[General Forum/Autofocus - Palm Desktop|Autofocus - Palm Desktop]]
+  - Created: *2009-01-5 15:32* by Mark From Florida
+  - Last Activity: *2009-02-25 0:18*
+  - Replies: 13
+- [[General Forum/Complete page|Complete page?]]
+  - Created: *2009-02-23 18:11* by Zack
+  - Last Activity: *2009-02-23 18:34*
+  - Replies: 1
+- [[General Forum/Someday|Someday]]
+  - Created: *2009-02-23 5:40* by DKD
+  - Last Activity: *2009-02-23 16:25*
+  - Replies: 3
+- [[General Forum/A plea - keep AF free of GTD|A plea - keep AF free of GTD]]
+  - Created: *2009-02-17 3:43* by Tommy
+  - Last Activity: *2009-02-23 16:10*
+  - Replies: 27
+- [[General Forum/My thoughts on Autofocus|My thoughts on Autofocus]]
+  - Created: *2009-02-21 23:25* by Dean
+  - Last Activity: *2009-02-23 10:51*
+  - Replies: 7
+- [[General Forum/Autofocus and Email|Autofocus and Email]]
+  - Created: *2009-01-11 0:27* by Mark in Texas
+  - Last Activity: *2009-02-22 21:00*
+  - Replies: 12
+- [[General Forum/Autofocusing weight loss|Autofocusing weight loss?]]
+  - Created: *2009-02-21 15:15* by Jacqueline
+  - Last Activity: *2009-02-22 18:37*
+  - Replies: 9
+- [[General Forum/Adding top-down approach to Autofocus|Adding top-down approach to Autofocus?]]
+  - Created: *2009-02-20 14:29* by Jacqueline
+  - Last Activity: *2009-02-22 14:55*
+  - Replies: 5
+- [[General Forum/Flowchart|Flowchart]]
+  - Created: *2009-02-17 21:23* by Tommy
+  - Last Activity: *2009-02-22 14:24*
+  - Replies: 4
+- [[General Forum/Proof this works!|Proof this works!]]
+  - Created: *2009-02-20 19:14* by Mary
+  - Last Activity: *2009-02-21 23:28*
+  - Replies: 2
+- [[General Forum/ResistanceFriction starting on the first page in the morning|Resistance/Friction starting on the first page in the morning]]
+  - Created: *2009-02-19 15:28* by Steven
+  - Last Activity: *2009-02-21 17:49*
+  - Replies: 11
+- [[General Forum/AF and meaningful contexts|AF and meaningful contexts]]
+  - Created: *2009-02-20 22:20* by David Drake
+  - Last Activity: *2009-02-21 12:09*
+  - Replies: 5
+- [[General Forum/How to handle Cost Items|How to handle Cost Items?]]
+  - Created: *2009-02-14 14:37* by Stephen
+  - Last Activity: *2009-02-20 19:09*
+  - Replies: 8
+- [[General Forum/Getting to a workable system (and the pros and cons of Autofocus)|Getting to a workable system (and the pros and cons of Autofocus)]]
+  - Created: *2009-01-18 23:34* by David M
+  - Last Activity: *2009-02-20 0:00*
+  - Replies: 67
+- [[General Forum/My challenges with the AF system...|My challenges with the AF system...]]
+  - Created: *2009-02-15 5:52* by DebbieR
+  - Last Activity: *2009-02-19 23:45*
+  - Replies: 8
+- [[General Forum/Implementing Autofocus in Backpack|Implementing Autofocus in Backpack]]
+  - Created: *2009-02-13 19:54* by Bill Adams
+  - Last Activity: *2009-02-19 23:06*
+  - Replies: 12
+- [[General Forum/Wikipedia Time Management Entry|Wikipedia "Time Management" Entry]]
+  - Created: *2009-02-19 12:29* by Mark Forster
+  - Last Activity: *2009-02-19 19:55*
+  - Replies: 3
+- [[General Forum/Emotional Upset|Emotional Upset]]
+  - Created: *2009-01-20 1:57* by Trish
+  - Last Activity: *2009-02-19 16:48*
+  - Replies: 13
+- [[General Forum/Resistance is futile|Resistance is futile]]
+  - Created: *2009-02-14 21:21* by David C
+  - Last Activity: *2009-02-19 16:44*
+  - Replies: 8
+- [[General Forum/Lessons learned - love the system!|Lessons learned - love the system!]]
+  - Created: *2009-02-17 18:26* by Jennifer George
+  - Last Activity: *2009-02-19 16:39*
+  - Replies: 1
+- [[General Forum/Continuing a task tomorrow|Continuing a task tomorrow]]
+  - Created: *2009-02-19 0:46* by Tommy
+  - Last Activity: *2009-02-19 16:30*
+  - Replies: 5
+- [[General Forum/My problems with the system|My problems with the system]]
+  - Created: *2009-01-16 12:02* by Karin
+  - Last Activity: *2009-02-19 11:24*
+  - Replies: 25
+- [[General Forum/A few questions|A few questions]]
+  - Created: *2009-02-18 0:47* by Walter
+  - Last Activity: *2009-02-18 22:46*
+  - Replies: 7
+- [[General Forum/One big, fat project.|One big, fat project.]]
+  - Created: *2009-01-25 19:22* by Stark
+  - Last Activity: *2009-02-18 22:15*
+  - Replies: 25
+- [[General Forum/Comfort Zones|Comfort Zones]]
+  - Created: *2009-02-11 9:07* by Matt Gregory
+  - Last Activity: *2009-02-18 21:54*
+  - Replies: 20
+- [[General Forum/Happiness is - just one active page|Happiness is - just one active page]]
+  - Created: *2009-02-18 7:26* by Jim (Melbourne)
+  - Last Activity: *2009-02-18 21:33*
+  - Replies: 8
+- [[General Forum/Working on tasks when away from Notebook|Working on tasks when away from Notebook]]
+  - Created: *2009-02-18 15:19* by John from Chicago
+  - Last Activity: *2009-02-18 19:02*
+  - Replies: 3
+- [[General Forum/Yahoo Group|Yahoo Group]]
+  - Created: *2009-02-13 14:50* by Mel
+  - Last Activity: *2009-02-17 8:47*
+  - Replies: 8
+- [[General Forum/TIP No Active Pages Before This One CLIP or FOLD|TIP: "No Active Pages Before This One" CLIP or FOLD]]
+  - Created: *2009-02-17 7:29* by Ron
+  - Last Activity: *2009-02-17 7:29*
+  - Replies: 0
+- [[General Forum/Moving over to a new legal pad|Moving over to a new legal pad]]
+  - Created: *2009-02-17 10:31* by Steve
+  - Last Activity: *2009-02-17 10:54*
+  - Replies: 2
+- [[General Forum/Not clear on one point|Not clear on one point]]
+  - Created: *2009-01-13 6:50* by Rick
+  - Last Activity: *2009-02-17 0:08*
+  - Replies: 15
+- [[General Forum/Autofocused exercise|Autofocused exercise?]]
+  - Created: *2009-02-16 21:24* by Jacqueline
+  - Last Activity: *2009-02-17 0:01*
+  - Replies: 3
+- [[General Forum/Inconsistency in AF|Inconsistency in AF?]]
+  - Created: *2009-02-16 1:56* by Tommy
+  - Last Activity: *2009-02-16 8:50*
+  - Replies: 6
+- [[General Forum/What to do with Dismissed Items|What to do with Dismissed Items]]
+  - Created: *2009-02-16 18:01* by Victor
+  - Last Activity: *2009-02-16 21:23*
+  - Replies: 2
+- [[General Forum/Sorry but...DUH.|Sorry but...DUH.]]
+  - Created: *2009-02-12 1:00* by Sid Vacuous
+  - Last Activity: *2009-02-16 0:03*
+  - Replies: 25
+- [[General Forum/A procedural question|A procedural question]]
+  - Created: *2009-02-13 18:14* by Steve
+  - Last Activity: *2009-02-15 7:10*
+  - Replies: 6
+- [[General Forum/With Autofocus, whither DIT|With Autofocus, whither DIT?]]
+  - Created: *2009-02-12 0:52* by Benjamin Hague
+  - Last Activity: *2009-02-15 21:38*
+  - Replies: 19
+- [[General Forum/Implementation tips for paper and digital|Implementation tips for paper and digital]]
+  - Created: *2009-01-16 7:13* by Jacques Turbé
+  - Last Activity: *2009-02-15 1:14*
+  - Replies: 25
+- [[General Forum/total productivity system newbie stressed out|total productivity system newbie stressed out]]
+  - Created: *2009-02-13 23:28* by Jason
+  - Last Activity: *2009-02-14 9:50*
+  - Replies: 2
+- [[General Forum/Autofocus on Lifehacker|Autofocus on Lifehacker]]
+  - Created: *2009-02-11 20:51* by Brian
+  - Last Activity: *2009-02-14 4:04*
+  - Replies: 12
+- [[General Forum/Autofocus without the List|Autofocus without the List?]]
+  - Created: *2009-02-12 10:58* by Mark Forster
+  - Last Activity: *2009-02-14 19:22*
+  - Replies: 25
+- [[General Forum/Thanks for German version of Autofocus|Thanks for German version of Autofocus]]
+  - Created: *2009-02-13 9:22* by Rainer
+  - Last Activity: *2009-02-13 9:22*
+  - Replies: 0
+- [[General Forum/Vertical line prompts action!|Vertical line prompts action!]]
+  - Created: *2009-02-8 15:13* by Sarah W
+  - Last Activity: *2009-02-13 3:23*
+  - Replies: 16
+- [[General Forum/Subforums|Subforums?]]
+  - Created: *2009-02-13 23:19* by Alex W.
+  - Last Activity: *2009-02-13 23:19*
+  - Replies: 0
+- [[General Forum/AF in the Public Domain - a mistake|AF in the Public Domain - a mistake?]]
+  - Created: *2009-02-9 21:26* by Neil Cumming
+  - Last Activity: *2009-02-13 19:21*
+  - Replies: 18
+- [[General Forum/Autofocus Tweet Challenge|Autofocus Tweet Challenge]]
+  - Created: *2009-02-10 15:00* by Mark Forster
+  - Last Activity: *2009-02-13 11:04*
+  - Replies: 17
+- [[General Forum/A True AF  DIT Hybrid That Works!|A True AF / DIT Hybrid That Works!]]
+  - Created: *2009-02-3 16:08* by Mel
+  - Last Activity: *2009-02-12 8:34*
+  - Replies: 29
+- [[General Forum/Procrastination -- slightly off-topic|Procrastination -- slightly off-topic]]
+  - Created: *2009-02-12 15:23* by Steve
+  - Last Activity: *2009-02-12 22:06*
+  - Replies: 12
+- [[General Forum/Unclear about active first page|Unclear about "active first page"]]
+  - Created: *2009-02-12 15:46* by kevin
+  - Last Activity: *2009-02-12 15:53*
+  - Replies: 1
+- [[General Forum/Getting in a muddle with AF|Getting in a muddle with AF?]]
+  - Created: *2009-02-12 11:57* by Christine B
+  - Last Activity: *2009-02-12 14:46*
+  - Replies: 2
+- [[General Forum/AF Video - A Must|AF Video - A Must]]
+  - Created: *2009-02-12 5:00* by Avrum
+  - Last Activity: *2009-02-12 14:31*
+  - Replies: 3
+- [[General Forum/A quicker way to clear tasks (in jest)|A quicker way to clear tasks (in jest)]]
+  - Created: *2009-02-11 4:56* by Mel
+  - Last Activity: *2009-02-11 4:56*
+  - Replies: 0
+- [[General Forum/My Jumping Out Journey|My "Jumping Out" Journey]]
+  - Created: *2009-02-10 17:55* by Deej
+  - Last Activity: *2009-02-11 21:38*
+  - Replies: 6
+- [[General Forum/How about rephrasing dismissal|How about rephrasing "dismissal"]]
+  - Created: *2009-02-6 20:11* by Jay
+  - Last Activity: *2009-02-11 14:12*
+  - Replies: 17
+- [[General Forum/Single vs. Dual Notebook|Single vs. Dual Notebook]]
+  - Created: *2009-01-24 20:33* by Mark L
+  - Last Activity: *2009-02-11 13:11*
+  - Replies: 16
+- [[General Forum/Pages samples|Pages samples]]
+  - Created: *2009-02-5 10:41* by Pascal D.
+  - Last Activity: *2009-02-10 17:47*
+  - Replies: 16
+- [[General Forum/AutoFocus and ListPro|AutoFocus and ListPro]]
+  - Created: *2009-01-31 11:20* by Roger J
+  - Last Activity: *2009-02-10 17:42*
+  - Replies: 4
+- [[General Forum/Autofocus System now released publicly|Autofocus System now released publicly]]
+  - Created: *2009-02-9 11:57* by Mark Forster
+  - Last Activity: *2009-02-10 15:25*
+  - Replies: 6
+- [[General Forum/AF works great with difficult tasks!|AF works great with difficult tasks!]]
+  - Created: *2009-01-29 11:13* by JD
+  - Last Activity: *2009-02-10 12:46*
+  - Replies: 12
+- [[General Forum/Restricting the number of items actioned per page|Restricting the number of items actioned per page?]]
+  - Created: *2009-02-4 13:25* by Mark Forster
+  - Last Activity: *2009-02-10 0:01*
+  - Replies: 17
+- [[General Forum/vaguely relative to AF, question about divergent thinking & advising others|vaguely relative to AF, question about divergent thinking & advising others]]
+  - Created: *2009-02-8 20:56* by Peter
+  - Last Activity: *2009-02-9 18:17*
+  - Replies: 9
+- [[General Forum/Dealing with Deadlines|Dealing with Deadlines]]
+  - Created: *2009-02-5 13:04* by Christine B
+  - Last Activity: *2009-02-8 8:34*
+  - Replies: 17
+- [[General Forum/How long to get used to the AF Approach|How long to get used to the AF Approach??]]
+  - Created: *2009-02-8 19:41* by Leon
+  - Last Activity: *2009-02-8 23:17*
+  - Replies: 3
+- [[General Forum/AF for tasks that can't be done little & often|AF for tasks that can't be done little & often]]
+  - Created: *2009-02-7 16:07* by Mel
+  - Last Activity: *2009-02-8 21:52*
+  - Replies: 11
+- [[General Forum/Rebels at heart|Rebels at heart?]]
+  - Created: *2009-02-7 0:04* by Seraphim
+  - Last Activity: *2009-02-8 21:09*
+  - Replies: 10
+- [[General Forum/Coming home|Coming home]]
+  - Created: *2009-02-8 9:08* by Steve Schapel
+  - Last Activity: *2009-02-8 13:40*
+  - Replies: 1
+- [[General Forum/I suck.|I suck.]]
+  - Created: *2009-01-26 21:02* by Smarky
+  - Last Activity: *2009-02-7 1:59*
+  - Replies: 8
+- [[General Forum/Project Planning and Tracking - practical approaches|Project Planning and Tracking - practical approaches]]
+  - Created: *2009-02-2 18:16* by Joshua
+  - Last Activity: *2009-02-7 10:13*
+  - Replies: 14
+- [[General Forum/Can anyone help me reorganize|Can anyone help me reorganize?]]
+  - Created: *2009-02-2 17:03* by Jason
+  - Last Activity: *2009-02-6 22:33*
+  - Replies: 3
+- [[General Forum/Feelings Emotions and Gut Instinct|Feelings Emotions and Gut Instinct]]
+  - Created: *2009-02-2 18:28* by Christine B
+  - Last Activity: *2009-02-6 22:21*
+  - Replies: 10
+- [[General Forum/Standing Out Dismissing|Standing Out/ Dismissing]]
+  - Created: *2009-02-4 22:25* by Joe Jones
+  - Last Activity: *2009-02-5 22:54*
+  - Replies: 11
+- [[General Forum/Occupation Survey|Occupation Survey]]
+  - Created: *2009-01-19 19:40* by Stark
+  - Last Activity: *2009-02-5 22:20*
+  - Replies: 56
+- [[General Forum/dismissing eliminating items|dismissing/ eliminating items]]
+  - Created: *2009-01-28 21:55* by Carole
+  - Last Activity: *2009-02-5 13:37*
+  - Replies: 15
+- [[General Forum/AutoFocus - very basic definition of purpose|AutoFocus - very basic definition of purpose]]
+  - Created: *2009-02-3 18:58* by Joshua
+  - Last Activity: *2009-02-5 12:31*
+  - Replies: 4
+- [[General Forum/Can't choose between Autofocus and DIT!|Can't choose between Autofocus and DIT!]]
+  - Created: *2009-01-31 15:15* by Linda
+  - Last Activity: *2009-02-4 7:43*
+  - Replies: 17
+- [[General Forum/Creative alternatives|Creative alternatives]]
+  - Created: *2009-02-4 12:24* by David C
+  - Last Activity: *2009-02-4 23:27*
+  - Replies: 10
+- [[General Forum/Fun Things On the List|Fun Things On the List]]
+  - Created: *2009-02-1 10:22* by Jim (Melbourne)
+  - Last Activity: *2009-02-4 17:44*
+  - Replies: 10
+- [[General Forum/Autofocus - update|Autofocus - update]]
+  - Created: *2009-01-31 12:43* by Steve Wynn
+  - Last Activity: *2009-02-3 16:12*
+  - Replies: 34
+- [[General Forum/To tweak or not to tweak...|To tweak or not to tweak...]]
+  - Created: *2009-02-1 17:28* by Marc (from Brussels)
+  - Last Activity: *2009-02-3 16:00*
+  - Replies: 4
+- [[General Forum/Results of first AutoFocus Live Seminar|Results of first AutoFocus Live Seminar]]
+  - Created: *2009-02-3 0:31* by Brian
+  - Last Activity: *2009-02-3 12:57*
+  - Replies: 1
+- [[General Forum/Cloudy diversionary|Cloudy diversionary]]
+  - Created: *2009-01-31 23:27* by David C
+  - Last Activity: *2009-02-2 0:38*
+  - Replies: 3
+- [[General Forum/Doing AF Digitally Without Doubts|Doing AF Digitally Without Doubts]]
+  - Created: *2009-01-28 4:38* by Mel
+  - Last Activity: *2009-02-1 21:46*
+  - Replies: 18
+- [[General Forum/updated af|updated af?]]
+  - Created: *2009-01-31 7:20* by Alessandro M.
+  - Last Activity: *2009-01-31 8:35*
+  - Replies: 2
+- [[General Forum/Chris on AF vs. GTD revisited|Chris on AF vs. GTD revisited]]
+  - Created: *2009-01-28 1:24* by Chris
+  - Last Activity: *2009-01-31 6:31*
+  - Replies: 14
+- [[General Forum/When to dismiss items|When to dismiss items?]]
+  - Created: *2009-01-23 15:37* by Amanda
+  - Last Activity: *2009-01-31 4:57*
+  - Replies: 17
+- [[General Forum/Autofocus work v home|Autofocus work v home]]
+  - Created: *2009-01-31 13:28* by faye
+  - Last Activity: *2009-01-31 19:00*
+  - Replies: 7
+- [[General Forum/End of the week -)|End of the week :-)]]
+  - Created: *2009-01-9 19:03* by Lucy
+  - Last Activity: *2009-01-31 15:24*
+  - Replies: 11
+- [[General Forum/DIT - Deadline Driven Projects|DIT - Deadline Driven Projects]]
+  - Created: *2009-01-30 2:25* by Philip S.
+  - Last Activity: *2009-01-31 14:26*
+  - Replies: 2
+- [[General Forum/Is Autofocus still open|Is Autofocus still open?]]
+  - Created: *2009-01-24 17:06* by Neil Cumming
+  - Last Activity: *2009-01-31 13:32*
+  - Replies: 8
+- [[General Forum/Recording tasksprogress|Recording tasks/progress]]
+  - Created: *2009-01-29 8:51* by Linda
+  - Last Activity: *2009-01-30 8:45*
+  - Replies: 6
+- [[General Forum/A Software Question for Mike (non AF!)|A Software Question for Mike (non AF!)]]
+  - Created: *2009-01-29 8:55* by Christine B
+  - Last Activity: *2009-01-30 21:13*
+  - Replies: 22
+- [[General Forum/The power of little and often|The power of little and often]]
+  - Created: *2009-01-25 20:51* by Dave
+  - Last Activity: *2009-01-30 11:01*
+  - Replies: 1
+- [[General Forum/Coming back to Autofocus!|Coming back to Autofocus!]]
+  - Created: *2009-01-27 4:31* by David Drake
+  - Last Activity: *2009-01-29 4:20*
+  - Replies: 7
+- [[General Forum/Dismissing items (again)!|Dismissing items (again)!]]
+  - Created: *2009-01-27 23:14* by Greenchutney
+  - Last Activity: *2009-01-29 18:25*
+  - Replies: 9
+- [[General Forum/MBTI Survey Update|MBTI Survey Update]]
+  - Created: *2009-01-27 13:19* by Christine B
+  - Last Activity: *2009-01-29 0:11*
+  - Replies: 4
+- [[General Forum/AF and changing habits|AF and changing habits]]
+  - Created: *2009-01-22 17:11* by Silvia
+  - Last Activity: *2009-01-28 23:54*
+  - Replies: 9
+- [[General Forum/AF Backed by Research|AF Backed by Research?]]
+  - Created: *2009-01-27 19:46* by Jim (Atlanta)
+  - Last Activity: *2009-01-28 21:50*
+  - Replies: 8
+- [[General Forum/AF vs. GTD revisited|AF vs. GTD revisited]]
+  - Created: *2009-01-20 8:16* by Chris
+  - Last Activity: *2009-01-28 18:59*
+  - Replies: 59
+- [[General Forum/Up to 22 pages with none dismissed|Up to 22 pages with none dismissed]]
+  - Created: *2009-01-24 0:05* by Mel
+  - Last Activity: *2009-01-28 14:06*
+  - Replies: 11
+- [[General Forum/Electronic Method of AutoFocus|Electronic Method of AutoFocus]]
+  - Created: *2009-01-28 0:08* by Robin Dallred
+  - Last Activity: *2009-01-28 0:08*
+  - Replies: 0
+- [[General Forum/FAQ's|FAQ's]]
+  - Created: *2009-01-13 19:23* by Christine B
+  - Last Activity: *2009-01-28 0:00*
+  - Replies: 18
+- [[General Forum/Why AF is better|Why AF is better]]
+  - Created: *2009-01-27 0:49* by kiwiserg
+  - Last Activity: *2009-01-27 9:58*
+  - Replies: 3
+- [[General Forum/So, it's 800...|So, it's 8:00...]]
+  - Created: *2009-01-24 0:06* by ds
+  - Last Activity: *2009-01-27 3:57*
+  - Replies: 12
+- [[General Forum/Leaving Autofocus -- does not work for me|Leaving Autofocus -- does not work for me]]
+  - Created: *2009-01-24 19:42* by David Drake
+  - Last Activity: *2009-01-27 22:17*
+  - Replies: 37
+- [[General Forum/Autofocus 2.0 - compiled improvements here|Autofocus 2.0 - compiled improvements here]]
+  - Created: *2009-01-26 17:58* by Vp
+  - Last Activity: *2009-01-27 22:05*
+  - Replies: 19
+- [[General Forum/Unlisted tasks|Unlisted tasks]]
+  - Created: *2009-01-26 14:24* by Steve
+  - Last Activity: *2009-01-27 19:29*
+  - Replies: 8
+- [[General Forum/AutoFocus stress test|AutoFocus stress test]]
+  - Created: *2009-01-27 17:54* by Kenny D.
+  - Last Activity: *2009-01-27 18:54*
+  - Replies: 3
+- [[General Forum/Unorthodox usage of AF+DIT|Unorthodox usage of AF+DIT?]]
+  - Created: *2009-01-27 9:05* by Pascal D.
+  - Last Activity: *2009-01-27 12:49*
+  - Replies: 4
+- [[General Forum/What do you do when....|What do you do when....]]
+  - Created: *2009-01-27 11:04* by Caroline
+  - Last Activity: *2009-01-27 11:18*
+  - Replies: 2
+- [[General Forum/Maintaining Motivation and Cleaning up|Maintaining Motivation and "Cleaning up"]]
+  - Created: *2009-01-22 23:03* by Gordon
+  - Last Activity: *2009-01-26 5:34*
+  - Replies: 7
+- [[General Forum/Not reached the end of my list once this week|Not reached the end of my list once this week]]
+  - Created: *2009-01-25 2:19* by TaraghB
+  - Last Activity: *2009-01-26 2:20*
+  - Replies: 5
+- [[General Forum/An idea about email Autofocus within Autofocus|An idea about email: Autofocus within Autofocus]]
+  - Created: *2009-01-26 4:18* by Martin
+  - Last Activity: *2009-01-26 23:22*
+  - Replies: 8
+- [[General Forum/The book Do it Tomorrow|The book "Do it Tomorrow"]]
+  - Created: *2009-01-24 5:45* by Steve
+  - Last Activity: *2009-01-26 15:14*
+  - Replies: 4
+- [[General Forum/AF Feedback It's DIT for me!|AF Feedback: It's DIT for me!]]
+  - Created: *2009-01-26 14:35* by Leon
+  - Last Activity: *2009-01-26 14:35*
+  - Replies: 0
+- [[General Forum/Desire For Certainty|Desire For Certainty]]
+  - Created: *2009-01-20 15:00* by Margaret
+  - Last Activity: *2009-01-26 10:53*
+  - Replies: 6
+- [[General Forum/Still confused about regular activities|Still confused about regular activities]]
+  - Created: *2009-01-23 20:30* by Caryn
+  - Last Activity: *2009-01-25 4:22*
+  - Replies: 4
+- [[General Forum/Auto Focus time usage survey!|Auto Focus time usage survey!]]
+  - Created: *2009-01-23 4:11* by Peter
+  - Last Activity: *2009-01-25 22:22*
+  - Replies: 12
+- [[General Forum/Autofocus - failed - thoughts.|Autofocus - failed - thoughts.]]
+  - Created: *2009-01-23 14:01* by Steve Wynn
+  - Last Activity: *2009-01-25 22:04*
+  - Replies: 19
+- [[General Forum/Deadlines|Deadlines]]
+  - Created: *2009-01-24 12:06* by David C
+  - Last Activity: *2009-01-25 21:46*
+  - Replies: 1
+- [[General Forum/Observations re Same Day or Urgent Items and Backlogs|Observations re Same Day or Urgent Items and Backlogs]]
+  - Created: *2009-01-22 14:03* by Christine B
+  - Last Activity: *2009-01-25 21:33*
+  - Replies: 7
+- [[General Forum/Should 'dismiss' be called something more upbeat|Should 'dismiss' be called something more upbeat?]]
+  - Created: *2009-01-23 12:12* by little b
+  - Last Activity: *2009-01-25 21:21*
+  - Replies: 8
+- [[General Forum/AF Update|AF Update]]
+  - Created: *2009-01-23 0:44* by Gerry
+  - Last Activity: *2009-01-25 21:11*
+  - Replies: 7
+- [[General Forum/More on Urgent Items ....|More on Urgent Items ....]]
+  - Created: *2009-01-23 0:11* by Christine B
+  - Last Activity: *2009-01-25 21:04*
+  - Replies: 5
+- [[General Forum/@ Steve - Autofocused failed|@ Steve - Autofocused failed]]
+  - Created: *2009-01-24 19:18* by Greenchutney
+  - Last Activity: *2009-01-25 20:54*
+  - Replies: 1
+- [[General Forum/Lack of daily structure (again)|Lack of daily structure (again)]]
+  - Created: *2009-01-20 19:31* by Rainer
+  - Last Activity: *2009-01-25 1:41*
+  - Replies: 6
+- [[General Forum/Taking Notes Into AF - Highly Satisfied with AF|Taking Notes Into AF - Highly Satisfied with AF]]
+  - Created: *2009-01-25 17:53* by hat3
+  - Last Activity: *2009-01-25 17:53*
+  - Replies: 0
+- [[General Forum/Productivity increased|Productivity increased]]
+  - Created: *2009-01-25 17:01* by Gareth
+  - Last Activity: *2009-01-25 17:01*
+  - Replies: 0
+- [[General Forum/Still going slow -- maybe this is why|Still going slow -- maybe this is why]]
+  - Created: *2009-01-19 5:46* by Seraphim
+  - Last Activity: *2009-01-24 23:20*
+  - Replies: 20
+- [[General Forum/Starting again..|Starting again..]]
+  - Created: *2009-01-24 12:48* by Steve Wynn
+  - Last Activity: *2009-01-24 17:11*
+  - Replies: 2
+- [[General Forum/Time tracking and AF how to integrate|Time tracking and AF: how to integrate?]]
+  - Created: *2009-01-21 2:08* by ChrisK
+  - Last Activity: *2009-01-23 4:29*
+  - Replies: 10
+- [[General Forum/Why Autofocus works for me, but might not for everybody|Why Autofocus works for me, but might not for everybody]]
+  - Created: *2009-01-23 16:08* by David Barnes
+  - Last Activity: *2009-01-23 19:28*
+  - Replies: 2
+- [[General Forum/Amendments so far|Amendments so far]]
+  - Created: *2009-01-15 13:05* by Mark Forster
+  - Last Activity: *2009-01-23 0:53*
+  - Replies: 55
+- [[General Forum/Processing Emails and other inboxes|Processing Emails and other inboxes]]
+  - Created: *2009-01-22 17:50* by Christian Gärtner
+  - Last Activity: *2009-01-23 0:18*
+  - Replies: 4
+- [[General Forum/Travelling book reports home two years on! (Non-AF post )|Travelling book reports home two years on! (Non-AF post :)]]
+  - Created: *2009-01-21 18:22* by Sarah W
+  - Last Activity: *2009-01-22 9:00*
+  - Replies: 2
+- [[General Forum/Waiting For's|Waiting For's]]
+  - Created: *2009-01-22 22:57* by Gordon
+  - Last Activity: *2009-01-22 23:03*
+  - Replies: 1
+- [[General Forum/Struggling somewhat with multiple, deadline-driven projects in AF|Struggling somewhat with multiple, deadline-driven projects in AF]]
+  - Created: *2009-01-22 19:00* by David Drake
+  - Last Activity: *2009-01-22 23:02*
+  - Replies: 10
+- [[General Forum/Automatic tasks, and why hardened procrastinators should add them to their AF list!|Automatic tasks, and why hardened procrastinators should add them to their AF list!]]
+  - Created: *2009-01-22 8:53* by little b
+  - Last Activity: *2009-01-22 21:00*
+  - Replies: 4
+- [[General Forum/I need a clarificationexample on point 7|I need a clarification/example on point 7]]
+  - Created: *2009-01-22 10:13* by Bogdan
+  - Last Activity: *2009-01-22 13:15*
+  - Replies: 3
+- [[General Forum/Electronic improvements over paper-based approach|Electronic improvements over paper-based approach]]
+  - Created: *2009-01-6 9:27* by Frank
+  - Last Activity: *2009-01-21 4:28*
+  - Replies: 22
+- [[General Forum/Speed in learning AF, and ease of maintenance|Speed in learning AF, and ease of maintenance]]
+  - Created: *2009-01-21 4:30* by Seraphim
+  - Last Activity: *2009-01-21 21:02*
+  - Replies: 4
+- [[General Forum/What do you do with waiting on items|What do you do with "waiting on" items?]]
+  - Created: *2009-01-20 22:14* by Hilary
+  - Last Activity: *2009-01-21 20:35*
+  - Replies: 8
+- [[General Forum/AF - More Beta Feedback|AF - More Beta Feedback]]
+  - Created: *2009-01-20 20:26* by Andy from Preston
+  - Last Activity: *2009-01-21 20:26*
+  - Replies: 4
+- [[General Forum/Leap of Faith|Leap of Faith]]
+  - Created: *2009-01-20 21:43* by Jay
+  - Last Activity: *2009-01-20 22:37*
+  - Replies: 2
+- [[General Forum/Natural progression of ideas|Natural progression of ideas]]
+  - Created: *2009-01-20 21:00* by Carole
+  - Last Activity: *2009-01-20 22:34*
+  - Replies: 1
+- [[General Forum/Simple clarification on when to go to next page, Mark|Simple clarification on when to go to next page, Mark]]
+  - Created: *2009-01-19 17:40* by David Drake
+  - Last Activity: *2009-01-20 1:30*
+  - Replies: 17
+- [[General Forum/Report from Studio 13|Report from Studio 13]]
+  - Created: *2009-01-13 20:30* by Laurence
+  - Last Activity: *2009-01-20 19:32*
+  - Replies: 10
+- [[General Forum/The Urgent vs the Important|The Urgent vs the Important]]
+  - Created: *2009-01-19 0:59* by Catherine CS
+  - Last Activity: *2009-01-20 13:12*
+  - Replies: 11
+- [[General Forum/Too few items|Too few items?]]
+  - Created: *2009-01-19 21:53* by Eric B
+  - Last Activity: *2009-01-20 10:17*
+  - Replies: 2
+- [[General Forum/Feedback - List Conflation & instruction confusion|Feedback - List Conflation & instruction confusion]]
+  - Created: *2009-01-17 20:41* by rani
+  - Last Activity: *2009-01-19 4:03*
+  - Replies: 10
+- [[General Forum/Feedback after two weeks...|Feedback after two weeks...]]
+  - Created: *2009-01-19 20:16* by Debbie R.
+  - Last Activity: *2009-01-19 23:30*
+  - Replies: 2
+- [[General Forum/Identifying AF Bloat|Identifying AF Bloat]]
+  - Created: *2009-01-18 20:07* by Stark
+  - Last Activity: *2009-01-19 23:27*
+  - Replies: 20
+- [[General Forum/Conversation reveals my time management style|Conversation reveals my time management style]]
+  - Created: *2009-01-19 23:09* by slothbear
+  - Last Activity: *2009-01-19 23:11*
+  - Replies: 1
+- [[General Forum/Dates in tasks|Dates in tasks?]]
+  - Created: *2009-01-19 15:27* by Dave
+  - Last Activity: *2009-01-19 23:08*
+  - Replies: 3
+- [[General Forum/A couple of things I miss from DIT and GTD|A couple of things I miss from DIT and GTD]]
+  - Created: *2009-01-18 19:17* by David Drake
+  - Last Activity: *2009-01-19 23:04*
+  - Replies: 19
+- [[General Forum/Great Discussion Forum|Great Discussion Forum]]
+  - Created: *2009-01-16 22:39* by Virginia
+  - Last Activity: *2009-01-19 23:01*
+  - Replies: 4
+- [[General Forum/Credit to Mark 4 AF|Credit to Mark 4 AF]]
+  - Created: *2009-01-19 11:04* by Christine B
+  - Last Activity: *2009-01-19 16:10*
+  - Replies: 4
+- [[General Forum/Google Notebook|Google Notebook]]
+  - Created: *2009-01-15 12:12* by Boris
+  - Last Activity: *2009-01-19 14:42*
+  - Replies: 13
+- [[General Forum/Do Tags Work|Do Tags Work?]]
+  - Created: *2009-01-19 3:10* by Matt C.
+  - Last Activity: *2009-01-19 13:38*
+  - Replies: 2
+- [[General Forum/How to report to upper level management on project sequencing|How to report to upper level management on project sequencing?]]
+  - Created: *2009-01-17 19:26* by David Drake
+  - Last Activity: *2009-01-19 10:40*
+  - Replies: 10
+- [[General Forum/Autofocus - a little clarification please|Autofocus - a little clarification please]]
+  - Created: *2009-01-5 8:29* by Hannah
+  - Last Activity: *2009-01-19 0:23*
+  - Replies: 12
+- [[General Forum/Mourning a More Complicated System|Mourning a More Complicated System]]
+  - Created: *2009-01-16 3:25* by Mel
+  - Last Activity: *2009-01-19 0:20*
+  - Replies: 6
+- [[General Forum/An Autofocus clarification question|An Autofocus clarification question]]
+  - Created: *2009-01-18 2:39* by Gordon
+  - Last Activity: *2009-01-18 22:49*
+  - Replies: 8
+- [[General Forum/Adaptability|Adaptability]]
+  - Created: *2009-01-18 20:00* by Roger J
+  - Last Activity: *2009-01-18 20:00*
+  - Replies: 0
+- [[General Forum/Dreams, DIT and Autofocus|Dreams, DIT and Autofocus]]
+  - Created: *2009-01-18 15:16* by Hannah
+  - Last Activity: *2009-01-18 15:16*
+  - Replies: 0
+- [[General Forum/Too many pages|Too many pages?]]
+  - Created: *2009-01-15 5:40* by Seraphim
+  - Last Activity: *2009-01-18 14:35*
+  - Replies: 37
+- [[General Forum/AF vs. GTD|AF vs. GTD]]
+  - Created: *2009-01-15 7:27* by Chris
+  - Last Activity: *2009-01-18 12:29*
+  - Replies: 21
+- [[General Forum/First step of the day|First step of the day]]
+  - Created: *2009-01-18 11:11* by Steve
+  - Last Activity: *2009-01-18 11:21*
+  - Replies: 2
+- [[General Forum/Tasks 'standing out' - Question to Analytical Types|Tasks 'standing out' - Question to Analytical Types]]
+  - Created: *2009-01-12 21:32* by Alex W.
+  - Last Activity: *2009-01-17 6:38*
+  - Replies: 17
+- [[General Forum/Please Create donate button|Please Create "donate" button]]
+  - Created: *2009-01-17 16:10* by Bob
+  - Last Activity: *2009-01-17 22:18*
+  - Replies: 5
+- [[General Forum/Stats on working day no 6 of AF|Stats on working day no 6 of AF]]
+  - Created: *2009-01-12 23:02* by Carole
+  - Last Activity: *2009-01-17 21:06*
+  - Replies: 4
+- [[General Forum/A suggestion if you lose track of where you are|A suggestion if you lose track of where you are]]
+  - Created: *2009-01-16 10:41* by Andy from Preston
+  - Last Activity: *2009-01-17 13:30*
+  - Replies: 6
+- [[General Forum/Great 'system' for procrastination|Great 'system' for procrastination]]
+  - Created: *2009-01-14 21:14* by Jabbe
+  - Last Activity: *2009-01-17 13:03*
+  - Replies: 26
+- [[General Forum/Week 2 Balance Sheet|Week 2 Balance Sheet]]
+  - Created: *2009-01-17 3:40* by moises
+  - Last Activity: *2009-01-17 12:50*
+  - Replies: 6
+- [[General Forum/Intra-day deadlines|Intra-day deadlines]]
+  - Created: *2009-01-13 0:49* by Alex W.
+  - Last Activity: *2009-01-16 2:00*
+  - Replies: 21
+- [[General Forum/Clutter|Clutter]]
+  - Created: *2009-01-16 9:12* by David C
+  - Last Activity: *2009-01-16 23:39*
+  - Replies: 6
+- [[General Forum/Going with the flow|Going with the flow]]
+  - Created: *2009-01-13 16:23* by Virginia
+  - Last Activity: *2009-01-16 22:57*
+  - Replies: 3
+- [[General Forum/AF lack of daily structure an issue|AF lack of daily structure an issue]]
+  - Created: *2009-01-12 11:02* by Steve Wynn
+  - Last Activity: *2009-01-16 20:57*
+  - Replies: 49
+- [[General Forum/Crossing Off|Crossing Off]]
+  - Created: *2009-01-14 15:23* by moises
+  - Last Activity: *2009-01-16 19:40*
+  - Replies: 14
+- [[General Forum/No dismissed tasks so far and 12 pages closed an issue|No dismissed tasks so far and 12 pages closed: an issue?]]
+  - Created: *2009-01-16 13:13* by Pascal D.
+  - Last Activity: *2009-01-16 19:28*
+  - Replies: 2
+- [[General Forum/Autofocus initial assessment after 2 full days (long post)|Autofocus: initial assessment after 2 full days (long post)]]
+  - Created: *2009-01-6 21:53* by Marc (from Brussels)
+  - Last Activity: *2009-01-16 19:24*
+  - Replies: 13
+- [[General Forum/THANK YOU, MARK !!|THANK YOU, MARK !!]]
+  - Created: *2009-01-10 14:29* by Bev
+  - Last Activity: *2009-01-16 18:14*
+  - Replies: 13
+- [[General Forum/Several small observations  questions|Several small observations / questions]]
+  - Created: *2009-01-16 13:41* by wowi
+  - Last Activity: *2009-01-16 15:09*
+  - Replies: 1
+- [[General Forum/Earlier dismissal|Earlier dismissal ?]]
+  - Created: *2009-01-16 14:29* by Jacques Turbé
+  - Last Activity: *2009-01-16 14:29*
+  - Replies: 0
+- [[General Forum/Too much rational for the system|Too much rational for the system?]]
+  - Created: *2009-01-15 18:51* by Jaymz
+  - Last Activity: *2009-01-16 0:09*
+  - Replies: 3
+- [[General Forum/AF and routines|AF and routines]]
+  - Created: *2009-01-12 22:35* by Alex W.
+  - Last Activity: *2009-01-15 3:58*
+  - Replies: 5
+- [[General Forum/Page Length|Page Length]]
+  - Created: *2009-01-14 8:28* by Mark Forster
+  - Last Activity: *2009-01-15 2:25*
+  - Replies: 2
+- [[General Forum/Impressions of a die hard procrastinator (2)|Impressions of a die hard procrastinator (2)]]
+  - Created: *2009-01-15 20:21* by Jay
+  - Last Activity: *2009-01-15 23:40*
+  - Replies: 1
+- [[General Forum/Absolute same day or next day items|Absolute same day or next day items]]
+  - Created: *2009-01-15 8:58* by Leon
+  - Last Activity: *2009-01-15 22:33*
+  - Replies: 19
+- [[General Forum/Tweaking AF|Tweaking AF]]
+  - Created: *2009-01-13 4:32* by Matt C.
+  - Last Activity: *2009-01-15 20:20*
+  - Replies: 11
+- [[General Forum/Discretionary time needed for AF|Discretionary time needed for AF]]
+  - Created: *2009-01-8 13:36* by Linda
+  - Last Activity: *2009-01-15 18:45*
+  - Replies: 25
+- [[General Forum/Autofocus for Artists & similar creatures!|Autofocus for Artists & similar creatures!]]
+  - Created: *2009-01-9 18:00* by Hannah
+  - Last Activity: *2009-01-15 18:18*
+  - Replies: 10
+- [[General Forum/Filing - Email|Filing - Email]]
+  - Created: *2009-01-15 13:18* by Nick
+  - Last Activity: *2009-01-15 16:56*
+  - Replies: 7
+- [[General Forum/Tiring|Tiring]]
+  - Created: *2009-01-14 15:57* by David C
+  - Last Activity: *2009-01-15 12:23*
+  - Replies: 9
+- [[General Forum/Mark some clarifications please|Mark some clarifications please]]
+  - Created: *2009-01-14 22:18* by Gerry
+  - Last Activity: *2009-01-15 12:17*
+  - Replies: 7
+- [[General Forum/Feedback on AF|Feedback on AF]]
+  - Created: *2009-01-15 2:08* by Kate
+  - Last Activity: *2009-01-15 12:11*
+  - Replies: 3
+- [[General Forum/What's the impact of the number of items on a page|What's the impact of the number of items on a page?]]
+  - Created: *2009-01-12 21:22* by Marc (from Brussels)
+  - Last Activity: *2009-01-14 9:21*
+  - Replies: 25
+- [[General Forum/One Really Great Piece of Advice|One Really Great Piece of Advice]]
+  - Created: *2009-01-14 2:45* by Zane
+  - Last Activity: *2009-01-14 8:22*
+  - Replies: 2
+- [[General Forum/Listing or Scheduling rewards or breaks|Listing or Scheduling "rewards" or "breaks"]]
+  - Created: *2009-01-10 5:57* by Steve
+  - Last Activity: *2009-01-14 20:48*
+  - Replies: 15
+- [[General Forum/Impressions of the AF system|Impressions of the AF system]]
+  - Created: *2009-01-14 20:36* by Lsybil
+  - Last Activity: *2009-01-14 20:36*
+  - Replies: 0
+- [[General Forum/Is this forum searchable|Is this forum searchable?]]
+  - Created: *2009-01-14 19:34* by Bob
+  - Last Activity: *2009-01-14 19:57*
+  - Replies: 2
+- [[General Forum/Goal-Directed AF & Other Thoughts|Goal-Directed AF & Other Thoughts]]
+  - Created: *2009-01-10 2:41* by Mel
+  - Last Activity: *2009-01-14 19:49*
+  - Replies: 5
+- [[General Forum/Big resistance to starting autofocus.|Big resistance to starting autofocus.]]
+  - Created: *2009-01-14 10:36* by Smarky
+  - Last Activity: *2009-01-14 19:23*
+  - Replies: 3
+- [[General Forum/Electronic Solution and completed items|Electronic Solution and completed items]]
+  - Created: *2009-01-10 16:17* by Rick
+  - Last Activity: *2009-01-14 14:32*
+  - Replies: 11
+- [[General Forum/Errands|Errands]]
+  - Created: *2009-01-13 19:17* by Margaret Marcuson
+  - Last Activity: *2009-01-14 14:30*
+  - Replies: 9
+- [[General Forum/how to handle dependent tasks with AF|how to handle dependent tasks with AF?]]
+  - Created: *2009-01-5 16:09* by Corben
+  - Last Activity: *2009-01-13 19:54*
+  - Replies: 5
+- [[General Forum/dependent tasks|dependent tasks]]
+  - Created: *2009-01-13 17:51* by Alessandro M.
+  - Last Activity: *2009-01-13 19:03*
+  - Replies: 1
+- [[General Forum/The DITAF-hybrid Best productivity system for me|The DIT/AF-hybrid: Best productivity system for me]]
+  - Created: *2009-01-12 17:55* by M. Romer
+  - Last Activity: *2009-01-13 16:35*
+  - Replies: 7
+- [[General Forum/My setup of AF in Outlook 2007|My setup of AF in Outlook 2007]]
+  - Created: *2009-01-8 20:56* by David Drake
+  - Last Activity: *2009-01-13 16:21*
+  - Replies: 14
+- [[General Forum/French lessons (well...)  DIT + AF|French lessons (well...) : DIT + AF]]
+  - Created: *2009-01-12 14:57* by Pascal D.
+  - Last Activity: *2009-01-13 14:51*
+  - Replies: 7
+- [[General Forum/Why we procrastinate (article)|Why we procrastinate (article)]]
+  - Created: *2009-01-13 9:36* by Smarky
+  - Last Activity: *2009-01-13 11:51*
+  - Replies: 3
+- [[General Forum/Where to start on Day 2|Where to start on Day 2?]]
+  - Created: *2009-01-6 14:03* by Joe Jones
+  - Last Activity: *2009-01-12 9:24*
+  - Replies: 8
+- [[General Forum/My AF toolkit|My AF toolkit]]
+  - Created: *2009-01-11 10:23* by Jason
+  - Last Activity: *2009-01-12 9:09*
+  - Replies: 4
+- [[General Forum/Just for Laughs .........|Just for Laughs .........]]
+  - Created: *2009-01-12 9:02* by Christine B
+  - Last Activity: *2009-01-12 9:02*
+  - Replies: 0
+- [[General Forum/I'm more productive, but needing help...|I'm more productive, but needing help...]]
+  - Created: *2009-01-12 1:12* by Simon O'Keefe
+  - Last Activity: *2009-01-12 23:08*
+  - Replies: 8
+- [[General Forum/Proctrastination busting|Proctrastination busting]]
+  - Created: *2009-01-11 21:41* by Andy from Preston
+  - Last Activity: *2009-01-12 21:48*
+  - Replies: 1
+- [[General Forum/Dynamicly Adjustable Split for Work & Personal Items|Dynamicly Adjustable Split for Work & Personal Items]]
+  - Created: *2009-01-12 15:48* by Jon Rumens
+  - Last Activity: *2009-01-12 21:15*
+  - Replies: 9
+- [[General Forum/Half-width notepad|Half-width notepad]]
+  - Created: *2009-01-12 15:55* by Jon Rumens
+  - Last Activity: *2009-01-12 21:00*
+  - Replies: 3
+- [[General Forum/OneNote 2007 - Christine B - your setup|OneNote 2007 - Christine B - your setup?]]
+  - Created: *2009-01-11 21:26* by David Drake
+  - Last Activity: *2009-01-12 20:07*
+  - Replies: 6
+- [[General Forum/Do It Tomorrow - Getting it in Australia...|Do It Tomorrow - Getting it in Australia...]]
+  - Created: *2009-01-11 8:09* by Jon B.
+  - Last Activity: *2009-01-12 1:45*
+  - Replies: 3
+- [[General Forum/'Stand Out' items & waiting to be released|'Stand Out' items & waiting to be released]]
+  - Created: *2009-01-10 15:19* by Neumatist
+  - Last Activity: *2009-01-12 1:18*
+  - Replies: 13
+- [[General Forum/Developing new habits and focus|Developing new habits and focus]]
+  - Created: *2009-01-12 15:24* by Jonathan B
+  - Last Activity: *2009-01-12 19:25*
+  - Replies: 3
+- [[General Forum/Project|Project]]
+  - Created: *2009-01-7 10:18* by David C
+  - Last Activity: *2009-01-12 18:56*
+  - Replies: 6
+- [[General Forum/Trust the system|"Trust the system"]]
+  - Created: *2009-01-12 17:22* by Beth
+  - Last Activity: *2009-01-12 17:54*
+  - Replies: 3
+- [[General Forum/New List in Autofocus|New List in Autofocus]]
+  - Created: *2009-01-12 15:32* by Mark From Florida
+  - Last Activity: *2009-01-12 17:54*
+  - Replies: 2
+- [[General Forum/Too focused!|Too focused!]]
+  - Created: *2009-01-10 0:16* by John from Chicago
+  - Last Activity: *2009-01-12 17:22*
+  - Replies: 8
+- [[General Forum/AF - Simplicity on the far side . . .|AF - Simplicity on the far side . . .]]
+  - Created: *2009-01-8 17:27* by Mark From Florida
+  - Last Activity: *2009-01-12 15:33*
+  - Replies: 6
+- [[General Forum/Test only - please ignore|Test only - please ignore]]
+  - Created: *2009-01-12 15:23* by Mark Forster
+  - Last Activity: *2009-01-12 15:23*
+  - Replies: 0
+- [[General Forum/Dealing with a large and unpleasant task|Dealing with a large and unpleasant task]]
+  - Created: *2009-01-10 17:30* by Steve
+  - Last Activity: *2009-01-12 10:07*
+  - Replies: 9
+- [[General Forum/My Thought on AF|My Thought on AF]]
+  - Created: *2009-01-10 19:11* by Gerry
+  - Last Activity: *2009-01-11 5:59*
+  - Replies: 1
+- [[General Forum/Dismissing Items.-|Dismissing Items.-]]
+  - Created: *2009-01-9 5:37* by Spencer
+  - Last Activity: *2009-01-11 23:11*
+  - Replies: 21
+- [[General Forum/A practical example of changed focus .....|A practical example of changed focus .....]]
+  - Created: *2009-01-10 12:38* by Christine B
+  - Last Activity: *2009-01-11 1:55*
+  - Replies: 2
+- [[General Forum/What happens if I don't want to stop|What happens if I don't want to stop]]
+  - Created: *2009-01-7 1:45* by Margherita
+  - Last Activity: *2009-01-11 12:02*
+  - Replies: 14
+- [[General Forum/Only with discretion|Only with discretion]]
+  - Created: *2009-01-11 0:15* by Dm
+  - Last Activity: *2009-01-11 0:15*
+  - Replies: 0
+- [[General Forum/Anyone dismissed tasks yet|Anyone dismissed tasks yet]]
+  - Created: *2009-01-9 21:01* by Joe Jones
+  - Last Activity: *2009-01-10 8:19*
+  - Replies: 3
+- [[General Forum/43 line notebook found!|43 line notebook found!]]
+  - Created: *2009-01-10 0:27* by Shelley
+  - Last Activity: *2009-01-10 6:33*
+  - Replies: 1
+- [[General Forum/Hello from Germany|Hello from Germany]]
+  - Created: *2009-01-10 14:19* by Michael from Germany
+  - Last Activity: *2009-01-10 23:12*
+  - Replies: 4
+- [[General Forum/What happens when you fill up a notebook|What happens when you fill up a notebook?]]
+  - Created: *2009-01-9 19:36* by Donna Gordon
+  - Last Activity: *2009-01-10 23:01*
+  - Replies: 4
+- [[General Forum/Still need some clarification, please|Still need some clarification, please]]
+  - Created: *2009-01-9 22:12* by Alex W.
+  - Last Activity: *2009-01-10 22:43*
+  - Replies: 9
+- [[General Forum/I'm in so deep that I'm too frightened to begin. Please help.|I'm in so deep that I'm too frightened to begin. Please help.]]
+  - Created: *2009-01-4 16:18* by Rachel
+  - Last Activity: *2009-01-10 22:39*
+  - Replies: 18
+- [[General Forum/Struggling a little, second day|Struggling a little, second day]]
+  - Created: *2009-01-10 0:10* by Beth
+  - Last Activity: *2009-01-10 13:36*
+  - Replies: 8
+- [[General Forum/why is there a first active page|why is there a "first active page"?]]
+  - Created: *2009-01-9 23:18* by Anne
+  - Last Activity: *2009-01-10 11:48*
+  - Replies: 4
+- [[General Forum/The Redundancy of Recurring Tasks|The Redundancy of Recurring Tasks]]
+  - Created: *2009-01-8 3:26* by Beth
+  - Last Activity: *2009-01-10 11:45*
+  - Replies: 12
+- [[General Forum/Has anyone else not got started yet|Has anyone else not got started yet?]]
+  - Created: *2009-01-6 22:01* by Sandy
+  - Last Activity: *2009-01-10 0:47*
+  - Replies: 11
+- [[General Forum/Having a hard time getting started|Having a hard time getting started]]
+  - Created: *2009-01-9 2:12* by Lisa F.
+  - Last Activity: *2009-01-9 9:56*
+  - Replies: 3
+- [[General Forum/Mark Forster answers is the best example of AF power1|Mark Forster answers is the best example of AF power1]]
+  - Created: *2009-01-9 4:14* by Hugo
+  - Last Activity: *2009-01-9 9:09*
+  - Replies: 1
+- [[General Forum/DIT and Autofocus Mutually exclusive or complementary|DIT and Autofocus: Mutually exclusive or complementary?]]
+  - Created: *2009-01-5 12:22* by Siva
+  - Last Activity: *2009-01-9 8:55*
+  - Replies: 3
+- [[General Forum/Which list|Which list?]]
+  - Created: *2009-01-7 15:15* by David C
+  - Last Activity: *2009-01-9 8:42*
+  - Replies: 4
+- [[General Forum/Electronic AF with TaskPaper|Electronic AF with TaskPaper]]
+  - Created: *2009-01-9 4:12* by eurobubba
+  - Last Activity: *2009-01-9 4:12*
+  - Replies: 0
+- [[General Forum/Batching items|Batching items]]
+  - Created: *2009-01-8 4:29* by Margherita
+  - Last Activity: *2009-01-9 3:41*
+  - Replies: 2
+- [[General Forum/Putting items on list to do later on|Putting items on list to do later on]]
+  - Created: *2009-01-8 4:25* by Margherita
+  - Last Activity: *2009-01-9 3:37*
+  - Replies: 3
+- [[General Forum/Urgent Items on a Later Page|Urgent Items on a Later Page]]
+  - Created: *2009-01-8 12:12* by Christine B
+  - Last Activity: *2009-01-9 3:22*
+  - Replies: 7
+- [[General Forum/Thinking I Should Pick a Task|Thinking I Should Pick a Task]]
+  - Created: *2009-01-8 20:46* by Kathy
+  - Last Activity: *2009-01-9 2:50*
+  - Replies: 3
+- [[General Forum/Count Me Out--Part 2|Count Me Out--Part 2]]
+  - Created: *2009-01-7 18:20* by moises
+  - Last Activity: *2009-01-9 23:17*
+  - Replies: 25
+- [[General Forum/Some feedback after moving from DIT to Autofocus|Some feedback after moving from DIT to Autofocus]]
+  - Created: *2009-01-9 23:13* by Catherine McNeill
+  - Last Activity: *2009-01-9 23:13*
+  - Replies: 0
+- [[General Forum/General-purpose solution to tasks you CAN'T do right now|General-purpose solution to tasks you CAN'T do right now]]
+  - Created: *2009-01-9 20:10* by Seraphim
+  - Last Activity: *2009-01-9 21:24*
+  - Replies: 1
+- [[General Forum/Letting AF tell you when to switch contexts -- benefits and problems with a combined list|Letting AF tell you when to switch contexts -- benefits and problems with a combined list]]
+  - Created: *2009-01-9 7:03* by Seraphim
+  - Last Activity: *2009-01-9 19:38*
+  - Replies: 8
+- [[General Forum/Meetings in the AF system|Meetings in the AF system]]
+  - Created: *2009-01-9 19:08* by Marc (from Brussels)
+  - Last Activity: *2009-01-9 19:31*
+  - Replies: 1
+- [[General Forum/Autofocus with small lists|Autofocus with small lists?]]
+  - Created: *2009-01-8 19:36* by Steve Wynn
+  - Last Activity: *2009-01-9 19:25*
+  - Replies: 19
+- [[General Forum/After three days of AF|After three days of AF]]
+  - Created: *2009-01-9 13:41* by AnneTanne
+  - Last Activity: *2009-01-9 13:41*
+  - Replies: 0
+- [[General Forum/Batching  emptying inboxes|Batching / emptying inboxes]]
+  - Created: *2009-01-9 8:34* by Leon
+  - Last Activity: *2009-01-9 12:52*
+  - Replies: 2
+- [[General Forum/Double entries & can't do's|Double entries & can't do's?]]
+  - Created: *2009-01-9 4:41* by eurobubba
+  - Last Activity: *2009-01-9 12:44*
+  - Replies: 2
+- [[General Forum/Paper|Paper]]
+  - Created: *2009-01-8 11:52* by Jim (Melbourne)
+  - Last Activity: *2009-01-9 12:37*
+  - Replies: 5
+- [[General Forum/Clarifying placement of items|Clarifying placement of items]]
+  - Created: *2009-01-5 16:42* by J.N. Howard
+  - Last Activity: *2009-01-8 9:18*
+  - Replies: 13
+- [[General Forum/Two questions|Two questions]]
+  - Created: *2009-01-7 17:55* by Steve
+  - Last Activity: *2009-01-8 7:35*
+  - Replies: 1
+- [[General Forum/AF Quick Start 5 ...Don't Move to the Next Page Until...|AF Quick Start #5 ...Don't Move to the Next Page Until...]]
+  - Created: *2009-01-7 23:14* by Ron
+  - Last Activity: *2009-01-8 2:16*
+  - Replies: 3
+- [[General Forum/Must I abandon DIT|Must I abandon DIT?]]
+  - Created: *2009-01-7 18:43* by Steve
+  - Last Activity: *2009-01-8 2:15*
+  - Replies: 4
+- [[General Forum/Impressions of a die hard procrastinator|Impressions of a die hard procrastinator]]
+  - Created: *2009-01-8 20:21* by Jay
+  - Last Activity: *2009-01-8 22:13*
+  - Replies: 2
+- [[General Forum/Mind-sweeps - AF unleashes the power!|Mind-sweeps - AF unleashes the power!]]
+  - Created: *2009-01-8 7:09* by Andy from Preston
+  - Last Activity: *2009-01-8 20:46*
+  - Replies: 11
+- [[General Forum/A Common-Sense Approach to AF|A Common-Sense Approach to AF]]
+  - Created: *2009-01-8 15:23* by Mel
+  - Last Activity: *2009-01-8 20:33*
+  - Replies: 7
+- [[General Forum/Electronic options|Electronic options]]
+  - Created: *2009-01-8 19:27* by Valerie
+  - Last Activity: *2009-01-8 20:11*
+  - Replies: 1
+- [[General Forum/High Resistance Task Strategies (incl Rephrasing)|High Resistance Task Strategies (incl Rephrasing)]]
+  - Created: *2009-01-7 1:05* by Christine B
+  - Last Activity: *2009-01-8 1:03*
+  - Replies: 7
+- [[General Forum/Callibration at start-up|Callibration at start-up]]
+  - Created: *2009-01-7 21:04* by Andy from Preston
+  - Last Activity: *2009-01-8 17:43*
+  - Replies: 9
+- [[General Forum/I love it & found my notebook style too.|I love it & found my notebook style too.]]
+  - Created: *2009-01-8 17:03* by MrsWright in California
+  - Last Activity: *2009-01-8 17:03*
+  - Replies: 0
+- [[General Forum/Resistance to looking at AF list and 'peeking'|Resistance to looking at AF list and 'peeking']]
+  - Created: *2009-01-8 12:53* by Mike C
+  - Last Activity: *2009-01-8 16:46*
+  - Replies: 3
+- [[General Forum/Messy Handwriting|Messy Handwriting]]
+  - Created: *2009-01-7 12:40* by Nick
+  - Last Activity: *2009-01-8 13:06*
+  - Replies: 14
+- [[General Forum/Too Many Ideas|Too Many Ideas]]
+  - Created: *2006-12-13 9:25* by Nicky Perryman
+  - Last Activity: *2009-01-8 13:03*
+  - Replies: 9
+- [[General Forum/Seems to provide the right structure for letting intuition do its work|Seems to provide the right structure for letting intuition do its work]]
+  - Created: *2009-01-7 2:51* by Gez
+  - Last Activity: *2009-01-8 12:06*
+  - Replies: 4
+- [[General Forum/Thank you.|Thank you.]]
+  - Created: *2009-01-8 11:17* by Chris
+  - Last Activity: *2009-01-8 11:17*
+  - Replies: 0
+- [[General Forum/I think AF is starting to work for me!|I think AF is starting to work for me!]]
+  - Created: *2009-01-7 15:41* by Carole
+  - Last Activity: *2009-01-8 10:23*
+  - Replies: 3
+- [[General Forum/What happens if no items can be dismissed|What happens if no items can be dismissed?]]
+  - Created: *2009-01-7 8:40* by Jason
+  - Last Activity: *2009-01-7 9:11*
+  - Replies: 1
+- [[General Forum/AFTM - Deadlines|AFTM - Deadlines?]]
+  - Created: *2009-01-5 10:47* by Seb
+  - Last Activity: *2009-01-7 7:44*
+  - Replies: 14
+- [[General Forum/'Stick to list' and 'Choose at least one'|'Stick to list' and 'Choose at least one']]
+  - Created: *2009-01-6 19:07* by AnneTanne
+  - Last Activity: *2009-01-7 2:22*
+  - Replies: 2
+- [[General Forum/First reactions, and two questions|First reactions, and two questions]]
+  - Created: *2009-01-6 23:33* by Martin
+  - Last Activity: *2009-01-7 2:22*
+  - Replies: 2
+- [[General Forum/Forum questionsuggestion|Forum question/suggestion]]
+  - Created: *2009-01-7 20:01* by Zane
+  - Last Activity: *2009-01-7 23:51*
+  - Replies: 2
+- [[General Forum/AF Day 3|AF Day 3]]
+  - Created: *2009-01-7 18:02* by Cliff from Hawaii
+  - Last Activity: *2009-01-7 23:44*
+  - Replies: 1
+- [[General Forum/AF in my life as a Professor - coming soon|AF in my life as a Professor - coming soon]]
+  - Created: *2009-01-7 19:12* by David Drake
+  - Last Activity: *2009-01-7 23:32*
+  - Replies: 2
+- [[General Forum/Two questions|Two questions]]
+  - Created: *2009-01-7 17:52* by Steve
+  - Last Activity: *2009-01-7 23:23*
+  - Replies: 2
+- [[General Forum/30 Day trial|30 Day trial]]
+  - Created: *2009-01-7 23:01* by Smarky
+  - Last Activity: *2009-01-7 23:01*
+  - Replies: 0
+- [[General Forum/Autofocus, Commitments and Audits|Autofocus, Commitments and Audits?]]
+  - Created: *2009-01-6 21:18* by Leon
+  - Last Activity: *2009-01-7 21:16*
+  - Replies: 10
+- [[General Forum/Starting to like AF!|Starting to like AF!]]
+  - Created: *2009-01-7 13:46* by David Drake
+  - Last Activity: *2009-01-7 20:58*
+  - Replies: 6
+- [[General Forum/Writing projects|Writing projects]]
+  - Created: *2009-01-7 18:07* by Molly
+  - Last Activity: *2009-01-7 18:22*
+  - Replies: 1
+- [[General Forum/Stuck on stand out|Stuck on stand out]]
+  - Created: *2009-01-7 16:55* by Author
+  - Last Activity: *2009-01-7 17:48*
+  - Replies: 4
+- [[General Forum/AutoFocus Today I get to...|AutoFocus: Today I get to...]]
+  - Created: *2009-01-7 17:35* by Mary
+  - Last Activity: *2009-01-7 17:45*
+  - Replies: 1
+- [[General Forum/Beta Feedback (Long post)|Beta Feedback (Long post)]]
+  - Created: *2009-01-6 23:44* by Simon C
+  - Last Activity: *2009-01-7 17:16*
+  - Replies: 4
+- [[General Forum/Autofocus - moving ahead|Autofocus - moving ahead]]
+  - Created: *2009-01-7 14:10* by Steve Wynn
+  - Last Activity: *2009-01-7 14:23*
+  - Replies: 2
+- [[General Forum/AF is very much like GTD|AF is very much like GTD]]
+  - Created: *2009-01-6 20:19* by David Drake
+  - Last Activity: *2009-01-7 12:23*
+  - Replies: 4
+- [[General Forum/AutoFocus with corporate deadlines|AutoFocus with corporate deadlines]]
+  - Created: *2009-01-5 23:05* by JackC
+  - Last Activity: *2009-01-6 9:08*
+  - Replies: 1
+- [[General Forum/AutoFocus - What to do with daily repetitive actions|AutoFocus - What to do with daily repetitive actions?]]
+  - Created: *2009-01-5 12:37* by Pascal D.
+  - Last Activity: *2009-01-6 9:03*
+  - Replies: 11
+- [[General Forum/Ready, Fire, Aim!!|Ready, Fire, Aim!!]]
+  - Created: *2009-01-5 21:56* by Roger J
+  - Last Activity: *2009-01-6 8:44*
+  - Replies: 3
+- [[General Forum/Autofocus Time Management System - first reaction|Autofocus Time Management System - first reaction]]
+  - Created: *2009-01-5 6:58* by Jon
+  - Last Activity: *2009-01-6 8:31*
+  - Replies: 43
+- [[General Forum/Dismissed Tasks|Dismissed Tasks]]
+  - Created: *2009-01-5 8:53* by Jacqui Lofthouse
+  - Last Activity: *2009-01-6 8:20*
+  - Replies: 11
+- [[General Forum/Get moving on the system!|Get moving on the system!]]
+  - Created: *2009-01-6 8:33* by Mark Forster
+  - Last Activity: *2009-01-6 23:38*
+  - Replies: 9
+- [[General Forum/Batching of tasks|Batching of tasks]]
+  - Created: *2009-01-5 18:46* by Linda
+  - Last Activity: *2009-01-6 23:23*
+  - Replies: 11
+- [[General Forum/Count Me Out|Count Me Out]]
+  - Created: *2009-01-6 18:35* by moises
+  - Last Activity: *2009-01-6 23:18*
+  - Replies: 25
+- [[General Forum/It's working for me...|It's working for me...]]
+  - Created: *2009-01-6 22:21* by Sweetpea
+  - Last Activity: *2009-01-6 22:24*
+  - Replies: 1
+- [[General Forum/My Digital Version|My Digital Version]]
+  - Created: *2009-01-6 1:45* by Gretchen Cawthon
+  - Last Activity: *2009-01-6 1:45*
+  - Replies: 0
+- [[General Forum/A place for everything.|A place for everything.]]
+  - Created: *2009-01-6 5:19* by Kevin
+  - Last Activity: *2009-01-6 19:04*
+  - Replies: 11
+- [[General Forum/Mark Your Book List|Mark: Your Book List]]
+  - Created: *2009-01-6 16:44* by Strathy
+  - Last Activity: *2009-01-6 18:16*
+  - Replies: 1
+- [[General Forum/Thinking Time!|Thinking Time!]]
+  - Created: *2009-01-6 12:49* by Christine B
+  - Last Activity: *2009-01-6 18:07*
+  - Replies: 3
+- [[General Forum/What goes on the autofocus list|What goes on the autofocus list?]]
+  - Created: *2009-01-6 11:00* by Smarky
+  - Last Activity: *2009-01-6 17:12*
+  - Replies: 6
+- [[General Forum/Why highlightreview dismissed tasks|Why highlight/review dismissed tasks?]]
+  - Created: *2009-01-5 20:57* by DavidH
+  - Last Activity: *2009-01-6 15:58*
+  - Replies: 10
+- [[General Forum/AFTM (AutoFocus Time Management) Initial Reaction|AFTM (AutoFocus Time Management): Initial Reaction]]
+  - Created: *2009-01-5 9:15* by Roger J
+  - Last Activity: *2009-01-5 9:15*
+  - Replies: 0
+- [[General Forum/Autofocus on Outlook 2007|Autofocus on Outlook 2007?]]
+  - Created: *2009-01-5 16:56* by David Drake
+  - Last Activity: *2009-01-5 22:15*
+  - Replies: 6
+- [[General Forum/Autofocus and OneNote 2007|Autofocus and OneNote 2007]]
+  - Created: *2009-01-5 16:05* by Christine B
+  - Last Activity: *2009-01-5 21:37*
+  - Replies: 8
+- [[General Forum/I'm actually getting things done!|I'm actually getting things done!]]
+  - Created: *2009-01-5 19:43* by Frank
+  - Last Activity: *2009-01-5 19:43*
+  - Replies: 0
+- [[General Forum/A Visual|A Visual?]]
+  - Created: *2009-01-5 16:38* by J.N. Howard
+  - Last Activity: *2009-01-5 19:19*
+  - Replies: 4
+- [[General Forum/Salami Slicing|Salami Slicing]]
+  - Created: *2009-01-5 13:42* by Shelley
+  - Last Activity: *2009-01-5 18:47*
+  - Replies: 4
+- [[General Forum/Emails - how to fit into new system|Emails - how to fit into new system]]
+  - Created: *2009-01-5 17:29* by Adele
+  - Last Activity: *2009-01-5 18:45*
+  - Replies: 4
+- [[General Forum/Projects|Projects]]
+  - Created: *2009-01-5 17:05* by Jason
+  - Last Activity: *2009-01-5 17:56*
+  - Replies: 1
+- [[General Forum/Understanding tasks that|Understanding tasks that]]
+  - Created: *2009-01-5 12:09* by Taragh
+  - Last Activity: *2009-01-5 17:29*
+  - Replies: 7
+- [[General Forum/Autofocus vs. Do It Tomorrow|Autofocus vs. Do It Tomorrow]]
+  - Created: *2009-01-5 17:13* by River
+  - Last Activity: *2009-01-5 17:13*
+  - Replies: 0
+- [[General Forum/Handling Outstanding Tasks From Others, Electronic Implements|Handling Outstanding Tasks From Others, Electronic Implements]]
+  - Created: *2009-01-5 6:29* by Adrian Koh
+  - Last Activity: *2009-01-5 17:10*
+  - Replies: 4
+- [[General Forum/Autofocus and 4 Hour Work Week|Autofocus and 4 Hour Work Week]]
+  - Created: *2009-01-5 15:17* by Mark From Florida
+  - Last Activity: *2009-01-5 16:00*
+  - Replies: 3
+- [[General Forum/AF--Delegation and follow-up if more than self|AF--Delegation and follow-up if more than "self"]]
+  - Created: *2009-01-5 13:19* by Bob
+  - Last Activity: *2009-01-5 13:29*
+  - Replies: 1
+- [[General Forum/So easy it has to work|So easy it has to work]]
+  - Created: *2009-01-5 8:34* by Simone
+  - Last Activity: *2009-01-5 11:36*
+  - Replies: 5
+- [[General Forum/Changed my mind -- like standard DIT better|Changed my mind -- like standard DIT better]]
+  - Created: *2008-11-21 13:55* by David Drake
+  - Last Activity: *2009-01-4 7:07*
+  - Replies: 13
+- [[General Forum/Dealing with a (random event) boss|Dealing with a (random event) boss]]
+  - Created: *2009-01-1 23:01* by Laura
+  - Last Activity: *2009-01-4 23:27*
+  - Replies: 2
+- [[General Forum/Processing emails as a Closed List|Processing emails as a Closed List]]
+  - Created: *2008-11-6 23:53* by JM
+  - Last Activity: *2009-01-2 15:16*
+  - Replies: 8
+- [[General Forum/The power of 3 x 3|The power of 3 x 3]]
+  - Created: *2008-02-20 22:39* by David C
+  - Last Activity: *2009-01-2 11:27*
+  - Replies: 11
+- [[General Forum/Michael Linenberger's approach|Michael Linenberger's approach]]
+  - Created: *2008-11-14 3:01* by David Drake
+  - Last Activity: *2008-12-29 19:56*
+  - Replies: 13
+- [[General Forum/DIT The proof is in the (Christmas) Pudding!|DIT: The proof is in the (Christmas) Pudding!]]
+  - Created: *2008-11-13 14:49* by Leon
+  - Last Activity: *2008-12-24 15:23*
+  - Replies: 9
+- [[General Forum/What|What]]
+  - Created: *2008-12-22 14:04* by Mary
+  - Last Activity: *2008-12-22 16:20*
+  - Replies: 4
+- [[General Forum/Task Diary Question|Task Diary Question]]
+  - Created: *2008-12-18 13:06* by Mitch
+  - Last Activity: *2008-12-21 13:15*
+  - Replies: 5
+- [[General Forum/Noguchi Filing System|Noguchi Filing System]]
+  - Created: *2008-07-14 21:19* by TK
+  - Last Activity: *2008-12-19 13:50*
+  - Replies: 6
+- [[General Forum/A Christmas present Info on your new system|A Christmas present? Info on your new system?]]
+  - Created: *2008-12-18 15:48* by David Drake
+  - Last Activity: *2008-12-18 15:56*
+  - Replies: 1
+- [[General Forum/Important, Urgent unexpected tasks in new DIT system|Important, Urgent unexpected tasks in new DIT system]]
+  - Created: *2008-12-15 14:42* by David Drake
+  - Last Activity: *2008-12-18 15:39*
+  - Replies: 6
+- [[General Forum/Gee, Mark....are you okay Why are you not responding|Gee, Mark....are you okay? Why are you not responding?]]
+  - Created: *2008-12-18 15:23* by David Drake
+  - Last Activity: *2008-12-18 15:31*
+  - Replies: 2
+- [[General Forum/DIT and GTD comparison|DIT and GTD comparison]]
+  - Created: *2008-12-13 0:52* by David Drake
+  - Last Activity: *2008-12-18 15:26*
+  - Replies: 3
+- [[General Forum/Passwords|Passwords]]
+  - Created: *2008-11-17 22:47* by SteveH
+  - Last Activity: *2008-12-7 13:10*
+  - Replies: 6
+- [[General Forum/Converting from GTD to DIT|Converting from GTD to DIT]]
+  - Created: *2008-11-10 2:47* by Anthony
+  - Last Activity: *2008-12-6 20:27*
+  - Replies: 13
+- [[General Forum/DIT and Dealing with Projects that don't have a deadline ( organizational projects)|DIT and Dealing with Projects that don't have a deadline ( organizational projects)]]
+  - Created: *2008-11-26 8:19* by Leon
+  - Last Activity: *2008-11-26 11:09*
+  - Replies: 2
+- [[General Forum/Trouble implementing new approach in Outlook 2007|Trouble implementing new approach in Outlook 2007]]
+  - Created: *2008-11-19 14:11* by David Drake
+  - Last Activity: *2008-11-19 14:52*
+  - Replies: 2
+- [[General Forum/@HOME and Falling Behind|@HOME and Falling Behind]]
+  - Created: *2008-11-18 15:59* by Erik
+  - Last Activity: *2008-11-18 21:35*
+  - Replies: 1
+- [[General Forum/Leon's Comments and Higher Level Planning|Leon's Comments and Higher Level Planning]]
+  - Created: *2008-11-10 1:17* by Erik
+  - Last Activity: *2008-11-15 16:55*
+  - Replies: 4
+- [[General Forum/Multiple actions from one meeting|Multiple actions from one meeting]]
+  - Created: *2008-05-23 14:20* by Adrian P
+  - Last Activity: *2008-11-14 10:39*
+  - Replies: 17
+- [[General Forum/I! Want! Dreams! [Now Solved]|I! Want! Dreams! [Now Solved]]]
+  - Created: *2008-10-22 22:59* by Alex W.
+  - Last Activity: *2008-11-12 9:44*
+  - Replies: 8
+- [[General Forum/Software to help with DIT|Software to help with DIT?]]
+  - Created: *2008-02-24 2:32* by ds
+  - Last Activity: *2008-11-12 2:44*
+  - Replies: 13
+- [[General Forum/GED to DIT Rotating vs. Closed LIsts|GED to DIT Rotating vs. Closed LIsts]]
+  - Created: *2008-10-29 16:03* by Erik
+  - Last Activity: *2008-11-10 15:49*
+  - Replies: 9
+- [[General Forum/DIT and part-time work|DIT and part-time work]]
+  - Created: *2008-11-7 20:56* by Bruce
+  - Last Activity: *2008-11-8 13:20*
+  - Replies: 3
+- [[General Forum/Using DIT to memorize a large quantity of information|Using DIT to memorize a large quantity of information]]
+  - Created: *2008-10-28 4:29* by TK
+  - Last Activity: *2008-10-30 8:18*
+  - Replies: 4
+- [[General Forum/DIT, Commitments, and Dreams.|DIT, Commitments, and Dreams.]]
+  - Created: *2008-10-26 19:41* by Leon
+  - Last Activity: *2008-10-29 20:44*
+  - Replies: 6
+- [[General Forum/Progress Report 5 Weeks of DIT|Progress Report: 5 Weeks of DIT]]
+  - Created: *2008-10-19 1:41* by moises
+  - Last Activity: *2008-10-24 10:42*
+  - Replies: 16
+- [[General Forum/What's the best way to follow this discussion forum|What's the best way to follow this discussion forum??]]
+  - Created: *2008-10-22 3:41* by Lena
+  - Last Activity: *2008-10-22 14:40*
+  - Replies: 2
+- [[General Forum/Some questions for Mark and anyone with some input|Some questions for Mark and anyone with some input]]
+  - Created: *2008-10-14 19:35* by Erik
+  - Last Activity: *2008-10-17 10:31*
+  - Replies: 5
+- [[General Forum/Planning and goal-setting sessions|Planning and goal-setting sessions]]
+  - Created: *2008-10-15 22:31* by Walter
+  - Last Activity: *2008-10-17 10:24*
+  - Replies: 1
+- [[General Forum/Lever arch files|Lever arch files?]]
+  - Created: *2008-10-15 22:28* by Walter
+  - Last Activity: *2008-10-16 23:16*
+  - Replies: 3
+- [[General Forum/Little and Often....works!|Little and Often....works!]]
+  - Created: *2008-10-16 17:34* by Erik
+  - Last Activity: *2008-10-16 17:34*
+  - Replies: 0
+- [[General Forum/Zero motivation!|Zero motivation!]]
+  - Created: *2008-10-14 14:24* by Jason Blackman
+  - Last Activity: *2008-10-15 11:36*
+  - Replies: 10
+- [[General Forum/Which urgent job first!|Which urgent job first?!]]
+  - Created: *2008-10-12 21:22* by Jason Blackman
+  - Last Activity: *2008-10-13 15:10*
+  - Replies: 4
+- [[General Forum/Task Diary and spreading out tasks over the week|Task Diary and spreading out tasks over the week?]]
+  - Created: *2008-03-9 22:25* by David Drake
+  - Last Activity: *2008-10-9 18:55*
+  - Replies: 14
+- [[General Forum/Immplementing DIT in MS Outlook|Immplementing DIT in MS Outlook]]
+  - Created: *2008-10-5 15:05* by Sri
+  - Last Activity: *2008-10-6 21:00*
+  - Replies: 1
+- [[General Forum/Continued struggles with DIT|Continued struggles with DIT]]
+  - Created: *2008-10-2 19:29* by David Drake
+  - Last Activity: *2008-10-4 23:29*
+  - Replies: 13
+- [[General Forum/Preliminary comments on GTD and DIT (long)|Preliminary comments on GTD and DIT (long)]]
+  - Created: *2008-09-21 16:42* by moises
+  - Last Activity: *2008-10-3 9:31*
+  - Replies: 13
+- [[General Forum/Anyone else wish to discuss their implementation of DIT|Anyone else wish to discuss their implementation of DIT?]]
+  - Created: *2008-09-12 19:13* by David Drake
+  - Last Activity: *2008-10-1 19:44*
+  - Replies: 10
+- [[General Forum/Dismantling the System and my Conversion|Dismantling the System and my Conversion]]
+  - Created: *2008-09-29 17:22* by Erik
+  - Last Activity: *2008-09-29 18:01*
+  - Replies: 1
+- [[General Forum/Capturing and Processing with DIT|Capturing and Processing with DIT?]]
+  - Created: *2008-09-29 17:23* by Erik
+  - Last Activity: *2008-09-29 17:23*
+  - Replies: 0
+- [[General Forum/Long-term vision|Long-term vision]]
+  - Created: *2008-09-25 3:01* by Martin
+  - Last Activity: *2008-09-25 14:12*
+  - Replies: 2
+- [[General Forum/My System-Noguchi and More|My System-Noguchi and More]]
+  - Created: *2008-09-19 1:07* by TK
+  - Last Activity: *2008-09-19 1:07*
+  - Replies: 0
+- [[General Forum/Your thoughts on this, Mark|Your thoughts on this, Mark?]]
+  - Created: *2008-09-10 23:43* by David Drake
+  - Last Activity: *2008-09-17 8:19*
+  - Replies: 7
+- [[General Forum/One thing at a time vs. Little and often|One thing at a time vs. Little and often]]
+  - Created: *2008-09-11 15:17* by Martin
+  - Last Activity: *2008-09-16 18:43*
+  - Replies: 3
+- [[General Forum/Good to see you back, Mark!|Good to see you back, Mark!]]
+  - Created: *2008-09-10 21:19* by David Drake
+  - Last Activity: *2008-09-10 21:19*
+  - Replies: 0
+- [[General Forum/Three types of work|Three types of work]]
+  - Created: *2008-07-10 13:49* by David Drake
+  - Last Activity: *2008-09-10 16:56*
+  - Replies: 5
+- [[General Forum/How to combine this kind of notebook with DIT|How to combine this kind of notebook with DIT?]]
+  - Created: *2008-07-10 21:20* by Alex W.
+  - Last Activity: *2008-09-10 16:41*
+  - Replies: 30
+- [[General Forum/Back to paper|Back to paper]]
+  - Created: *2008-05-6 10:37* by Steve Schapel
+  - Last Activity: *2008-09-5 11:00*
+  - Replies: 3
+- [[General Forum/Dreams vs. DIT|Dreams vs. DIT]]
+  - Created: *2008-08-13 3:57* by Martin
+  - Last Activity: *2008-09-2 14:31*
+  - Replies: 6
+- [[General Forum/Tell us you are okay, Mark!|Tell us you are okay, Mark!]]
+  - Created: *2008-08-27 14:03* by David Drake
+  - Last Activity: *2008-08-30 10:02*
+  - Replies: 1
+- [[General Forum/A lot of spam showing up here, Mark...|A lot of spam showing up here, Mark...]]
+  - Created: *2008-08-25 14:19* by David Drake
+  - Last Activity: *2008-08-26 23:44*
+  - Replies: 3
+- [[General Forum/Mark, qre you okay Have not heard from you here...|Mark, qre you okay? Have not heard from you here...]]
+  - Created: *2008-08-26 23:39* by David Drake
+  - Last Activity: *2008-08-26 23:42*
+  - Replies: 1
+- [[General Forum/The Myth of Multitasking|The Myth of Multitasking]]
+  - Created: *2008-08-7 14:26* by David Drake
+  - Last Activity: *2008-08-13 21:16*
+  - Replies: 2
+- [[General Forum/Four sections to the page|Four sections to the page]]
+  - Created: *2008-08-4 23:38* by David C
+  - Last Activity: *2008-08-8 14:39*
+  - Replies: 1
+- [[General Forum/My experiences with DIT to date|My experiences with DIT to date]]
+  - Created: *2008-07-3 14:01* by David Drake
+  - Last Activity: *2008-08-3 12:36*
+  - Replies: 13
+- [[General Forum/Are you a morning person or a night owl|Are you a morning person or a night owl?]]
+  - Created: *2008-08-2 5:39* by TK
+  - Last Activity: *2008-08-2 5:39*
+  - Replies: 0
+- [[General Forum/Where to get Dreams (the book)|Where to get "Dreams" (the book)?]]
+  - Created: *2008-07-10 20:15* by Alex W.
+  - Last Activity: *2008-07-31 15:17*
+  - Replies: 4
+- [[General Forum/Journaling approach Topics du Jour|Journaling approach: Topics du Jour]]
+  - Created: *2008-07-19 14:21* by Mike Brown
+  - Last Activity: *2008-07-25 16:28*
+  - Replies: 5
+- [[General Forum/What about GTD's two-minute actions|What about GTD's "two-minute" actions?]]
+  - Created: *2008-07-16 11:53* by Alex W.
+  - Last Activity: *2008-07-20 20:16*
+  - Replies: 11
+- [[General Forum/Dreams Book|Dreams Book]]
+  - Created: *2008-07-14 17:06* by TK
+  - Last Activity: *2008-07-14 17:57*
+  - Replies: 1
+- [[General Forum/Your assessment of GTD, Mark...|Your assessment of GTD, Mark...]]
+  - Created: *2008-07-14 14:34* by David Drake
+  - Last Activity: *2008-07-14 17:54*
+  - Replies: 3
+- [[General Forum/Daily Tasks vs Urgent|Daily Tasks vs Urgent]]
+  - Created: *2008-07-1 16:33* by Bill Baker
+  - Last Activity: *2008-07-2 9:14*
+  - Replies: 2
+- [[General Forum/Not prioritizing tasks for the day...|Not prioritizing tasks for the day...]]
+  - Created: *2008-06-17 23:43* by David Drake
+  - Last Activity: *2008-06-18 19:54*
+  - Replies: 1
+- [[General Forum/Motivation - Making it Stick|Motivation - Making it Stick]]
+  - Created: *2008-06-11 14:07* by Hannah
+  - Last Activity: *2008-06-16 10:26*
+  - Replies: 5
+- [[General Forum/Transitional arrangements|Transitional arrangements]]
+  - Created: *2008-06-10 21:07* by David C
+  - Last Activity: *2008-06-11 14:16*
+  - Replies: 5
+- [[General Forum/Filing and setting limits|Filing and setting limits]]
+  - Created: *2008-06-9 10:37* by smeatho
+  - Last Activity: *2008-06-9 13:54*
+  - Replies: 3
+- [[General Forum/Clarifying Project Approaches|Clarifying Project Approaches]]
+  - Created: *2008-04-18 3:18* by Gordon
+  - Last Activity: *2008-06-7 14:31*
+  - Replies: 2
+- [[General Forum/Keeping Pace without Tension|Keeping Pace without Tension]]
+  - Created: *2008-04-25 17:53* by KS
+  - Last Activity: *2008-06-7 14:15*
+  - Replies: 3
+- [[General Forum/Goals|Goals]]
+  - Created: *2008-04-22 18:21* by SteveH
+  - Last Activity: *2008-05-7 23:25*
+  - Replies: 6
+- [[General Forum/Are you okay Mark|Are you okay Mark?]]
+  - Created: *2008-04-28 19:06* by David Drake
+  - Last Activity: *2008-05-2 18:47*
+  - Replies: 9
+- [[General Forum/Holiday backlog|Holiday backlog]]
+  - Created: *2008-04-21 11:20* by Adrian P
+  - Last Activity: *2008-04-25 10:45*
+  - Replies: 6
+- [[General Forum/MR|MR]]
+  - Created: *2007-11-19 15:15* by Mark Modesti
+  - Last Activity: *2008-04-23 0:06*
+  - Replies: 8
+- [[General Forum/DIT and GTD -- can they be integrated|DIT and GTD -- can they be integrated?]]
+  - Created: *2008-02-4 14:16* by David Drake
+  - Last Activity: *2008-04-18 1:34*
+  - Replies: 11
+- [[General Forum/How do I efficiently search my backlog (or limit the need)|How do I efficiently search my backlog (or limit the need)?]]
+  - Created: *2008-03-15 18:41* by Bryant
+  - Last Activity: *2008-04-16 12:23*
+  - Replies: 6
+- [[General Forum/One thing at a time|One thing at a time]]
+  - Created: *2008-03-11 15:15* by Lyudmila
+  - Last Activity: *2008-04-15 8:19*
+  - Replies: 6
+- [[General Forum/Next Actions moving to the next day -- should be a top of the list|Next Actions moving to the next day -- should be a top of the list?]]
+  - Created: *2008-04-14 14:12* by David Drake
+  - Last Activity: *2008-04-15 14:13*
+  - Replies: 3
+- [[General Forum/Thanks|Thanks]]
+  - Created: *2008-04-9 17:11* by Anne
+  - Last Activity: *2008-04-10 15:45*
+  - Replies: 2
+- [[General Forum/Question on Task Diary|Question on Task Diary]]
+  - Created: *2008-04-8 1:06* by Gerry
+  - Last Activity: *2008-04-10 12:32*
+  - Replies: 1
+- [[General Forum/Prioritising baclogs|Prioritising baclogs]]
+  - Created: *2008-04-4 16:39* by David C
+  - Last Activity: *2008-04-10 11:49*
+  - Replies: 2
+- [[General Forum/Why isn't DIT more present in the shops|Why isn't DIT more present in the shops?]]
+  - Created: *2008-04-2 20:24* by Nick
+  - Last Activity: *2008-04-9 15:15*
+  - Replies: 2
+- [[General Forum/Checklists as adjuncts to the Closed List|Checklists as adjuncts to the Closed List]]
+  - Created: *2007-11-17 20:14* by learning as I go
+  - Last Activity: *2008-04-5 15:23*
+  - Replies: 2
+- [[General Forum/Using Outlook as a task diary|Using Outlook as a task diary]]
+  - Created: *2006-11-2 3:57* by Carolyn
+  - Last Activity: *2008-04-4 11:35*
+  - Replies: 16
+- [[General Forum/Backlog of backlogs|Backlog of backlogs]]
+  - Created: *2008-03-14 22:59* by Anne
+  - Last Activity: *2008-04-3 22:11*
+  - Replies: 4
+- [[General Forum/More on DIT and GTD|More on DIT and GTD]]
+  - Created: *2008-03-14 1:35* by Gerry
+  - Last Activity: *2008-04-3 15:54*
+  - Replies: 5
+- [[General Forum/DIT and GTD How to make work for exceedingly busy people|DIT and GTD: How to make work for exceedingly busy people?]]
+  - Created: *2008-03-5 20:26* by David Drake
+  - Last Activity: *2008-03-14 16:23*
+  - Replies: 23
+- [[General Forum/Tasks that do not need to be done this week, but later...|Tasks that do not need to be done this week, but later...?]]
+  - Created: *2008-03-10 15:33* by David Drake
+  - Last Activity: *2008-03-10 16:21*
+  - Replies: 3
+- [[General Forum/ChecklistsSubordinate Closed Lists|Checklists/Subordinate Closed Lists]]
+  - Created: *2008-03-10 11:15* by Steve Wynn
+  - Last Activity: *2008-03-10 12:23*
+  - Replies: 1
+- [[General Forum/Task diary|Task diary]]
+  - Created: *2008-01-19 14:56* by SteveH
+  - Last Activity: *2008-02-29 19:04*
+  - Replies: 15
+- [[General Forum/Order of execution|Order of execution]]
+  - Created: *2008-02-14 14:13* by Joe
+  - Last Activity: *2008-02-15 22:43*
+  - Replies: 1
+- [[General Forum/How the 3 books fit with each other|How the 3 books fit with each other?]]
+  - Created: *2008-01-8 21:37* by Hannah
+  - Last Activity: *2008-02-15 16:08*
+  - Replies: 7
+- [[General Forum/Ways to increase resistance|Ways to increase resistance?]]
+  - Created: *2007-11-9 17:57* by Nick
+  - Last Activity: *2008-01-29 3:04*
+  - Replies: 28
+- [[General Forum/Separating work projects from personal projects|Separating work projects from personal projects]]
+  - Created: *2007-12-10 9:17* by Jonny
+  - Last Activity: *2008-01-27 10:14*
+  - Replies: 5
+- [[General Forum/Separating days|Separating days]]
+  - Created: *2008-01-23 14:57* by David C
+  - Last Activity: *2008-01-26 3:03*
+  - Replies: 2
+- [[General Forum/Moving from heavily managed role to complete freedom|Moving from heavily managed role to complete freedom]]
+  - Created: *2008-01-21 19:58* by Socrates
+  - Last Activity: *2008-01-22 18:14*
+  - Replies: 3
+- [[General Forum/Problems with Projects|Problems with Projects]]
+  - Created: *2008-01-10 11:02* by Steve Wynn
+  - Last Activity: *2008-01-17 16:37*
+  - Replies: 13
+- [[General Forum/Speed Reading. Experiences and courses|Speed Reading. Experiences and courses?]]
+  - Created: *2008-01-7 16:09* by Paul Martin
+  - Last Activity: *2008-01-8 14:46*
+  - Replies: 3
+- [[General Forum/Don't do it tomorrow, do it today|Don't do it tomorrow, do it today]]
+  - Created: *2007-12-27 10:54* by Andy
+  - Last Activity: *2008-01-7 3:32*
+  - Replies: 2
+- [[General Forum/Setting off on the Do It Tomorrow journey|Setting off on the Do It Tomorrow journey]]
+  - Created: *2007-12-17 14:16* by Howard T
+  - Last Activity: *2007-12-24 8:02*
+  - Replies: 3
+- [[General Forum/One Year Anniversary of No Backlogs! Thank You, Mark!|One Year Anniversary of No Backlogs! Thank You, Mark!]]
+  - Created: *2007-12-6 3:34* by learning as I go
+  - Last Activity: *2007-12-12 11:21*
+  - Replies: 5
+- [[General Forum/More than one Current Initiative|More than one Current Initiative]]
+  - Created: *2006-11-16 13:45* by Steve Wynn
+  - Last Activity: *2007-12-11 0:53*
+  - Replies: 5
+- [[General Forum/Anyone know of free Life Coaching resources Are there other ways to deal with deep resistance|Anyone know of free Life Coaching resources? Are there other ways to deal with deep resistance?]]
+  - Created: *2007-11-26 20:07* by Jon M
+  - Last Activity: *2007-12-3 17:27*
+  - Replies: 3
+- [[General Forum/Master List|Master List?]]
+  - Created: *2007-05-24 8:00* by Dave
+  - Last Activity: *2007-11-27 17:54*
+  - Replies: 6
+- [[General Forum/Keeping to Your Current Initiative Every Morning|Keeping to Your Current Initiative Every Morning]]
+  - Created: *2007-11-12 17:26* by Jon
+  - Last Activity: *2007-11-16 22:25*
+  - Replies: 2
+- [[General Forum/DIT across 2 jobs|DIT across 2 jobs?]]
+  - Created: *2007-11-2 20:56* by Jayne
+  - Last Activity: *2007-11-15 21:38*
+  - Replies: 3
+- [[General Forum/Least urgent first - guidance please|Least urgent first - guidance please]]
+  - Created: *2007-11-8 13:52* by Paddy
+  - Last Activity: *2007-11-15 15:52*
+  - Replies: 1
+- [[General Forum/How should I approach DIT after 'Get everything done'|How should I approach DIT after 'Get everything done'?]]
+  - Created: *2007-05-16 11:07* by Niel Crane
+  - Last Activity: *2007-11-10 21:57*
+  - Replies: 2
+- [[General Forum/DIT for administrativesupport positions|DIT for administrative/support positions?]]
+  - Created: *2007-03-7 7:15* by Chloe
+  - Last Activity: *2007-10-11 21:13*
+  - Replies: 4
+- [[General Forum/Another Title Due|Another Title Due?]]
+  - Created: *2007-10-8 20:21* by Neil Cumming
+  - Last Activity: *2007-10-9 11:10*
+  - Replies: 1
+- [[General Forum/Do It The Day After Tomorrow|Do It The Day After Tomorrow]]
+  - Created: *2007-09-4 9:03* by David C
+  - Last Activity: *2007-10-3 12:00*
+  - Replies: 1
+- [[General Forum/Doing email|"Doing" email]]
+  - Created: *2007-01-31 13:59* by Will Ross
+  - Last Activity: *2007-09-2 20:40*
+  - Replies: 6
+- [[General Forum/Above&Beyond as DIT Task Diary|Above&Beyond as DIT Task Diary]]
+  - Created: *2007-09-2 12:35* by Steve Wynn
+  - Last Activity: *2007-09-2 12:35*
+  - Replies: 0
+- [[General Forum/Am I getting it or missing it|Am I getting it or missing it?]]
+  - Created: *2007-08-29 18:02* by Rob Gourdie
+  - Last Activity: *2007-08-31 21:41*
+  - Replies: 3
+- [[General Forum/Paper everywhere|Paper everywhere]]
+  - Created: *2007-08-10 15:12* by David C
+  - Last Activity: *2007-08-13 16:43*
+  - Replies: 2
+- [[General Forum/Organisation of time as a musician|Organisation of time as a musician]]
+  - Created: *2007-08-1 20:22* by Simon
+  - Last Activity: *2007-08-4 9:51*
+  - Replies: 2
+- [[General Forum/Ratchet Effect Diet|Ratchet Effect Diet]]
+  - Created: *2007-07-8 12:04* by Wendy
+  - Last Activity: *2007-07-18 14:22*
+  - Replies: 2
+- [[General Forum/How do I properly close a backlog|How do I properly close a backlog?]]
+  - Created: *2007-06-7 20:44* by Bob
+  - Last Activity: *2007-06-8 17:54*
+  - Replies: 3
+- [[General Forum/Concentration versus little and often|Concentration versus little and often]]
+  - Created: *2007-02-18 11:56* by David C
+  - Last Activity: *2007-06-5 21:00*
+  - Replies: 3
+- [[General Forum/Done list|Done list]]
+  - Created: *2007-03-5 12:26* by David C
+  - Last Activity: *2007-05-16 14:51*
+  - Replies: 11
+- [[General Forum/How would you classify Do It Tomorrow|How would you classify Do It Tomorrow?]]
+  - Created: *2007-03-16 2:08* by Steve Wynn
+  - Last Activity: *2007-05-10 14:52*
+  - Replies: 13
+- [[General Forum/Sciral Consistency Software - Good for Routine Items|Sciral Consistency Software - Good for Routine Items]]
+  - Created: *2007-03-4 23:11* by Steve Wynn
+  - Last Activity: *2007-04-20 1:34*
+  - Replies: 2
+- [[General Forum/New Blog|New Blog]]
+  - Created: *2007-03-29 13:58* by SiFractusFortis
+  - Last Activity: *2007-03-29 13:58*
+  - Replies: 0
+- [[General Forum/Resistance Busters|Resistance Busters]]
+  - Created: *2007-02-4 17:25* by Pat Brown
+  - Last Activity: *2007-03-26 14:19*
+  - Replies: 8
+- [[General Forum/Effort effect|Effort effect]]
+  - Created: *2007-03-18 14:48* by David C
+  - Last Activity: *2007-03-18 15:42*
+  - Replies: 1
+- [[General Forum/Projects related taks|Projects related taks]]
+  - Created: *2007-02-13 19:18* by Alessandro Melchiorre
+  - Last Activity: *2007-03-8 8:49*
+  - Replies: 10
+- [[General Forum/Mind Manager mind mapping tool|Mind Manager mind mapping tool]]
+  - Created: *2007-02-8 22:18* by Ritchie Davies
+  - Last Activity: *2007-02-27 7:00*
+  - Replies: 1
+- [[General Forum/Streaking|Streaking]]
+  - Created: *2007-02-16 4:56* by Wendy
+  - Last Activity: *2007-02-17 19:07*
+  - Replies: 3
+- [[General Forum/How do you handle Errands with a Closed List approach|How do you handle Errands with a Closed List approach?]]
+  - Created: *2007-01-6 2:22* by Steve Wynn
+  - Last Activity: *2007-02-11 20:00*
+  - Replies: 10
+- [[General Forum/List of Current Initiatives|List of Current Initiatives?]]
+  - Created: *2007-02-1 13:32* by Rainer
+  - Last Activity: *2007-02-2 14:59*
+  - Replies: 1
+- [[General Forum/Web 2.0 and Doing It Tomorrow|Web 2.0 and Doing It Tomorrow]]
+  - Created: *2007-01-27 8:09* by Buzz
+  - Last Activity: *2007-02-1 23:30*
+  - Replies: 2
+- [[General Forum/Actions involving other people on To Do Lists|Actions involving other people on To Do Lists]]
+  - Created: *2007-01-26 14:10* by Catherine
+  - Last Activity: *2007-01-26 18:59*
+  - Replies: 2
+- [[General Forum/Reading the DIT book|Reading the DIT book]]
+  - Created: *2007-01-25 18:17* by Rainer
+  - Last Activity: *2007-01-26 13:28*
+  - Replies: 2
+- [[General Forum/The gap between best practice and good habits.|The gap between best practice and good habits.]]
+  - Created: *2007-01-24 16:05* by Dave
+  - Last Activity: *2007-01-26 12:25*
+  - Replies: 3
+- [[General Forum/When the free time gets booked|When the "free" time gets booked]]
+  - Created: *2007-01-18 11:40* by Juman
+  - Last Activity: *2007-01-18 12:27*
+  - Replies: 1
+- [[General Forum/Task DiaryNotesSupoort materials|Task Diary/Notes/Supoort materials]]
+  - Created: *2007-01-11 18:53* by ms
+  - Last Activity: *2007-01-11 21:04*
+  - Replies: 1
+- [[General Forum/Task manager on Palm|Task manager on Palm]]
+  - Created: *2007-01-4 13:20* by TimVS
+  - Last Activity: *2007-01-9 7:30*
+  - Replies: 4
+- [[General Forum/Scheduled Breaks|Scheduled Breaks]]
+  - Created: *2006-12-18 20:02* by Pat Brown
+  - Last Activity: *2006-12-28 16:11*
+  - Replies: 3
+- [[General Forum/Clearing Backlogs|Clearing Backlogs]]
+  - Created: *2006-10-10 11:52* by Nicky Perryman
+  - Last Activity: *2006-12-22 17:18*
+  - Replies: 10
+- [[General Forum/Fun|Fun?]]
+  - Created: *2006-12-4 19:11* by Dave
+  - Last Activity: *2006-12-13 9:19*
+  - Replies: 2
+- [[General Forum/overcommitted|overcommitted]]
+  - Created: *2006-12-9 6:18* by sharkey
+  - Last Activity: *2006-12-9 9:52*
+  - Replies: 1
+- [[General Forum/Paper Tiger|Paper Tiger]]
+  - Created: *2006-12-1 17:29* by Lucy
+  - Last Activity: *2006-12-1 17:29*
+  - Replies: 0
+- [[General Forum/Any place to order the book in the US|Any place to order the book in the US]]
+  - Created: *2006-11-16 4:27* by Andrew C
+  - Last Activity: *2006-11-29 2:50*
+  - Replies: 2
+- [[General Forum/Tips for getting through your list everyday|Tips for getting through your list everyday]]
+  - Created: *2006-11-7 19:20* by Sharky
+  - Last Activity: *2006-11-21 10:21*
+  - Replies: 2
+- [[General Forum/Efficiency Question|Efficiency Question]]
+  - Created: *2006-11-14 22:55* by Joe Dirt
+  - Last Activity: *2006-11-16 14:50*
+  - Replies: 1
+- [[General Forum/Time Management downloads|Time Management downloads]]
+  - Created: *2006-11-13 17:45* by Wendy
+  - Last Activity: *2006-11-16 0:16*
+  - Replies: 2
+- [[General Forum/Difficulties|Difficulties]]
+  - Created: *2006-11-9 16:32* by Silvia
+  - Last Activity: *2006-11-13 18:11*
+  - Replies: 2
+- [[General Forum/Faster|Faster?]]
+  - Created: *2006-11-8 0:50* by Guest
+  - Last Activity: *2006-11-8 20:43*
+  - Replies: 1
+- [[General Forum/Grouping things by like tasks|Grouping things by like tasks]]
+  - Created: *2006-10-30 10:31* by Nicky Perryman
+  - Last Activity: *2006-11-7 23:36*
+  - Replies: 1
+- [[General Forum/I think I'm a hard case|I think I'm a hard case]]
+  - Created: *2006-10-10 13:30* by Call me Nena
+  - Last Activity: *2006-11-5 17:26*
+  - Replies: 6
+- [[General Forum/coaching|coaching]]
+  - Created: *2006-10-27 2:56* by Ged
+  - Last Activity: *2006-10-27 23:15*
+  - Replies: 2
+- [[General Forum/Welcome!|Welcome!]]
+  - Created: *2006-09-29 0:49* by Mark Forster
+  - Last Activity: *2006-10-24 20:21*
+  - Replies: 4
+- [[General Forum/Other people|Other people?]]
+  - Created: *2006-10-20 18:10* by Hannah R
+  - Last Activity: *2006-10-23 22:17*
+  - Replies: 7
+- [[General Forum/2 versions of DIT|2 versions of DIT?]]
+  - Created: *2006-10-20 5:48* by Sharky
+  - Last Activity: *2006-10-20 9:55*
+  - Replies: 1
+- [[General Forum/New Website|New Website]]
+  - Created: *2006-10-2 12:55* by Christine Watson
+  - Last Activity: *2006-10-16 12:13*
+  - Replies: 8
+- [[General Forum/Journal writing|Journal writing]]
+  - Created: *2006-10-11 13:51* by Mike Brown
+  - Last Activity: *2006-10-11 15:37*
+  - Replies: 1

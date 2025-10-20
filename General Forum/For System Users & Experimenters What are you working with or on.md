@@ -1,0 +1,845 @@
+---
+id: forumpost2449893
+title: "For System Users & Experimenters: What are you working with or on?"
+date: 2014-12-15 5:08
+author: Michael B.
+url: http://markforster.squarespace.com/forum/post/2449893
+---
+
+# For System Users & Experimenters: What are you working with or on?
+
+**Author:** Michael B.
+**Created:** 2014-12-15 5:08
+**Last Activity:** 2015-01-31 15:50
+
+---
+
+## Original Post
+
+*2014-12-15 5:08*
+
+...
+
+---
+
+## Reply by learning as I go
+
+*2014-12-15 14:03*
+
+Hi Michael B  
+This a great question.  
+I'm still using my weekly version of DIT.  Daily I choose a WILL DO list extracted from my weekly WILL DO list.  I also add other tasks/jobs that I want to keep in my active concerns.  These are optional to dos.  
+  
+To actually get my stuff done, I use any coping strategy that works against the resistance. I use different strategies for actual physical disabilities or after surgeries, pain, illogical resistance, hesitant to make a decision for whatever reason. Mark and the regulars have helped me to create a good arsenal of resistance busters.
+
+---
+
+## Reply by Daneb
+
+*2014-12-15 15:42*
+
+I am still using "system" I devised during my "start from zero" experiment. It is not system with strict rules, rather a pool of helpful methods/hints, which I choose intuitively + using Things app more or less according to its "factory settings" (Today, Scheduled, etc tasks)   
+  
+[http://markforster.squarespace.com/forum/post/2324184#post2351154](http://markforster.squarespace.com/forum/post/2324184#post2351154)  
+  
+It has been longest time I use one approach without change.
+
+---
+
+## Reply by learning as I go
+
+*2014-12-15 16:29*
+
+Hi all  
+I forgot to mention that in addition to my MITs and other concerns to keep in mind, I do my recurring stuff outside the system.  If it's not a daily minimum requirement, it's added to my fake deadlines.  House Clean, Bills Current, Dog grooming, Auto care/gas up, Normal Inboxes peeked at for possible time bombs or unexpected emergencies (monthly purge), etc. I either wait for the day that it's (fake) due or I use little and often to do it ahead of time or to cut down on the work left for that day.  
+  
+The key for all of it is to always keep it doable and current enough.  That allows for flexibility and unfettered free time.  Staying current enough or slightly ahead overall allows for the flexibility and peace of mind that nourish the other quality of life activities.
+
+---
+
+## Reply by Mark Forster
+
+*2014-12-15 17:19*
+
+I've been using a system on and off for several months now which I developed for my forthcoming book "Secrets of Productive People".  
+  
+I set out to give it the following characteristics:  
+  
+Simplicity – there should be little or no system overhead  
+  
+Drawing Power – it should draw you into your work and overcome procrastination and resistance.  
+  
+Thoroughness – it should encourage work to completion.  
+  
+Self-Limiting – it should restrict you to what you can actually do in the time you have available during the course of the day. It should not result in long lists of undone work, half-done projects or backlogs. Instead it should require you to consider carefully how many commitments you are actually able to find time for.  
+  
+I added some additional requirements as I progressed with the design:  
+  
+- Basic daily routines should be under control  
+- Tasks should be actioned quickly and systematically  
+- Big projects should be given adequate time.  
+  
+It seems to have achieved what I set out to get it to do.
+
+---
+
+## Reply by Christopher
+
+*2014-12-15 22:26*
+
+I am using FV with Daneb's today list hack. This in order to have to look at the calendar only once per day.  
+  
+I was successful with FV when I tried it first and it has an unbelievable power to clear backlogs or very long lists. But I never felt true resonation with it, mainly I think because of choosing more than one task.  I know we can do better and I know there is a lesson in there for me to learn.  
+  
+So my current goal is to have a long successful run with FV that is also emotionally fulfilling.
+
+---
+
+## Reply by Austin
+
+*2014-12-16 1:19*
+
+Mark,  
+  
+Now all you are missing is beta testers to confirm it works for others or uncover challenges from different types of work environments. Just say the word. :)
+
+---
+
+## Reply by Gerry
+
+*2014-12-17 14:52*
+
+I am using a new method I call forward motion time management. I am using a steno notebook for it. I am also trying to cut down on the clutter associated with notes so I have gone away from a single notebook with to do and notes as it got too cluttered quickly. The system is simple and is described here. Thanks Gerry  
+  
+[http://simpletimemanagement.blogspot.com/2014/10/forward-motion-time-management.html?m=1](http://simpletimemanagement.blogspot.com/2014/10/forward-motion-time-management.html?m=1)
+
+---
+
+## Reply by matthewS
+
+*2014-12-17 23:45*
+
+A list from which I select several items to work on. And only focus on them. Once done, select a few more items from list.  
+  
+The list is time bounded. Such as what I want to get done today. This obviously describes many methods found on this site.  
+  
+I'm mashing this with what learned from Zig Ziglar goal setting, of have around 4 goals that do something on every day.  
+  
+And also for longer term planning, to have longer TIME bounded lists. So that what goes on my list for today, is from a list of what to do this week. And that from a month list. On up. Also I find I need to go down as well. As I have difficulty staying on focus. So now might have a list of what will get done in the next hour, 2 hours, this afternoon. Each list being time bounded.
+
+---
+
+## Reply by Austin
+
+*2014-12-18 0:20*
+
+I'm doing an experiment that is somewhat inspired by Daneb's two experiments he's described here, including his recent "Start from zero experiment."  
+  
+Basically, I'm keeping my methods as simple as possible (starting with no system at all) and adding only one element at a time in response to a genuine need. The idea is to use only methods that solve a real problem I actually have, rather than including over-engineering that I don't really need to get my work done well.  
+  
+I started with no system, and so far have added a simple list in response to the genuine need that I was developing stress that I might forget things. This is not an "everything" list - just things I feel a need to write down - things I will do very soon. I added the element of dividing this list into one for home and one for work, in response to a genuine need to keep the categories separate in my head to avoid clutter and confusion.  
+  
+I anticipate I may end up adding simple daily habit tracking (e.g., exercise, reading), a few project-specific lists in a notebook, and maybe an occasional, as-needed, rough daily plan. However, I am not going to add any of these elements - or any other elements - until I run into an actual problem that requires one of these elements to solve it. I am not allowed to add anything to my experimental system that is not a response to a genuine need. Those are the rules.
+
+---
+
+## Reply by nuntym
+
+*2014-12-18 18:33*
+
+@ Gerry: I tried reading your TM's description in the link, but it was one wall of text.  
+  
+Anyways, still using CAF4 using my smartphone,  
+  
+[[General Forum/Context-AF4|http://markforster.squarespace.com/forum/post/2446303]]  
+  
+I really like how it is, the pressure to finish up the Closed List (and thus harder tasks) quickly is there but the pressure is not as bad as AF4-3T, i.e. to the point that it builds resistance to even working on the list.  
+  
+Also, the system being context-driven gives it the greatest flexibility I have ever seen on a TM system, greater than even DWM2.  Because of this, it is unparalleled as a grass catcher: all my projects' tasks are in it, even grocery and shopping items, because anytime I can just group them up.  Indeed, I use it as a "brain dump" like what was encouraged in GTD.  Even daily and weekly goals (labeled as such) are in it. I have even used the system for step-by-step tasks that needed planning like for example fixing that damned insurance claim I had a few weeks ago.
+
+---
+
+## Reply by Melanie Wilson
+
+*2014-12-18 20:25*
+
+Gerry, your approach sounds like AF1, with no dismissal? Is that right?  
+  
+Mark, your new approach sounds intriguing as always.   
+  
+I am still using ToDoist and Timeful, but am going to give the 7 Minute Life Planner a try in the new year. It helps you keep your 90-day goals in mind as you process tasks and includes 5 tasks you'll complete before 11 each day.   
+  
+The other change I've made that I really like so far is I've been more firm about assigning tasks to days. Rather than doing a mish-mash of tasks or trying to do a little bit of everything every day, I'm focusing on one area a day. So Thursdays are blog days, for example. I really like feeling that I can dig in and finish things. Doing lots of different kinds of tasks in a day always leaves me wanting and feeling unaccomplished, even though I like the variety.
+
+---
+
+## Reply by Mark Forster
+
+*2014-12-18 22:49*
+
+nuntym:  
+  
+I had another read of your original post about CAF4 and it sounds intriguing. I might give it a try.
+
+---
+
+## Reply by Gerry
+
+*2014-12-19 0:00*
+
+Nuntym. I will check the link later it is blocked at work.   
+  
+Melanie. It is just a way of processing a to do list but technically I would say two differences. No dismissal and you don't rewrite a task again forward motion is completing a task and adding the next logical task you need to do. I find it keeps me moving projects and life forward.    
+  
+Thanks for checking it out.   
+  
+Gerry
+
+---
+
+## Reply by Gerry
+
+*2014-12-19 5:18*
+
+Here is a link to to a word doc of Forward Motion Time Management.  The blog is formatting strangely, since I am not really keeping it up these days.  
+  
+Thanks  
+  
+[http://app.box.com/s/lvm84pfmm3n8pw2yrp10](http://app.box.com/s/lvm84pfmm3n8pw2yrp10)
+
+---
+
+## Reply by Mark Forster
+
+*2014-12-19 8:12*
+
+nuntym;  
+  
+Giving your system at [[General Forum/Context-AF4|http://markforster.squarespace.com/forum/post/2446303]] a spin at the moment, and so far really liking it.  
+  
+One point on the instructions: is para 2b really necessary? Since every Current List needs something from the Old List (otherwise the Old List is dismissed) why not just select your "root task" from the Old List? Para 2 would then read:  
+  
+"2.Scan the Closed List. If you find a task that stands out in the Closed List, mark it with a heavy dot, then look for other tasks in both the Closed and Open Lists that seem to answer the question, "What other tasks are in context with my current task?" Mark these other tasks with heavy dots also. These marked tasks then become our Current List. Go to Step 3 below.  
+  
+"If you cannot find even one same-context task from the Closed List, dismiss the Closed List (everything above the line drawn before) and close your Open List with a line at the end, making it your new Closed List. Repeat the instructions in this paragraph"  
+  
+------------------  
+  
+As well as the obvious resemblance to AF4, the system reminds me of FV but with a wider choice of "root tasks" and a more flexible way of handling the other tasks.
+
+---
+
+## Reply by Vegheadjones
+
+*2014-12-19 11:52*
+
+Hi,  
+  
+Although I have been modifying and tweaking some tools and some "rules" my system has remained the same over the past four months. My daily driver is a spreadsheet. I begin every day with a smema list of three activities that come from my head. I cross check the smema list with a short list of activites in progress. I time box, in five minute increments. If an item on smema is new i work it for five minutes, next time around ten minutes, etc. If it is an activity in progress I work in it for the next time box in the next n+5 increment that i left off with. This has really helped me ensure that work in progres gets done quickly.  
+  
+After I run out of top of my head activites to add to the smema list, one of the activities I add is to work through my other lists, work in progress, work that has hard deadlines, projects I want to work on this week, one off tasks, my larger project list, email inbox. Same rules apply, Anything I add from these lists go on the big three that I work off of, never more than three.  
+  
+I do promote and demote off the big three list as context warrants. I often randomize to decide which of the big three I will work on next. If I am doing my prioritization and time boxing correctly, the most important things to do are work in progress and I work on them longer, newer items are improtant but less so and I work on them for less time in a given day. If I am in a zone on a item I will certainly work past a time box.   
+  
+I used to (until last week) use Outlook to manage my big list using linnenberger principles (mentioned elsewhere on this forum). I moved to onenote and a project based list, that is less overhead and more solid work is getting done.  
+  
+With this method I have a list of only three things to choose from, but during the day I promote and demote things on and off the smema list as context warrents, keeping the list fresh.  
+  
+One measure of success for me, I decided to limit my work in progress list to no more than 20 items, but that has not been a problem, I have been finishing work well before that limit.
+
+---
+
+## Reply by nuntym
+
+*2014-12-19 16:17*
+
+Mark: "is para 2b really necessary? Since every Current List needs something from the Old List (otherwise the Old List is dismissed) why not just select your "root task" from the Old List?"  
+  
+I did originally consider this rule before settling on steps 2, 2a,and 2b. I eventually decided against it because I thought that increasing one's flexibility with choosing the "root task" (I like that term btw Mark, thanks!) will eventually help in adding more "current" tasks from the closed list. Fortunately, real life showed this to be the case for me.   
+  
+Here is a recent example: I have a childish mild phobia with going to the barber, so whenever this is in my task list it will be pushed further and further back. A few days ago the task "have haircut" was in the Closed List and of course I keep on passing over it when I scan. But then in the Open List I selected "buy presents" and while I was looking for in context tasks I selected the haircut task because, heck, why not, I'd be outside already.  
+  
+Thanks for checking out my system, Mark,and although I did not use FV much, I guess it does look a little like FV.
+
+---
+
+## Reply by GMBW
+
+*2014-12-19 17:46*
+
+I'm keeping my tasks in task lists titled whatever I want them to be titled (Shopping, Grocery, Laundry, Home, Work, Computer Stuff, Goal for this week, Project XYZ etc.).   
+  
+I'm reviewing Goals and Projects on a frequent basis, breaking down what I want to break down. The smaller the better but not over planning or micro managing.  
+  
+On a daily basis, I select what I want to do, postpone, or drop. Bearing in mind, 'do' refers to things I will do today. 'Postpone' for things I can't do today/I'm unsure about. And 'drop' for things that are irrelevant, stale, duplicated etc.  I try to drop/delete things liberally  
+  
+I make quick decisions about each task one by one to either do, postpone or drop.   
+  
+For tasks that I'll do, I commit to work on this. Sometimes, I do smallest to largest. Sometimes, I prioritize. Sometimes, I do it random. The goal is to do as many tasks you committed to as possible. If I complete all the tasks, I simply round up another set of tasks to do.  
+  
+--------  
+  
+Everything above is what works for me and this is exactly what worked before I looked at all tasks through the lens of task management/time management systems.   
+  
+Accountability/Eustress:  
+  
+To keep a driving force and something to constantly push me to do more things and more of the right things I track how many things I do and what things I do.I use Beeminder for a 'must do goal' and 'completed tasks goal'.    
+  
+Must do goal:   
+Set  a 'do more' goal of 7 Must do tasks each week. Start by making a committment to do any task for tomorrow. If you do the tasks submit a 1, if you don't submit a 0. repeat with the new commitment. Example: On Saturday, I will Call John about xyz. If on Saturday night, this was done submit a 1 otherwise submit a 0.  The must do goal can be simple or complex, important or not. But keep the momentum and gradually, you'll begin taking it seriously and selecting critical/complex tasks to do.  
+  
+Completed tasks:  
+Set an 'odometer goal' that keeps track of the number of crossed out tasks in your notebook/completed tasks in your digital task list. Set a rate (i.e. 10 tasks/day, 70 tasks/week etc.).   
+  
+For both of these goals, I've pledged money $5 each to not derail and you can adjust your goal rates as you see fit without weasling out.  Beeminder constantly keeps me accountable and pushes me to do more things AND more of the right things. Also, anytime I even consider postponing/procrastinating I just compare it to my pledge. (i.e. is not calling John about xyz really worth losing my $5 pledge?)
+
+---
+
+## Reply by Ryan Freckleton
+
+*2014-12-19 18:36*
+
+I'm working on a tweaked version of "Spinning Plates". The rough edge (for me) that I was running into was a significant amount of resistance to the entire system.  
+  
+So far I've tried two flavors: work on tasks in a random order (using a random number generator), work on tasks in any order (a-la closed list).  
+  
+So far the closed list approach to be working well. I'm using an implementation in Trello with various columns and color coding to keep track of task state.  
+  
+It's been pushing me to clarify what my goals for tasks are, which is highly useful for me.
+
+---
+
+## Reply by ubi
+
+*2014-12-23 0:00*
+
+I'm still going strong with my MoT system –  
+  
+[[General Forum/Morsels of Time (MoT)|http://markforster.squarespace.com/forum/post/2316266]]  
+  
+It's been about 8 months, which is the longest I've stuck with one system, I think.   
+  
+I still use 15-minute slots ('morsels') on my four at-office work days, 30-minute slots on my one at-home work day, and 1-hour slots on weekends.  
+  
+My main (frequent) failing is not completing my evening checklist, which results in a more hectic start of the next day. I also often go completely off-list on the weekends, which is okay sometimes (I tell myself).
+
+---
+
+## Reply by Jacqueline
+
+*2014-12-24 23:24*
+
+I use a weekly paper daytimer with sections for work and personal.  I use those for my master list and the hours part for my daily list (not very big since 50% of the job I'm on is reactionary).    
+It's actually quite similar to Andreas' DSAF but use a weekly closeout.  Turns out I don't need to force dismissal on the earliest items because they're at the top of the list and so get extra attention.  And I hate re-writing stuff I haven't even touched...    
+Have scheduled cleaning by day but am "allowed" to just touch it for only a couple of minutes per task if I'm busy that day doing something else.  It's sort of getting to be a habit, but suspect I will always have problems with this kind of maintenance stuff - until both kids are gone and it's just me to worry about magical messes that materialize at will.  I will likely feel sad when that day comes.
+
+---
+
+## Reply by learning as I go
+
+*2014-12-25 1:46*
+
+Hey Jacqueline!  
+  
+It's so good to see you again!  I hope you and yours (including Sparky) have a fab holiday!  
+  
+Best wishes to all this holiday season!
+
+---
+
+## Reply by Jacqueline
+
+*2014-12-28 1:02*
+
+Sigh.  I wrote a super big reply of my appreciation for AF.  Oh well.  
+  
+Vckie - hope all is well with you and Missy!
+
+---
+
+## Reply by Jupiter
+
+*2014-12-29 18:10*
+
+Hi Jerry  and all !  
+Merry christmas and Happy new year 2015 for each of you and  your Family.   
+  
+I just wanted to add something about the excellent jerry's post   
+"I am using a new method I call forward motion time management. I am using a steno notebook for it. I am also trying to cut down on the clutter associated with notes so I have gone away from a single notebook with to do and notes as it got too cluttered quickly. The system is simple and is described here. Thanks Gerry  
+  
+[http://simpletimemanagement.blogspot.com/2014/10/forward-motion-time-management.html?m=1](http://simpletimemanagement.blogspot.com/2014/10/forward-motion-time-management.html?m=1)  
+  
+I am trying it and find it very easy. It is very near AF and Jane westman system [http://www.inc.com/magazine/19960901/1807.html](http://www.inc.com/magazine/19960901/1807.html)  
+  
+I found 3 tips which makes the system faster and easier I wanted to share with you  
+- One is to make an actionnable project list at the end of your notebook and number it  
+- One is at night to close your list with the next date  
+ie Tusday 30 th ----------  
+- One is to add the number of the project list to see at a glance what's the project about.   
+  
+It makes easier the list.   
+It is clearer   
+It is efficient  
+  
+of course all task must be actionable and at a short term
+
+---
+
+## Reply by Alan Baljeu
+
+*2014-12-30 3:00*
+
+I'm not understanding what's interesting about Gerry's system. Specifically the task system, as far as I gather it's just:  
+1 list, write tasks on it.  Get specific.  
+When you finish a task, write a followup task at the end.  
+  
+Did I miss something?
+
+---
+
+## Reply by Jupiter
+
+*2014-12-31 10:58*
+
+@Alan.   
+"1 list, write tasks on it. Get specific. When you finish a task, write a followup task at the end.  
+"  AF is like that, FV is idem, Jane westman also and I could enumerate many others like this.   
+For what I got, is : All are about acting systems.   
+  
+What I like about them is the simplicity and the addictive processing. The way it uses intuition and following projects. I dont know what new system MF is working on but sure I guess it will be something similar.
+
+---
+
+## Reply by Alan Baljeu
+
+*2014-12-31 12:33*
+
+No that doesn't answer. I meant literally what i wrote seems to be actual totally the rules; and for all the talk of projects, i did not find any instructions for managing them. Did i miss something?
+
+---
+
+## Reply by Jupiter
+
+*2014-12-31 18:01*
+
+"what i wrote seems to be actual totally the rules" yes I agree.   
+  
+About project Some system like GTD ask to group all tasks in a project. From what I got he says that "A project is nothing more than a series of tasks designed to accomplish an outcome" so the project's tasks can be dispersed in the list the system will manage it, like in FV or AF 1 and so on...   
+  
+What i found is that like in GTD it is better to make a project list and number them. Then you can report the projects number besides the tasks. When I work on a project I just read the numbers it goes faster and it is easier to follow it.   
+  
+What he also says is that it is better to put the next action at the beginning of he task. I also found it easier to do things. Also he says that the list must be about actionable tasks not larger outcomes and each tasks must be dated. At last about notes and details they must go in a az filling system.   
+  
+The system is not revolutionary. it is near GTD, it is near MF as well. It is near what Jane wrote years ago... but it works. MF systems works too.   
+  
+What I like about it (and them) is the freedom it gives. Obeying to rules is making efforts and is for me simply exhausting. I like simplicity. I like easy systems I still love AF for this . After years Of GTD I can declare that The system is too complicated for my way of thinking. I can do and act with a better result without all this coercion. But I still use the 5 steps because they are in my way of doing my stuff even if I simplified a lot of GTD.   
+  
+For me life is too complicated. people sometime too :-) Things are in fact very easy. There is only 3 rules act , act and act. the system must only be there as a reference about things not to block us in our imagination or productivity.   
+  
+I dont know what you found Mark about the genious productivity system and I really hope to read it asap but I guess that in fact all these great people had a clear mind about things and systems they used to manage theirs life had surely to be simple and easy.  Isnt'it ?
+
+---
+
+## Reply by Hail2U
+
+*2015-01-3 1:06*
+
+Right now I'm going back to Cal Newport's method of scheduling tasks to certain times of day. Dramatic boost in productivity and focus to me. I honestly can't fathom why I stopped using it - it blows any other system I've used out of the water.
+
+---
+
+## Reply by learning as I go
+
+*2015-01-3 12:06*
+
+Hi Hail2U  
+Scheduling your work is hardly new or novel. That's what my dad taught me in the mid 1950's which was what he was taught sometime around 1920 when he started school, had to do his farm chores, church and community obligations, etc.   
+  
+For people who are challenged by almost debilitating resistance, Mark's principles, methods and work arounds are a Godsend.  Even if I didn't have physical  and mental challenges, I'd still use lots of what I learned through Mark and the posters.  The same work gets done every day with far less anxiety and effort.
+
+---
+
+## Reply by nuntym
+
+*2015-01-3 16:56*
+
+@Alan,  
+  
+From what I understand Gerry's system seems to be one project per notebook, kinda confused too though.if that is what it means.  
+  
+Anyways, still using CAF4.  Simple projects are handled like a dream using it.
+
+---
+
+## Reply by Gerry
+
+*2015-01-3 17:31*
+
+Jupiter, thanks for reading the post.  Alan, yes it is a very simple system.  As far as interesting, it is interesting to me because of its simplicity and the fact it works for me.  As with any time management system if you connect with it and it works that is what matters.    
+  
+To be clear on the system, it is one notebook for everything so all projects are in this one notebook.  Years ago I advocated new notebooks for projects, I no longer do this as one works much better and is easier.  
+  
+I too read the Jane W article years ago and was impressed with how someone with so much on their plate could use a simple system to keep track of things and get lots accomplished.    
+  
+I think the key is "one place" where you can see everything.  
+  
+Gerry
+
+---
+
+## Reply by Jupiter
+
+*2015-01-3 18:49*
+
+@jerry   
+I think the key is "one place" where you can see everything.  
+  
+Yes indeed. Whatever the system is this is really the key for me.   
+I tried digital, heuristic sheme, mf systems  
+Whatever i use when all is in one place it s ok.
+
+---
+
+## Reply by Melanie Wilson
+
+*2015-01-7 19:19*
+
+Ubi,   
+  
+I am interested in your approach. I consistently find that I run out of gas for following the schedule by day's end. I am trying to give myself free time beginning at 8 pm, but even that may not be enough. The other problem I have is constantly rescheduling what is on my Timeful calendar. I have appointments on my calendar and I have my routine. But once my discretionary task time starts, I could absolutely use SMEMA. That makes so much sense really. If I never scheduled more than 45 minutes into the future, I think I could avoid the constant rescheduling because tasks take too long and I could maintain motivation--because SMEMA is motivating for me. I would pull tasks from my ToDoist list for the day. I would add fun tasks too which I think is why I run out of gas now. Very excited to try this! I think it will work beautifully with Timeful (which automatically saves what you did to your calendar).
+
+---
+
+## Reply by MartyH
+
+*2015-01-8 12:59*
+
+I've been using FV just about since it was announced.  For the most part, I think I just follow the rules.  They are so simple, it's just automatic.  I usually have a lot of tasks open (45-65) some of which are ongoing and others are projects.  Some tasks are grouped on a Post-It note and it moves around with the task on the list.  
+  
+This has only been effective at work.  At home I tend to be lazy.  I've tried various things including all of Marks various systems.  Still lazy.  It doesn't help constantly being overloaded at work without a viable alternative.
+
+---
+
+## Reply by Paul MacNeil
+
+*2015-01-12 14:43*
+
+I'm still devoted to the random method, but I combine it now with FV. When I select a task at random, before working on it, I move forward in the list and ask the FV question: what do I want to do before I do x? I read through the list, preselecting items according to the FV algorithm. When I reach the end of the list, I just go to the beginning of the list, preselecting items (with a dot) until I reach the starred item (the random one). Then, I work the list backwards from the star until I reach the star again, work on that, then pick another random item.    
+  
+What's been happening so far: first thing in the morning, I usually have 4 or 5 FV items, then it's pure random for the rest of the day. On Mondays, for example, I have to get the garbage out by 7:30.   
+  
+I just thought of this, but it might allow dismissal as well. If I get to the random item and just don't want to do it, I highlight it for dismissal and dismiss it the next time it comes up randomly (if I still don't want to do it).   
+  
+The principal at work for me is that, in an ideal world, if I use the random list on a daily basis, everything will be done ahead of time. Of course, that doesn't always happen, for two reasons: either my input is greater than my output or I have too many public commitments, meetings and appointments and I don't have time to do the kind of work that is on my list and deadlines start to loom. Either way, FV is a kind of safety valve to help me keep up. And it works for me!
+
+---
+
+## Reply by Mark Forster
+
+*2015-01-12 17:41*
+
+Paul MacNeil:  
+  
+<< I'm still devoted to the random method, but I combine it now with FV. >>  
+  
+That's a very interesting idea. How long have you been doing this for?
+
+---
+
+## Reply by ubi
+
+*2015-01-12 18:31*
+
+Melanie,  
+  
+You wrote: "I consistently find that I run out of gas for following the schedule by day's end. I am trying to give myself free time beginning at 8 pm [. . .]"  
+  
+I also struggle with getting *anything* done after a certain point in the evening.  I read some advice recently about scheduling everything, but at different time scales.  I think it makes sense, but will contemplate a bit more before writing a new post about it.   
+  
+I did occur to me, however, that it makes sense to split the (work-)day into roughly four quarters, say Dawn, Morn, Aft, Eve [where the middle two correspond to time at the office], and then consider how many tasks are reasonable to consider within each quarter. For me, having more the a handful of Eve tasks is a recipe for failure (unless they're fun activities). Presently, I am mainly focusing on running my evening checklist. It only takes about 15 minutes, but sets me up much better for the next day.  
+  
+I think I'll post another survey question about when people on this forum use their systems, in terms of hours per day and days of the week. . .
+
+---
+
+## Reply by Paul MacNeil
+
+*2015-01-12 19:02*
+
+I've only been combining the random method with FV since the beginning of the new year.
+
+---
+
+## Reply by Paul MacNeil
+
+*2015-01-23 2:38*
+
+Some observations about combining FV and Random:  
+When I used FV or Random exclusively, I confronted two problems. First, the random method could not handle close deadlines. If a deadline looms, as they often do, I can't risk that the task will come up randomly, so I have to drop the list and do the task, which is fine, but when I return to the random list I end up with a bit of nagging in the back of my mind that I "should" be working on something closer to a deadline. Otherwise, random was amazing in its ability to eliminate resistance to tasks.   
+Second, the problem with FV was resistance. Over time, I felt strong resistance to the whole list, and just didn't want to do anything. I got tired of making decisions about tasks, asking which one I wanted to do.   
+How does combining random and FV solve my two problems? (1) Deadlines are covered when I scan the list using the FV algorithm. (2) Resistance is eliminated, because amazingly, the only things that come up on the FV portion of my technique are things that I actually really want to do, including deadline stuff. In other words, random seems to bring out the full flowering of FV while FV protects "random" from missing important deadlines and urgent items. It gets better: in actual fact, only rarely now have I felt the need to use FV, and then it is only for one or two items. My tasks are now almost resistance free.   
+Some data: Oldest task, Jan. 9, next oldest task, Jan 18, total tasks, 24. I am a full time pastor, teaching a university course in world religions, just completed my minor comprehensive exam for my PhD and was elected chair of our local school board in December (25,000 students and a 250 million dollar budget). And I feel great and on top of everything!!!  
+I can only describe FV and Random as elegant and liberating and very effective for me. Just had to share that.
+
+---
+
+## Reply by Mark Forster
+
+*2015-01-23 9:59*
+
+That's a very impressive testimonial, Paul. I shall have to put a task on my present list "Try Out Random FV"!
+
+---
+
+## Reply by David Coyer
+
+*2015-01-23 16:04*
+
+Hi Paul,  
+  
+I have been trying out your method for the past week with great success as well. My all time favorite Forsterisms are:  
+1. AF  
+2. Random  
+3. FV  
+  
+I love how you have combined the best of 2 and 3. Getting the nagging "urgent" items out of the way and then letting random take over is wonderful. Thanks for sharing.
+
+---
+
+## Reply by Mark Forster
+
+*2015-01-23 17:01*
+
+Paul:  
+  
+One question:   
+  
+From reading your description of using FV/Random, I understand that you don't automatically use the FV part of the method for every randomly selected task, but instead only use it on occasions. Do you have any rule about this, e.g. use FV for the first two random tasks of the day only? Or do you just leave it to how you feel at the time?
+
+---
+
+## Reply by Paul MacNeil
+
+*2015-01-23 22:29*
+
+Mark: Great question, now that I think of it, I actually do an FV type scan of all my tasks after each random selection, its just that usually, nothing stands out. Which is interesting - this actually depends on how relevant or useful the randomly selected task is. I throw everything at the list, and if I select something randomly that I could care less about, I'll have a much more active and fulsome FV list. Then as I work back to the randomly selected task, if I still don't feel like doing it, I'll put it on notice for dismissal, a la AF1. This doesn't happen often, usually I do something on it just to move on to the next randomly selected task. Also interestingly, if I randomly select a fairly useless task, I end up clearing lots of those little tasks that populate my list and take a few minutes to do! A great feeling.  
+David: For a while I was experimenting with using all kinds of different methods depending on the mood I was in, but I found it built up too much resistance. But, when I do the FV scan, I don't stop at the end of the list, but I keep going back to the beginning until I reach the randomly selected task. Think of it as a full circle. Sometimes I like to work on these earlier tasks just to clear the page, which has a very AF1 feel to it.   
+Hope that helps.
+
+---
+
+## Reply by Seraphim
+
+*2015-01-24 1:57*
+
+Paul MacNeil - What is the exact method you use to determine the first randomly-selected task?   Are all tasks potentially open for selection?   Thanks!
+
+---
+
+## Reply by Paul MacNeil
+
+*2015-01-24 15:25*
+
+HI Seraphim, I'm presupposing familiarity with both the random and FV rules - I haven't changed either rule (at least I don't think I have!!!). All tasks are potentially open for random and FV selection. Here's an overview of the process:  
+1. Select a task at random as per random rules;  
+2. FV pre-selection: Do an FV scan forward through the list, selecting tasks using the FV algorithm (what do I want to do before I do x). Don't stop your FV scan at the end of the list, but continue the FV scan from the beginning of the list, like a big circle.   
+3. One the scan cycle is completed (takes only a few seconds) work on the FV selected tasks in reverse order, as per FV rules, using the random task as your starting point - another circle. So, once you randomly select a task you'll do a forward circle to pre-select and a reverse circle to actually do the work, with the random task acting as the focal point.      
+4. When you reach the random task (the FV starting point), work on it and then select a new random task.  
+5. repeat.   
+Dismissal: When you reach the random task, if you don't want to do it, put it on notice for dismissal (highlight it or circle it or something). Then, include it in the next FV scan, but if you still don't want to work on it, cross it off forever.    
+Two additional observations:  
+1. Because this system combines the power of FV pre-selection with the freedom of the random method, older and newer tasks are in perfect balance. This might be because the random phase will more likely select an older orphan task while the newer and probably more significant tasks get pre-selected by FV. Although sometimes I feel drawn to put the older "orphan" tasks (i.e. one or two tasks on a page) on the FV list. It feels so good to clear a whole page, AF1 style. Anyway, tasks are very fresh, in my case only a few days old.   
+2. As mentioned in an earlier post, I'm at the point not where I rarely use FV, and only for one or two tasks when I do.   
+Anyway, it works, hope that helps.
+
+---
+
+## Reply by Fiona
+
+*2015-01-25 8:29*
+
+Paul, I think you have identified my perfect system! I am going to give this a shot.   
+  
+I've always had a soft spot for randomisation, but knew that urgent stuff was just nagging me in the background. FV was also a godsend for me, but lacked the playfulness of randomness. You have combined them in a simple and elegant way. I look forward to trying this out.
+
+---
+
+## Reply by Mark Forster
+
+*2015-01-25 12:22*
+
+Paul:  
+  
+I think what's been worrying me about your system as you describe it is that you have about a third of the tasks on your list that I have on mine. For me to scan the entire list each time I am going to do a random task would be very time consuming.  
+  
+Thinking about this I remembered a variation on the random system which I suggested at the time (I can't find the reference at the moment) which was to mark with a dot any tasks that need to be actioned faster than pure randomness would allow.  This marking up can be done at any time. When you move to the next randomly selected task you do any dotted tasks that you pass on the way.  
+  
+It strikes me that this might be more convenient than doing an FV scan each time.
+
+---
+
+## Reply by Paul MacNeil
+
+*2015-01-25 14:14*
+
+Thanks, Fiona, I hope it works for you!  
+Mark, interesting observation about the number of tasks on my list. You might be interested in knowing that before I started using the random method I had 40-60 tasks going, which could mean that for me, the random method itself has actually increased my productivity. It dropped at that point to about 20-30 tasks. Once I started combing FV, I don't think I noticed a drop in the number of tasks, but I didn't have to abandon the list because something "came up" that I needed to do because of a deadline. In other words, I'm ahead in my work. I might also add that some of my tasks were broadly defined as projects. For example, late last year I had to write a paper for a grad course, I would just put down "work on paper for Japanese Buddhism," even though doing research is a complex project involving many steps. The granularity of the task (its level of detail) depended on how overwhelmed I felt about it. Sometimes I just had to break it down,(i.e. follow up with Jodo Shinshu bibliography, read ch. 6 of Stone, draft Jodo Shinshu section, etc.) and I would use my list for that, which would expand it considerably. But it was worth it sometimes. I make my list as simple as I can, but not simpler.   
+Regarding the FV scans, my scans take literally seconds. With the combination of random and FV, I find the tasks I need to populate on my FV scan really stand out.
+
+---
+
+## Reply by Vegheadjones
+
+*2015-01-25 16:02*
+
+I've been trying the reverse idea to yours Paul, using fv  starting at yesterday's date to make a chain of 3 to 5 and then randomize the order I do them. This to me has the best elements, deliberation and spontaneity of both systems.
+
+---
+
+## Reply by Mark Forster
+
+*2015-01-26 9:28*
+
+An even simpler method is to have a rule that you can do any task between the task you have just done and the task now selected by the randomizer. No need to do any pre-selection, just do anything that stands out.
+
+---
+
+## Reply by Paul MacNeil
+
+*2015-01-26 13:09*
+
+Im going to try both modifications. I'm all about simplicity. My two measurements of success with any system have been my level of resistance to tasks and my ability to handle looming deadlines. I'll let you know.
+
+---
+
+## Reply by Mark Forster
+
+*2015-01-26 13:23*
+
+Paul:  
+  
+I've been trying the second one out today, and it's so far (1.20 p.m.) been working brilliantly. It'll be interesting to see whether it stays that way!
+
+---
+
+## Reply by Michael B.
+
+*2015-01-26 18:14*
+
+Mark:  
+  
+Which is the second method you're using? Is it this:  
+  
+"...Do any task between the task you have just done and the task now selected by the randomizer. No need to do any pre-selection, just do anything that stands out."
+
+---
+
+## Reply by Mark Forster
+
+*2015-01-27 1:28*
+
+Michael B:  
+  
+Yes, that's right.  
+  
+I've found however that it's necessary to restrict the non-random tasks to only those which need to be done now. "Standing out" doesn't seem to work for me in this method.
+
+---
+
+## Reply by Vegheadjones
+
+*2015-01-28 0:50*
+
+Here's how I incorporated my three favorite systems, Random, FV and spinning plates:  
+  
+1) Make a list, separated by dates  
+2) Starting at the first task from yesterday draw a random number (I use 1-20) and mark those with a tick  
+3) Decide which of those ticked tasks are you willing to commit to right now. That is your FV list.  
+4) Randomly select a task on your FV list, work it until you complete or you have to stop (for whatever reason). Randomly select the next FV task and do the same  
+5) When you have only a few tasks remaining on your FV list (1 or 2) go back to 2) starting off from your last tick.   
+  
+I've been doing this with an Excel list (easy to tick and untick) and loving this for three reasons 1) It has a balance between random and deliberate choice 2) I like to switch tasks, jhere I can do that but commit to completing them and 3) Randomly sleecting from the big list as such has me go through the list quicker than I did with 'AF systems, but oredeliberately than I did with the pure random system.  
+  
+What do you think?
+
+---
+
+## Reply by Mark Forster
+
+*2015-01-28 22:26*
+
+Michael B:  
+  
+<< I've found however that it's necessary to restrict the non-random tasks to only those which need to be done now. "Standing out" doesn't seem to work for me in this method. >>  
+  
+I think I was a bit premature in saying that. I'm now finding that it is working very well without any restriction on the type of task.
+
+---
+
+## Reply by Michael B.
+
+*2015-01-29 13:12*
+
+Mark:  
+  
+Thanks for the update. I'm going to give this method a go.
+
+---
+
+## Reply by Joe
+
+*2015-01-31 11:30*
+
+I'm liking this new method mark, thanks! Before this, I was doing one AF pass through the list followed by one pass using the randomizer, which u suggested in another thread. But I think this new way is a more elegant way of using the randomizer while still staying on top of urgent (and stand out) items.   
+  
+I'm two days in but this is how I've been using it:  
+1: draw a random number in the usual way using the randomizer method  
+2: count down the page including crossed out items in the usual way. However, while counting, I'm also doing an AF scan. (I count down in my head. I.e. "17...16...15...14". I do this because otherwise I tend to forget the number that I drew).  
+3. If an item stands out during the count then i work on it. Afterwards I draw a new number and repeat the process. If no item stands out during the count then I do the item when I reach "1" I.e. The item that would have usually been selected by the random method.   
+4. Use sliding in the usual manner when needed.   
+  
+It's good fun!
+
+---
+
+## Reply by Mark Forster
+
+*2015-01-31 11:36*
+
+Joe:  
+  
+That's an interesting variation, which I hadn't thought of. Let us know how you get on.
+
+---
+
+## Reply by Paul MacNeil
+
+*2015-01-31 15:32*
+
+I've been trying Mark's variation, and I like it, but I kept cheating and going back to full-on random +FV. The problem was that I didn't feel I was able to get to the newer, more pressing tasks soon enough with Mark's method. So far in my experience, Mark's method tends to favour the older tasks, more so than even straight random, unless I am doing it wrong. I want to persist with Mark's method for another week or so, because theoretically, I should reach the newer tasks once my randomizer selects newer tasks or passes from the end of the list to the beginning (where it will "catch" newer tasks that stand out - that's hard to explain, I think you have to do it to understand what I mean). In practice, I have found that these newer tasks are getting missed. An odd result: the day after I started Mark's variation, my task list doubled in size, but that might have been circumstances as well - it was a busy week. I'll keep trying it, though, I believe in the value of really persisting with a new method. Having said that, I will try Joe's variation as well (I'm a walking contradiction sometimes).
+
+---
+
+## Reply by nuntym
+
+*2015-01-31 15:50*
+
+Wow.  
+  
+I have been using a variation of Random-FV for almost two weeks, and I have to say it blows CAF4 out of the water! Resistance just melts for me when I use this method.  
+  
+It is a variation though and not the original one posted by Paul Macneil (thanks btw, Reverend!), because I am not using a paper notebook but the smartphone app I was using for CAF4, Speedy Checklist ([http://speedychecklist.net/](http://speedychecklist.net/) ), which I like because of its simplicity.  
+  
+1. Upon starting the day, I close the list with a "horizontal line" item with the current date.  I then count the number of items that are before this "line".  This will be then the maximum number for my random number generator for the rest of the day.  
+  
+2.  I generate a random number two times.  Using the second number, I then I count (from the closing line) up if the first number was odd, or down if the first number was even, looping to the end or beginning if needed.  
+  
+3.  I look at the item that was selected.  If I do not like to do it or somehow I cannot do it (for example wrong time of the day to do it) then I will mark it with a heavy dot, then "slide" up to the next item (NOTE: the sliding is always up, whether the first number generated earlier was odd or even).  I repeat this until I find a task I would like to do and I can do for that time of the day, upon which I check it.  I then select the "Sort Checked" command, which transports the item I checked to the bottom of the list.  
+  
+4.  I go to the top of the list and scan down, selecting a task that answers the question: "What do I want to do before I do the last item I selected?"  I then check that item (if any) and again select the "Sort Checked" command, which again transports the item I checked to the bottom of the list but <above> the items that are already checked below its position.  I then go back to the top of the list and repeat the process until I cannot find any more tasks to check.    
+  
+5.  By the end of the process in step 4 I should have a series of checked tasks at the bottom of my list, with the most urgent items above and the randomly selected task at the bottom.   I then do these tasks in order, unchecking them if they are recurrent or unfinished, or deleting if done and non-recurrent.  I repeat steps 2 to 5 until the end of the day.  
+  
+6.  The next day, I close again the previous day as described in step 1.  During this day, the items marked by asterisks must be selected (randomly or by FV) and done or they will be dismissed at the end of the day.  The reasoning for this is that the items in my list must not be clogged with tasks that can be done only in certain days; those items must be in my calendar.  To avoid confusion, I would mark the items I do not like to do it or somehow I cannot do it with asterisks for this day, and then alternate with the heavy dot the next days.
+
+---

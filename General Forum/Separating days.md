@@ -1,0 +1,59 @@
+---
+id: forumpost331766
+title: "Separating days"
+date: 2008-01-23 14:57
+author: David C
+url: http://markforster.squarespace.com/forum/post/331766
+---
+
+# Separating days
+
+**Author:** David C
+**Created:** 2008-01-23 14:57
+**Last Activity:** 2008-01-26 3:03
+
+---
+
+## Original Post
+
+*2008-01-23 14:57*
+
+I've adopted the Do It Tomorrow principles and found them life changing.  However, I do struggle with one detail.  In my task diary, I typically write on any given day a single large assignment, and many small todos, mainly following up tasks delegated on previous days.    
+  
+I find I can either get the big task done, or all the little ones done, but rarely the two combined.  
+  
+I'm thinking of experimenting with alternating the days.  On odd days, I'll put in my task diary a single large task, such as writing a report, and seek to focus on that without distraction or interruption.  On even days, I'll put in my task diary the little tasks.  
+  
+Has anyone experimented with similar ideas?
+
+---
+
+## Reply by Hannah
+
+*2008-01-24 13:06*
+
+Hi David  
+  
+Had you thought of breaking down the big project into smaller more manageable chunks and then putting one or two smaller chunks into your task diary. Or do a timed session on the large project then continue with the smaller tasks? I'm sure Mark covers these options in DIT.  
+  
+I've been experimenting recently on doing different types of tasks in the morning than in the afternoon. As I focus better in the morning I've been using that time to work on a very intimidating financial project (broken down into chunks via a checklist of tasks needing to be done) and then doing more 'creative' but less demanding work in the afternoon. I should say I'm self employed and currently working from home as my work is seasonal (gardening) and I'm also an artist so I have an interesting mix.  
+  
+I'm finding splitting between morning and afternoon very helpful in keeping both areas moving. If I want some fully focused time for painting then I put that down as my morning project.  
+  
+Just a few thoughts, but I hope they might help you to come up with some ideas that work for you and your circumstances.
+
+---
+
+## Reply by Mike Brown
+
+*2008-01-26 3:03*
+
+You might enjoy this post (and its accompanying link) from 43folders.com:  
+  
+Choosing a daily GTD action plan | 43 Folders  
+"I often have a theme for a given day, where I choose an approach that’s suited to my mood, my energy level, and the kind and amount of work on my TODO list. "  
+[http://www.43folders.com/2005/04/25/choosing-a-daily-gtd-action-plan](http://www.43folders.com/2005/04/25/choosing-a-daily-gtd-action-plan)  
+  
+Just because it's written down on your planner doesn't mean it has to be done that day, if other more urgent or higher-payoff things come along, or even if you're low-energy. Having it written down means you now have an instantly organized backlog (which is how I've used my daily closed lists, sometimes).
+
+---

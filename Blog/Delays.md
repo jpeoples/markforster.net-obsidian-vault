@@ -1,0 +1,37 @@
+---
+id: blog-2008-4-10-delays
+title: "Delays"
+date: 2008-04-10 11:42
+url: http://markforster.squarespace.com/blog/2008/4/10/delays.html
+tags: [BlogAdministration]
+---
+
+# Delays
+
+*Posted: 2008-04-10 11:42*
+
+There’s a slight delay in publishing the new seminar schedule and this week’s newsletter which it was supposed to be in. This is due to the fact that my back has decided to give out and any movement at the moment is agony! 
+
+Hopefully in a few day’s time I will be fully recovered.
+
+---
+
+## Comments (3)
+
+### Lucy - 2008-04-10 15:06
+
+I hope you're feeling better soon.  Take care. Lucy
+
+### David Drake - 2008-04-10 17:04
+
+Mark,  
+  
+You take care of yourself and get better soon!  
+  
+-David
+
+### Mark Forster - 2008-04-15 8:09
+
+Lucy and David  
+  
+Thanks for your good wishes. I'm much better now, though still not quite 100 per cent.

@@ -1,0 +1,142 @@
+---
+id: forumpost2789430
+title: "What high-performers did before they reached the top"
+date: 2022-05-4 5:29
+author: Aaron Hsu
+url: http://markforster.squarespace.com/forum/post/2789430
+---
+
+# What high-performers did before they reached the top
+
+**Author:** Aaron Hsu
+**Created:** 2022-05-4 5:29
+**Last Activity:** 2022-05-5 20:41
+
+---
+
+## Original Post
+
+*2022-05-4 5:29*
+
+Mark:  
+  
+<<I think I've already at some time in the past answered a similar point, maybe from you. I think we were talking about Bill Gates. I said that I don't want to know what his [insanely simple] system is now - I want to know what his system was when he wasn't rich and famous, and which he used to become rich and famous.  
+  
+The reason is that people like Bill Gates are surrounded by flunkies whose job is to make life insanely simple for the boss.>>  
+  
+You have mentioned this a number of times throughout my time on this forum and long before I was ever an active member. I think the sentiment makes sense, but I've always had the impression that you think we *don't* know what things were like for these people before they were highly successful, whereas I think a lot of research has been done and study conducted to uncover what they do. I don't think it's very much of a mystery at this point, or at least, not as much of a mystery as some people seem to make it out to be.   
+  
+At the very start, we have the IQ research, which has helped to identify the value of leveraging fluid intelligence early and often to build rich crystalized intelligence. The degree to which you improve your ability to efficiently build crystalized intelligence has strong and powerful effects on future success over a wide range of fields. Put in layman's terms, you have to learn how to learn and then learn all the time, as much as you can, constantly. Building large and rich internal knowledge frameworks makes a huge difference, so things like memorization and integration skills are really powerful from an early age.   
+  
+Then we have the research into personality. The big five research has demonstrated a strong correlation between trait conscientiousness and various forms of measurable success. In other words, cultivating and training your innate ability and tendency towards meeting your obligations, being reliable, and being willing to endure discomfort in the aim of something long term of value. It's subtrait industriousness seems quite important, which is tied with the ability to take action on a thing even if it isn't innately rewarding as an activity. Evidence suggests that you *can* train this skill.   
+  
+Digging into the more flexible and less fixed stuff, you have the success research that people like Robert Mauer have pointed out, which are highly correlated with personality, but which are also a little orthogonal in some dimensions. Here, we have long term success sustained over time, which I think meets the criteria. This research shows the value of a few skills: 1) the ability to be aware of and accepting of fear and the tendency to reach out to others for support, either emotional or technical, rather than hiding way; 2) The ability to embrace and cultivate positive responses to rejection; 3) recognize personal needs for attention; 4) The ability to separate goal-fixation from the desired state, and the ability to cultivate a desired state in the midst of pursuing a goal, rather than assuming that you will achieve that state by achieving that goal.   
+  
+Then we can see the historical habits of many people long before they became wildly successful. Burchard's HP6 (Clarity, Necessity, Energy, Productivity, Influence, and Courage) seems to be a pretty good way of reasoning about many of those habits. In particular, in the productivity space, we see that most of the people who are continuously successful spend the majority of their time (and, importantly, *spent* the majority of their time before they were successful) consistently producing the key products that were the main sources that would drive future success. As many, many people point out, they all had some way of investing and protecting significant portions of their daily life to ensure that they spent time on, as Burchard puts it, Prolific Quality Output. You can see this across any range of work, and not just in creatives, though it's easiest to see it in creatives. Newport has pointed this out as well as James Clear, Brian Tracey, and many others. Whatever time they have available, they spend the majority of it towards the key quality outputs that have the highest leverage.   
+  
+An important anti-feature here is that very often such people *didn't* keep all the plates spinning. That is, they often didn't worry about other things in their lives that might not be in order. Things like having a perfectly clean house or making sure all their email was handled or making sure that they didn't miss the next great opportunity or capturing every new idea. None of this seems to have mattered as much.   
+  
+Mason Curry's collection of famous people demonstrates how different various people's routines and habits are, while all still tending towards a common thread of consistent PQO via some sort of protected or focused time. But you can also find this in examples like the Brandon Sanderson's advice and Cal Newport's take on it:  
+  
+https://www.calnewport.com/blog/2022/02/25/brandon-sandersons-advice-for-doing-hard-things/  
+  
+And then you have people like Warren Buffett who famously had amazingly simple schedules with *lots* of time for learning, reading, research, and thinking. Buffett has famously talked about how much patience matters and being able to have discernment. And what's more, that culture seems to have spread out to the rest of his company to some degree.   
+  
+Or you have George Marshall, whose early bad experiences with burnout and overwork (Necessity and Energy in Burchard's model), helped to give him the perspective that enabled him to focus on PQO in his work during the War. Except he wasn't writing a book, he was focused on making high quality decisions by learning as much as he could and keeping his space clear to make good decisions. But notice that he crafted that environment, and he did so in opposition to those around him. But he got that by having already experienced what not to do. This is essentially just the same as many other people applied in a different area.   
+  
+Brandon Sanderson has a good example of his early writing. He tells a story of how he took a night job that required zero thinking because that was what gave him the best space for his writing. This was before he was the ultra-famous writer he is today. And he gave programming as an example of one of the worst jobs for an aspiring writer to have because of the mental overlap. But his solution wasn't to try to become more productive by managing his time better between programming and writing, it was to recognize the incompatibility, and cut one of them out of his life entirely.   
+  
+Or Neil Gaiman's story about how one of his books got started, where he just wasn't able to find any time to work on it, so he instead kept a book at his nightstand and wrote a few lines every night. As he said, "If you do that every night, eventually, slowly, you write a book."   
+  
+I think all of these are important examples because they demonstrate that exact mindset that people have had *before* they were wildly successful that they used to get wildly successful. The whole point is that these simple systems they use now *are* the systems that they used to get there. And in most of these cases, the system is a simple set of diagnostic questions that results in a specific set of habits and routines that they then use to succeed:  
+  
+1. What is the things I need to produce that will progress me forward?   
+2. How can I ensure that I spend consistent time doing that thing, and how can I increase that time up to my maximum effective amount in a sustainable way?   
+3. What do I need to do to ensure that I do #2?   
+  
+And I think that's really the point. Most of these successful people have wildly varying *other* stuff in their lives, but what remains consistent across all of them is that they all identified good answers to those questions and followed through on them. They may or may not have been on top of their email or had a good sleep schedule, but they all made sure that they had PQO. And when you get down to it, that results in really simple systems.   
+  
+I guess, all that to say that if we look at someone like Gates or the like, it's a bit of a mischaracterization to say that they have a simple life because they have a bunch of flunkies making sure that is the case. Instead, it's more like their own choice to simplify is what brought about the flunkies, such as they are. Or put another way, I think we already do know what their ultra-simple systems are. In many cases, we've been told directly what their lives were like and how they conducted themselves before they were successful. We *know* how they got successful. What they do now isn't really a deviation from that, it's just what happens when it gets applied correctly and well and in combination with all the other individual goals, dreams, and environment that goes into it. That is, the attitude, approach, and system came first, the flunkies came later. Such people are effective with or without the flunkies, but they know how to leverage the value of group effort to get more out of their skills. And that's something that is available to everyone.
+
+---
+
+## Reply by Mark Forster
+
+*2022-05-4 9:13*
+
+Aaron Hsu:  
+  
+<< I think the sentiment makes sense, but I've always had the impression that you think we *don't* know what things were like for these people before they were highly successful >>  
+  
+I'm sorry that I've given the wrong impression here. When I said "I want to know what his system was when he wasn't rich and famous, and which he used to become rich and famous", I meant it literally. That's what I want to know and I will go to considerable lengths to find out what it was.  
+  
+I was very fortunate at one stage of my life in a very stressful war situation to work for two men in succession who had very different styles but were both equally brilliant at getting done what needed to be done. This was such a contrast to my poor efforts, that the lessons I learned from both of them have inspired me ever since.   
+  
+I also think that we tend to underestimate the random element in success. I've heard many successful people talk about their lucky breaks. I used to talk about this a lot in my early time management work - that one of the best ways to success is to make oneself open to lucky breaks - and one of the best ways of doing this is to think about your ideas all the time and talk about them to everyone you meet. Getting my first book commissioned and published was the result of a random conversation in a bar in London - a coversation I'd had loads of times before, but this time I was having it purely by chance with the right person.  
+  
+Much the same thing happened to me a couple of years ago. A random conversation in a bar in Armenia found me a Pakistani officer whom I'd trained with in the 1960s and who I needed to get in touch with.
+
+---
+
+## Reply by Paul MacNeil
+
+*2022-05-4 15:36*
+
+I'd just be curious if they had any system to manage their tasks. I went through a staggeringly productive period a few years ago - I was doing my Ph.D., chair of a publicly funded school board (25,000 students) during an intense labour dispute which ended in a lockout, and pastor of a parish with 800 families registered. I attribute all that to AF1 and the random method. And when people ask me how I did it, that's what I say. It's weird that I've only met one person who wanted to know more about what those methods are. I wonder if Bill Gates used something to manage his time, or if it was all luck? Maybe it was lucky for me, too, but I don't think so. Using Mark's methods made the work a lot easier. In any case, I'm not nearly as productive today, and I'm fine with that, too.
+
+---
+
+## Reply by Mark H
+
+*2022-05-4 21:27*
+
+Paul  
+  
+What did your random list af1 consist of? Were they items that you are ready to do or have started? I can't imagine that this would work if you had someday or maybe items on there.
+
+---
+
+## Reply by Paul MacNeil
+
+*2022-05-4 22:16*
+
+Hi Mark, I started with AF1 back in 2008 or so and played with the multiple variations. I threw literally everything and anything at the list - from mundane tasks like making my bed to large projects like "draft dissertation proposal" which eventually got broken down into smaller pieces. Someday/maybe items were on there as well, AF1 would weed them through dismissal. If it was worth working on I would actually do some work on a someday item and then add it to the end of the list. You'd be amazed at what gets accomplished little and often - like I had an army of other people working for me. I'd look at a task or project and discover that someone had already been working on it and it was almost finished (that someone was me). When the random method came out I found it to be incredibly effective so I switched from AF1 to Random. Again I threw everything at it. With the random method I had a "weed list" task on it. But then I would occasionally go back to AF1. I also found FVP to be incredibly effective as well, I'm using the NQ version at the moment. I seem to have missed "real autofocus" somehow so I'm tempted to try that at the moment. But really, AF1 and Random were what got me through those intense years - not a combination, just more or less switching from one to the other every few months, whenever I felt like it.
+
+---
+
+## Reply by Mark H
+
+*2022-05-5 1:12*
+
+Paul  
+  
+Thanks for the reply.  
+I would be afraid to use the random method on someday or maybe items for fear that the urgent matters wouldn't get done. It's good that it worked out for you.
+
+---
+
+## Reply by Cameron
+
+*2022-05-5 15:31*
+
+Paul you said "It's weird that I've only met one person who wanted to know more about what those methods are."  
+  
+Similar here.  I'm amazed when I describe my systems to people that they aren't asking more questions.  When a friend of mine told me about GTD in 2006, I immediately went and bought the book, read it, and tried it.  (I'm come to the conclusion that it's a good system—but I failed at it during lent—back to simple scanning).    
+  
+Paul, I'm amazed that you got through a PhD with random.  I've never tried random, but it seems like it would cause more stress when you have something huge like a PhD to work on.  Did you schedule huge blocks of time to work on your dissertation and coursework, or just randomly get to them when the system led you to them?    
+  
+I've always been partial to simple scanning, and have never tried any of the AF's, but one of my challenges with SS is that I don't have an algorithmic weeding process for it.    
+  
+Of the people that have tried SS vs (any of the) AFs, which have you found personally to be more effective for you?
+
+---
+
+## Reply by Alan Baljeu
+
+*2022-05-5 20:41*
+
+I suspect most people when they hear the system described think it's basically "write down what you need to do, and do it".  And think that is so trivial it doesn't merit questions.  Or, everyone is already locked into whatever method they use so whatever you're using is irrelevant because it's not what they're using.  
+  
+About a weeding process for SS.  Although SS doesn't refer to pages, it does tend to be written on pages nonetheless.  I'm fond of the rule "On the first page, you must do, delete or defer at least one item."  I think this works well if the pages are smallish to force things forward.
+
+---

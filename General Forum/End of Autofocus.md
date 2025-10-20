@@ -1,0 +1,367 @@
+---
+id: forumpost791201
+title: "End of Autofocus"
+date: 2009-06-2 19:44
+author: Jupiter
+url: http://markforster.squarespace.com/forum/post/791201
+---
+
+# End of Autofocus
+
+**Author:** Jupiter
+**Created:** 2009-06-2 19:44
+**Last Activity:** 2009-06-7 18:07
+
+---
+
+## Original Post
+
+*2009-06-2 19:44*
+
+Hi all,  
+  
+Just to tell you that i end my experiences with autofocus.   
+  
+I indeed thank all of you for yours answers and the help you brought me, I learnt a lot, as I tried to do my best to help you.   
+  
+Here is what i keep of  the system and the reason i quit :   
+  
+I keep :  
+-The double readings   
+-The reformulations of tasks when i have not finished a task  
+-I keep the way of putting all my tasks one after the others  
+  
+Why did i take the decision ?  
+  
+My activities as inscreased to much. I am still alone in my company and have to do the job of 3 person. I work on multiple projects With paper Autofocus it's impossible to know what i did, where i go and how i do it.   
+  
+ I need to know all about a project and nothing is better for me than a digital solution such as Omnifocus.  
+  
+I ve got an iphone so now i can have omnifocus every where and work on my project everywhre too. Think, Report, DO and sync everything back at the office and easely make report to my client when i have to.  
+  
+I noticed since i use autofocus my intuition was much better. I noticed too that it was because of the double reading and the reformulation. So now i try to work more on a focus project (a goal for me) on time until i am fed up of it. Omnifocus let me easely go on my context list or work on another project to jump on another task.   
+  
+Weekly review are very simple. Omnifocus help me to focus on my goals and area easely. One by one.   
+  
+So thank you. And the best for all of you.   
+  
+Jupiter.
+
+---
+
+## Reply by Avrum
+
+*2009-06-2 20:10*
+
+Good luck Jupiter.  
+  
+Oddly enough, I've had the exact opposite experience. I left Omnifocus to come here. For all  the drawbacks that you mentioned, none of them replace the convenience of paper... the effortless task of jotting down an idea quickly. Alternatively, nothing is more infuriating than trying to type a task into an iPhone (I still hate that keybaord).   
+  
+I'm still amazed that AF & paper outperforms all of my other systems. Though I do keep my projects logged in Evernote.
+
+---
+
+## Reply by Jacqueline
+
+*2009-06-3 19:06*
+
+Jupiter, I hope that doesn't mean you're leaving this forum - there's more to time management than what system you use - the core principles are the same.  If you do, I just want you to know it was a pleasure reading your posts - you have always had such a wonderful, positive attitude!  
+  
+All the best !!
+
+---
+
+## Reply by Jupiter
+
+*2009-06-3 20:43*
+
+Thanks jacqueline ! No for the moment i dont leave the forum. if you mind ;))  
+I like so much reding your post. It is very interesting.   
+  
+The main problem is that I am really worried about my decision because working on a computer is not at all my cup of tea. But at the moment and if Mark dont find another way to use AF (AF2???),  there are still some problem i really can't solve.   
+  
+Believe me or not i rather prefer stayin on AF but when you have so many projects, as i have, (76 actives / 20 suspended) AF becomes messy and it is so much difficult for me to manage my tasks at the right time.  
+  
+My brain just can't do it... Some night i can tell you that i have some  horrible headhache...  
+  
+Also as said I really need to now what is the content of my projects where do i go and how i do it I dont only need to do things wich Af does so well. It is more than this. I have to plan my stratégy for each of them, settle priorities, advance on my goals and AREAS of responsabiliies.   
+  
+The idea of putting it on Ever note is a good idea but it wont solve my problems about starting projects and tasks & ending them   
+  
+At this point AF treat only about tasks. But it does it well. Sadly for me it not enough. I need more ! and i need to see not only the rocks but the grass, the trees, the animals, the montain, the sky, the sun and the stars. It is not so simple...  
+  
+But even if its works with OF, AF is indeed a good system but not enough efficient in my way of working... For the moment... Except is MF has another idea to solve my problem wich is the same than others doint more but doing only the best at the right time.
+
+---
+
+## Reply by David Drake
+
+*2009-06-3 21:12*
+
+Hi Jupiter,  
+  
+I am intrigued by AF not working well for you.  As you may have seen in my posts, I have multiple administrative responsibilities, teaching, and many research projects, several of which are major grants funded by NIH.  And I find that AF DOES work for me.  But I do understand it might not for everyone -- I did not mean that to sound critical.  
+  
+So...are you going back to a GTD-like approach?  
+  
+-David
+
+---
+
+## Reply by Derek D
+
+*2009-06-3 21:19*
+
+I found MLO and other outlining project management systems to be too much overhead, I've been using AF for 6 weeks or so now and havent missed one task because I havent been outlining, good luck Jupiter - see you back here soon ;-).  
+  
+Regards,  
+  
+Derek
+
+---
+
+## Reply by Man of Kent
+
+*2009-06-4 11:44*
+
+Jupiter  
+  
+No time management system will allow you to do the work of 3 people.  You need to think of different approach, eg hire some resource, push back hard on any new tasks arriving - ask why its needed endlessly and if none of that works, leave.  
+  
+Having said that I am sypathetic to your view on AF.  I found it difficult to get an overview of where my projects (and their related tasks) were when they were spread out over many pages.  Unfortunately the GTD alternative of having mutiple lists/contexts with next actions ends up being so complex that the system carries a high overhead.  The is problem is increased if you use an electronic solution where you show the data in many ways - I've found that I stopped trusing these electronic systems.
+
+---
+
+## Reply by Mark Forster
+
+*2009-06-4 12:50*
+
+Jupiter:  
+  
+I agree with Man of Kent's comment. It sounds more as if the real problem is the nature of your business, rather than your time management system. Rather than a Weekly Review of projects which, by the sound of it, is merely perpetuating the problem, I would suggest you take some time to do a Strategic Review of the business as a whole.  
+  
+As for project overviews, my response would be that a project needs as much documentation as it needs. No more, no less. Producing an overview for a project can be a task on AF just like anything else.
+
+---
+
+## Reply by Jupiter
+
+*2009-06-4 13:52*
+
+Hi all  
+Thanks for your answers it helps me a lot. May be you are right the problem is more about " nature of your business, rather than my time management system" . AF is good for managing tasks. Projects are well managed on Omnifocus. Strategy is a point i missed. As MF said "Rather than a Weekly Review of projects"  i gona "do a Strategic Review of the business as a whole"  and gona think about the content of my projects.   
+There is something wich has worked quiet nice this morning : the appliance of Autofocused Condensed (Part 1 & 2). as i hd many tasks on omnifocus i reported the one i wanted to do today (in black) on AF and added the incoming tasks in another color (blues). Well i hav been very productive this morning. But did i do the right things at the right time ? I don't know... I shall know it tonight when i shall check what i have done or not.
+
+---
+
+## Reply by Gerry
+
+*2009-06-4 15:40*
+
+It seems as if the issue of project management within a time management system keeps coming up.  I have thought about it and tried to address it as well.  I thought Mark mentioned that this may be a part of his new system.  
+  
+Obviously you need to find a way to group the tasks related to your projects in one place so you can get the feel of where the project is.  I had a post on Project Focus where you use an AF like approach to managing projects which may be helpful.    
+  
+[http://www.markforster.net/forum/post/700900](http://www.markforster.net/forum/post/700900)  
+  
+Good luck  
+  
+Gerry
+
+---
+
+## Reply by Jacqueline
+
+*2009-06-4 17:51*
+
+Jupiter, are all of your projects similar in nature (ie. are the steps to completion the same or at least somewhat standard?)
+
+---
+
+## Reply by Jupiter
+
+*2009-06-4 19:45*
+
+@ Mark F.   
+"Rather than a Weekly Review of projects which, by the sound of it, is merely perpetuating the problem, I would suggest you take some time to do a Strategic Review of the business as a whole".  
+  
+Indeed interesting. But How Mark ? By area ? Mine are Signature, Business, Work (on project), Company (obligation such as taxe...) Personnal, People, GTD  
+What advice would you suggest ? Thanks for the answer if you have time...  
+  
+@ Jacqueline All my projects are different. I have to explain a little more. I act as a broker and asset manager specialised in corporate realestate investments. Basicaly i do all my best to acquire, sell, finance corporate buidings for my clients. Each project is different for each buiding is also different. Then i have to solve many problem around this wich may be commercial financial or negociation or refurbishments or watever you can imagin around realestate.   
+  
+If you want to know more about me and my company just have a look on my web site [http://www.aristoneconseil.fr](http://www.aristoneconseil.fr) in english ;)) and French and forgive my mistakes for english is not my native language ;))  
+  
+Anyway if if want to succeed i ought to find a system wich works for me.   
+  
+Standardisation is just impossible except in the GTD way. AF works great on paper but is messy, repporting stuff on project sheet such as evernote may be convenient to have a glovbal view, heuristic doesnt work really but is good for thinking about alternatives Omnifocus is a solution but not the best one for me for it is hard to follow it I and need a lot of reviewing at least one per day also , i have to copy all in af because i noticed than working on a computer all the day long kill my intuition !!!! This is the worth for me ....  
+  
+  
+I red the post about project focus. It's a method i have followed in the past with a binder too but it is not easy. The main advantage was the pleasure to trash a sheet of paper when i wanted to get rid of it !!!! such an orgasme !!!!  
+  
+So now the only thing i know is than i have to collect all my stuff about a project on word, evernote, omnifocus, a folder or watever keep only but the essential then extract tasks and use AF or another way on paper for it is efficient may be by area ? because it is much better than what is on a computer and the basement are good. The question is only HOW ? May be Mark will anwer it with it new system... No news about it ?   
+  
+Best to you all.
+
+---
+
+## Reply by Mark Forster
+
+*2009-06-5 9:21*
+
+Jupiter:  
+  
+It's very difficult to give advice at a distance with very little information to go on, but one thing that is always worth looking at is where the money is coming from. What is it that you are doing that brings in the most money? What clients or type of client are most profitable for you? What type of property is most profitable for you? Etc.  
+  
+Then follow the old dictum: "Do more of what works, and less of what doesn't"
+
+---
+
+## Reply by Jupiter
+
+*2009-06-5 11:53*
+
+@ Mark  
+  
+Thanks for the advice.   
+  
+Since yesterday i have hardly thought about what you said ie   
+"Rather than a Weekly Review of projects which, by the sound of it, is merely perpetuating the problem, I would suggest you take some time to do a Strategic Review of the business as a whole."   
+  
+I found it interesting and thought that may be i was too much on my tasks and not on a global vision of my responsibilities and heart core of business. I was so excited about this that at 5 am this morning i woke up and may be found a solution.  
+  
+In the rush made 3 list :  
+  
+1. Strategic core business where i reported the global goals and opportunities about my core business. For example close my deal on building X, Fond raising of client Y...  
+2. Strategic personnal review i included all personnal aims such as my summer hollidays at Usa (if they are not all sick !!!)  
+3. strategic principle What is the most profitable for me that's my core strategical aims what i want and where i want to go...  
+  
+The funny part is that it took me almost... 15 mn.... it seems that my intuition and my brain where starving about it so it was fast and easy.   
+  
+I numbered each goal/Mit/Big rock and noticed that was left ONLY 28 instead of 76 !!!!!!!!!!!!!!!!!. What is much better isn't it ?   
+  
+And now i have (at last !) a global vision of the most important things i have to do and follow.   
+  
+Then i kept thes list on my desk and reported all my tasks of the day or soon in the way of "Autofocused Condensed (Part 1 & 2)" as i did yesterday, having a look on he "strategic review"   
+  
+For the following of my most important project i put it on evernote because paper sheet is complicated. I am often outside and if i can carry one or two notes books (1 for AF) - I know yours never leave your office- and the other for my notes i can't carry a big binder with all my projects and having them online is easier for me.   
+  
+At the end for all dated tasks i am testing a few solution based on tickler, ical, and may be mail tasks (i am on Mac)  
+  
+  
+When i'll have a little time i gona think and find a solution about what you said "one thing that is always worth looking at is where the money is coming from. What is it that you are doing that brings in the most money? What clients or type of client are most profitable for you? What type of property is most profitable for you?"  Etc.  These are crucial question that i ought to find a real answer.   
+  
+I am still testing and adapting my organization, but it is much better. Thanks again for your advices. I changed my mind. I gona give another chance to AF.  
+  
+Reading the post of this forum i realise that we are all looking for the graal (light) and may be we shall each find the most convenient for us.   
+  
+Thanks to all and best to you  
+  
+Jupiter.
+
+---
+
+## Reply by Jacqueline
+
+*2009-06-5 14:09*
+
+Jupiter, I had a look at your website (in English). I had my own business for a few years and to get myself over the hurdle of working *on* the business rather than *in* the business, I used some of the principles in this book "The E-Myth" by Michael Gerber (the entrepreneurial myth):  
+  
+[http://www.amazon.com/E-Myth-Revisited-Small-Businesses-About/dp/0887307280](http://www.amazon.com/E-Myth-Revisited-Small-Businesses-About/dp/0887307280)  
+  
+Here's a link to the first chapter:  
+[http://www.e-myth.com/pub/htdocs/emr_ch1](http://www.e-myth.com/pub/htdocs/emr_ch1)  
+  
+This is just my experience, but I have found that almost anything can be standardized (and therefore handed off to someone else who knows less than you do) - sometimes that requires specialization and standardization.    
+  
+BTW, if you want some editing of your English site, let me know.  I'd be happy to help you out. :-)
+
+---
+
+## Reply by Avrum
+
+*2009-06-6 0:53*
+
+>> "The E-Myth" by Michael Gerber >>  
+  
+Perhaps it's the nature of my job (therapist0, but I found the book to be very unhelpful.   
+  
+On the other hand, I found Harry Beckwith's books to be brilliant - for service oriented businesses.
+
+---
+
+## Reply by Jacqueline
+
+*2009-06-6 1:44*
+
+Avrum, I could see that being true for a service-oriented business like that.  I was running an accounting-type of company and it encouraged me to hire a couple of bookkeepers and freed me up to do what I enjoyed doing and was best at, which was marketing and getting clients and working on business plans.  Unfortunately (as you can probably tell), I liked researching so much that I always had to eat a lot of time.  
+  
+In the end, I realized what I liked about working was being part of a team which I didn't get being an entrepreneur, so I was glad that I went back to working for a company.  :-)
+
+---
+
+## Reply by Silvia
+
+*2009-06-6 5:13*
+
+Jupiter, I  do appreciate your posts. I am glad you will give Af another chance and we may have other posts from you.
+
+---
+
+## Reply by Jupiter
+
+*2009-06-6 9:56*
+
+Hi all thanks for your help. I do apreciate indeed. I have just finished ma stratgic review of the week as MF said. I have grouped all my project as above and it was easy to do it.   
+I am convinced that AF is perfect for colecting items in the flow. As i date each day my new page it it easy to see whats happened the previous days. I am convinced too that AF is also perfect for following some critical project.  
+  
+ I made a test : just collect all yout strategic projecs on a single page (i have 6 of them) then report all your task from your mind or Af as the come under. Add the dead line under the project. It will look like this   
+Project XXXX  
+06/26  
+              Task 1  
+               Task 2  
+  
+  
+Project YYYYY  
+06/15  
+               Task 1  
+                Task 2  
+                Waiting for ..... (06/25)  
+  
+Treat it as the AF way.   
+The next page follow AF as usual.   
+Well it's much better....  
+  
+Advantage   
+I can focus on my strategical project without checking all my items eveywhere  
+I have only one note book by localisation (fed up of havving 2 it's too complicated) as i work at paris at my office and home it's simple.   
+  
+As my objective is to stay focus on what is the most important things for me clients, projects, business i will trust only but AF.  
+  
+I struggle to find a solution for following some non critical project and future items suspended at the moment. I may try for this to do it on omnifocus. Erase all wich is critical from it, report on my strategical page of AF and keep on OF all non critical projects.   
+  
+It's a test. I gona see next week if it works. and tell it back to you.   
+  
+I am impatietly waiting for AF2 from MF did he had the same idea or something aproaching ?
+
+---
+
+## Reply by JD
+
+*2009-06-6 13:28*
+
+"I struggle to find a solution for following some non critical project and future items suspended at the moment"  
+  
+Hi Jupiter: How about a tickler file (electronic or paper) where you could park your future projects? And then an AF task to remind you to check your tickler file on the status of the item. I suppose OF may work in that respect for you. Just an idea..  
+  
+I have a simple tickler list on a software program myself (MLO).
+
+---
+
+## Reply by Jupiter
+
+*2009-06-7 18:07*
+
+good idea JD may be on OF...
+
+---
